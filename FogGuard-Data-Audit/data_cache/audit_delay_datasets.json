@@ -1,0 +1,44 @@
+{
+  "ntes_config": {
+    "config_label": "NTES_2026-10-10_",
+    "partitions_inspected": 66,
+    "total_rows": 10690951,
+    "total_runs_across_partitions": 561794,
+    "run_status_counts": {
+      "completed": 528858,
+      "cancelled": 11969,
+      "partially_cancelled": 8142,
+      "diverted": 1641,
+      "incomplete": 7937,
+      "not_started": 3247
+    },
+    "arrival_reported_counts": {
+      "True": 6823440,
+      "False": 3844195,
+      "None": 23316
+    },
+    "departure_reported_true": 6832419,
+    "run_quality_nulls": 0,
+    "arrival_delay_nulls": 3866160,
+    "candidate_filtered_rows": 1276058
+  },
+  "ntes_candidate_duplicates": 0,
+  "kaggle_config_winter_plus_sample": {
+    "config_label": "Kaggle_2025-02-08_2026-02-07",
+    "partitions_inspected": 131,
+    "total_rows": 5925778,
+    "total_runs_across_partitions": 370536,
+    "run_status_counts": {
+      "completed": 370536
+    },
+    "arrival_reported_counts": {
+      "None": 5925778
+    },
+    "departure_reported_true": 0,
+    "run_quality_nulls": 5925778,
+    "arrival_delay_nulls": 404376,
+    "candidate_filtered_rows": 879800
+  },
+  "kaggle_candidate_duplicates": 0,
+  "kaggle_runs_with_max_arrival_delay_le_0": 680
+}

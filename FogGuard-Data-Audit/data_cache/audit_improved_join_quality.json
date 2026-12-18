@@ -1,0 +1,64 @@
+{
+  "total_rows_all_dates": 12198,
+  "overlap_rows_up_to_2026_12_12": 11637,
+  "duplicate_segment_keys": 0,
+  "missing_coords_rows": 0,
+  "leakage_checks": {
+    "noaa_negative_age_count": 0,
+    "era5_negative_age_count": 0
+  },
+  "missing_report_overlap": {
+    "noaa_temp_c": {
+      "missing_count": 5471,
+      "missing_pct": 47.01
+    },
+    "noaa_dew_point_c": {
+      "missing_count": 5487,
+      "missing_pct": 47.15
+    },
+    "noaa_humidity_pct": {
+      "missing_count": 5491,
+      "missing_pct": 47.19
+    },
+    "noaa_wind_speed_ms": {
+      "missing_count": 8181,
+      "missing_pct": 70.3
+    },
+    "noaa_visibility_km": {
+      "missing_count": 11321,
+      "missing_pct": 97.28
+    },
+    "noaa_pres_wx_code": {
+      "missing_count": 7611,
+      "missing_pct": 65.4
+    },
+    "era5_temp_c": {
+      "missing_count": 25,
+      "missing_pct": 0.21
+    },
+    "era5_dewpoint_c": {
+      "missing_count": 25,
+      "missing_pct": 0.21
+    },
+    "era5_rh_pct": {
+      "missing_count": 25,
+      "missing_pct": 0.21
+    },
+    "era5_blh_m": {
+      "missing_count": 25,
+      "missing_pct": 0.21
+    },
+    "era5_total_cloud_cover": {
+      "missing_count": 25,
+      "missing_pct": 0.21
+    },
+    "era5_u10_ms": {
+      "missing_count": 25,
+      "missing_pct": 0.21
+    },
+    "era5_v10_ms": {
+      "missing_count": 25,
+      "missing_pct": 0.21
+    }
+  }
+}

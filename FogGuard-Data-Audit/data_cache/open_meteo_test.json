@@ -1,0 +1,44 @@
+{
+  "NDLS": {
+    "name": "New Delhi",
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "°C",
+      "relative_humidity_2m": "%",
+      "dew_point_2m": "°C",
+      "visibility": "m",
+      "wind_speed_10m": "km/h"
+    },
+    "hours_returned": 48,
+    "first_timestamp": "2026-12-17T00:00",
+    "min_visibility_m": 2460.0
+  },
+  "LKO": {
+    "name": "Lucknow",
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "°C",
+      "relative_humidity_2m": "%",
+      "dew_point_2m": "°C",
+      "visibility": "m",
+      "wind_speed_10m": "km/h"
+    },
+    "hours_returned": 48,
+    "first_timestamp": "2026-12-17T00:00",
+    "min_visibility_m": 2040.0
+  },
+  "PNBE": {
+    "name": "Patna",
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "°C",
+      "relative_humidity_2m": "%",
+      "dew_point_2m": "°C",
+      "visibility": "m",
+      "wind_speed_10m": "km/h"
+    },
+    "hours_returned": 48,
+    "first_timestamp": "2026-12-17T00:00",
+    "min_visibility_m": 4380.0
+  }
+}

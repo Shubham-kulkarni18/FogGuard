@@ -1,0 +1,187 @@
+{
+  "qc_totals": {
+    "total_rows_44_stations": 184592,
+    "oct_dec_rows_44_stations": 38110,
+    "dup_station_timestamp_rows": 0,
+    "temp_out_of_range": 2,
+    "dew_point_out_of_range": 2,
+    "dew_point_gt_temp_by_0_5c": 242,
+    "rh_out_of_range": 285,
+    "wind_speed_out_of_range": 0,
+    "visibility_out_of_range": 0
+  },
+  "pres_wx_columns_non_null_oct_dec": {
+    "pres_wx_MW1": 19170,
+    "pres_wx_MW2": 1589,
+    "pres_wx_MW3": 2,
+    "pres_wx_AU1": 22711,
+    "pres_wx_AW1": 22711
+  },
+  "top_20_pres_wx_MW1_codes_2026": [
+    [
+      "HZ:05",
+      75224
+    ],
+    [
+      "BR:10",
+      20483
+    ],
+    [
+      "RA:61",
+      3719
+    ],
+    [
+      "TS:95",
+      2449
+    ],
+    [
+      "FG:12",
+      1914
+    ],
+    [
+      "TS:17",
+      1156
+    ],
+    [
+      "FG:44",
+      939
+    ],
+    [
+      "FG:45",
+      827
+    ],
+    [
+      "FU:04",
+      726
+    ],
+    [
+      "RA:60",
+      718
+    ],
+    [
+      "NONE:02",
+      499
+    ],
+    [
+      "RA:63",
+      495
+    ],
+    [
+      "DZ:51",
+      488
+    ],
+    [
+      "DU:06",
+      344
+    ],
+    [
+      "DZ:53",
+      308
+    ],
+    [
+      "RA:21",
+      280
+    ],
+    [
+      "DZ:50",
+      209
+    ],
+    [
+      "FG:47",
+      158
+    ],
+    [
+      "FG:42",
+      145
+    ],
+    [
+      "FG:11",
+      142
+    ]
+  ],
+  "top_20_pres_wx_MW1_codes_oct_dec_2026": [
+    [
+      "HZ:05",
+      12855
+    ],
+    [
+      "BR:10",
+      3483
+    ],
+    [
+      "FG:12",
+      837
+    ],
+    [
+      "RA:61",
+      535
+    ],
+    [
+      "FG:45",
+      481
+    ],
+    [
+      "FU:04",
+      352
+    ],
+    [
+      "TS:95",
+      88
+    ],
+    [
+      "RA:60",
+      86
+    ],
+    [
+      "DZ:51",
+      66
+    ],
+    [
+      "FG:42",
+      51
+    ],
+    [
+      "DZ:53",
+      49
+    ],
+    [
+      "RA:63",
+      44
+    ],
+    [
+      "FG:44",
+      38
+    ],
+    [
+      "NONE:02",
+      31
+    ],
+    [
+      "FG:46",
+      30
+    ],
+    [
+      "FG:11",
+      26
+    ],
+    [
+      "RA:21",
+      24
+    ],
+    [
+      "DZ:50",
+      24
+    ],
+    [
+      "TS:17",
+      22
+    ],
+    [
+      "FG:47",
+      8
+    ]
+  ],
+  "cleaned_oct_dec_rows": 38110,
+  "stations_with_pres_wx_oct_dec": 35,
+  "stations_with_fog_events_oct_dec": 26
+}

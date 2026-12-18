@@ -1,0 +1,1800 @@
+train_number,train_name,train_type,source_code,dest_code,days_per_week,overall_distance_km,ird_raw_points,ird_commercial_halts,rstgcn_stops,up_bihar_bbox_stops,up_labeled_stops,bihar_labeled_stops,invalid_coord_stops,ird_halt_undir_edge_pct,rstgcn_undir_edge_pct,in_rstgcn_routes_sep2024,rstgcn_sep2024_delay_rows
+53042,JAYNAGAR - HOWRAH Passenger,Pass,JYG,HWH,7,730,164,110,0,89,0,0,0,93.6,0.0,False,0
+13040,Janata Express,Exp,DLI,HWH,7,1540,239,91,0,81,0,0,0,74.4,0.0,False,0
+13049,Howrah-Amritsar Express,Exp,HWH,ASR,7,1922,289,110,0,76,2,0,0,80.7,0.0,False,0
+13007,Udyan Abha Toofan Express,Exp,HWH,SGNR,7,1978,308,103,0,74,0,0,0,87.3,0.0,False,0
+54252,Saharanpur Lucknow Passenger,Pass,SRE,LKO,7,520,80,74,0,74,0,0,0,11.0,0.0,False,0
+13050,Amritsar Howrah Express,Exp,ASR,HWH,7,1922,289,106,0,73,3,0,0,84.8,0.0,False,0
+54251,Lucknow Saharanpur Passenger,Pass,LKO,SRE,7,519,80,71,0,71,0,0,0,14.3,0.0,False,0
+53041,HOWRAH - JAYNAGAR Passenger,Pass,HWH,JYG,7,727,167,86,0,62,0,0,0,87.1,0.0,False,0
+13112,Lal Quila Express,Exp,DLI,KOAA,7,1552,237,69,0,61,0,0,0,70.6,0.0,False,0
+13483,Farakka Express,Exp,MLDT,DLI,7,1456,209,62,72,60,1,0,2,86.9,100.0,True,1224
+13413,Farakka Express,Exp,MLDT,DLI,7,1416,200,60,77,60,0,0,1,91.5,100.0,True,1001
+13111,Lal Quila Express,Exp,KOAA,DLI,7,1527,235,67,0,60,0,0,0,69.7,0.0,False,0
+54464,RISHIKESH - BANDIKUI Passenger,Pass,RKSH,BKI,7,579,93,71,0,60,13,0,0,51.4,0.0,False,0
+54463,BANDIKUI - RISHIKESH Passenger,Pass,BKI,RKSH,7,579,93,71,0,60,14,0,1,52.9,0.0,False,0
+13484,Farakka Express,Exp,DLI,MLDT,7,1456,209,59,71,59,1,0,2,89.7,100.0,True,1207
+54377,Allahabad Passenger,Pass,PRG,BE,7,429,60,59,0,59,15,0,0,24.1,0.0,False,0
+13414,Farakka Express,Exp,DLI,MLDT,7,1416,200,57,75,58,0,0,1,94.6,100.0,True,975
+13009-Slip,Doon Express Slip,Exp,HWH,KTW,7,1461,225,71,0,58,3,0,0,90.0,0.0,False,0
+53043,Howrah-Rajgir Fast Passenger,Pass,HWH,RGD,7,651,119,80,0,58,0,5,0,89.9,0.0,False,0
+53044,Rajgir-Howrah Fast Passenger,Pass,RGD,HWH,7,676,120,72,0,57,0,8,0,83.1,0.0,False,0
+13019,Bagh Express,Exp,HWH,KGM,7,1521,235,65,65,56,1,0,0,89.1,100.0,True,1950
+23010,Doon Express,Exp,KTW,HWH,7,1461,225,69,0,56,3,0,0,89.7,0.0,False,0
+54378,Bareilly Allahabad Passenger,Pass,BE,PRG,7,431,59,55,0,55,13,0,0,27.8,0.0,False,0
+55325,Lucknow Kasganj Passenger,Pass,LJN,KSJ,7,319,56,55,0,55,0,0,0,18.5,0.0,False,0
+13010,Doon Express,Exp,DDN,HWH,7,1557,239,77,69,53,2,0,3,90.8,100.0,True,2070
+19037,Awadh Express,Exp,BDTS,GKP,7,1844,266,65,86,52,6,10,1,96.9,100.0,True,2580
+19038,Awadh Express,Exp,GKP,BDTS,7,1844,266,66,86,52,6,10,1,96.9,100.0,True,2580
+13152,JammuTawi-Kolkata Chitpur Express,Exp,JAT,KOAA,7,1982,302,96,82,52,1,0,2,78.9,100.0,True,2378
+13009,Doon Express,Exp,HWH,DDN,7,1557,239,75,68,52,1,0,3,90.5,100.0,True,2040
+13020,Bagh Express,Exp,KGM,HWH,7,1521,235,63,64,52,1,0,0,91.9,100.0,True,1920
+13151,Kolkata Chitpur-JammuTawi Express,Exp,KOAA,JAT,7,1982,299,93,81,50,1,0,2,79.3,100.0,True,2430
+14084,Sikkim Mahananda Express,Exp,DLI,APDJ,7,1651,234,57,0,50,0,3,0,80.4,0.0,False,0
+14266,Dehradun Varanasi Janata Express,Exp,DDN,BSB,7,846,120,50,0,50,0,0,0,75.5,0.0,False,0
+13307,Ganga Sutlej Express,Exp,DHN,FZR,7,1599,225,72,71,49,3,0,2,87.3,100.0,True,2059
+14083,Sikkim Mahananda Express,Exp,APDJ,DLI,7,1651,234,56,0,49,0,3,0,83.6,0.0,False,0
+54476,Haridwar Delhi Passenger,Pass,HW,DLI,7,244,50,48,0,48,31,0,0,8.5,0.0,False,0
+14265,Varanasi Dehradun Janata Express,Exp,BSB,DDN,7,846,120,47,0,47,0,0,0,67.4,0.0,False,0
+13308,Ganga Sutlej Express,Exp,FZR,DHN,7,1599,225,69,68,46,3,0,2,86.8,100.0,True,2040
+51823,Farukhabad Allahabad kanpur Passenger,Pass,ALD,FBD,7,334,55,46,0,46,0,0,0,82.2,0.0,False,0
+53132,Muzaffarpur Sealdah Passenger,Pass,MFP,SDAH,7,568,102,71,0,46,0,0,0,62.9,0.0,False,0
+54334,Lucknow Varanasi Passenger,Pass,LKO,BSB,7,347,49,46,0,46,5,0,0,17.8,0.0,False,0
+54333,Varanasi Lucknow Passenger,Pass,BSB,LKO,7,333,49,46,0,46,5,0,0,17.8,0.0,False,0
+53522,Varanasi-Asansol Passenger,Pass,BSB,ASN,7,489,71,60,0,46,0,0,0,44.1,0.0,False,0
+15273,Satyagraha Express,Exp,RXL,DLI,7,964,131,46,45,45,6,10,0,95.6,100.0,True,1350
+15274,Satyagraha Express,Exp,DLI,RXL,7,964,131,46,45,45,6,10,0,95.6,100.0,True,1350
+15610,Awadh Assam Express,Exp,LGH,GHY,7,2559,349,72,0,44,0,1,0,100.0,0.0,False,0
+51824,Farrukhabad Allahabad Passenger,Pass,FBD,ALD,7,334,55,44,0,44,0,0,0,79.1,0.0,False,0
+52255,Gonda Bareilly Passenger,Pass,GD,BRY,7,455,46,44,0,44,42,0,0,18.6,0.0,False,0
+54472,Rishikesh Delhi Passenger,Pass,RKSH,DLI,7,311,46,45,0,44,22,0,0,40.9,0.0,False,0
+15609,Awadh Assam Express,Exp,GHY,LGH,7,2559,349,72,0,43,0,1,0,100.0,0.0,False,0
+54475,Haridwar Passenger,Pass,DLI,HW,7,244,49,43,0,43,30,0,0,4.8,0.0,False,0
+54471,Delhi Rishikesh Passenger,Pass,DLI,RKSH,7,311,46,43,0,42,22,0,0,40.5,0.0,False,0
+11123,Barauni-Gwalior Mail,Mail,BJU,GWL,7,1055,146,47,42,41,0,0,1,82.6,100.0,True,1260
+54076,Delhi - Sitapur Cant Passenger,Pass,DLI,SPC,7,409,64,41,0,41,0,0,0,25.0,0.0,False,0
+15707,Amrapali Express,Exp,KIR,ASR,7,1805,256,48,54,40,0,1,0,97.9,100.0,True,1620
+51820,Allahabad Jhansi Passenger,Pass,ALD,JHS,7,390,41,40,0,40,35,0,0,92.3,0.0,False,0
+13005,Howrah-Amritsar Mail,Mail,HWH,ASR,7,1910,292,57,58,39,0,0,2,89.3,100.0,True,1740
+13006,Amritsar Howrah Mail,Mail,ASR,HWH,7,1910,292,55,57,39,0,0,2,88.9,100.0,True,1710
+11124,Gwalior Barauni Mail,Mail,GWL,BJU,7,1055,146,46,40,39,0,0,1,82.2,100.0,True,1200
+14370-Slip,Triveni Express Slip,Exp,BE,BRWD,7,862,101,40,0,39,18,0,0,79.5,0.0,False,0
+51819,Jhansi Allahabad Passenger,Pass,JHS,ALD,7,390,41,39,0,39,34,0,0,89.5,0.0,False,0
+54256,LUCKNOW - VARANASI PASSENGER,Pass,LKO,BSB,7,301,42,39,0,39,0,0,0,31.6,0.0,False,0
+55322,RAMNAGAR - VARANASI Passenger,Pass,RMR,BSB,7,705,108,39,0,39,2,0,0,71.1,0.0,False,0
+55326,KASGANJ LUCKNOW PASS,Pass,KSJ,LJN,7,319,50,39,0,39,0,0,0,42.1,0.0,False,0
+15708,Amrapali Express,Exp,ASR,KIR,7,1805,253,49,54,38,0,1,0,95.8,100.0,True,1620
+53030,Bhagalpur Azimganj Passenger,Pass,BGP,AZ,7,226,43,40,0,38,0,1,0,71.8,0.0,False,0
+13008,Udyan Abha Toofan Express,Exp,MGS,HWH,7,755,130,49,0,38,0,0,0,89.6,0.0,False,0
+53624,GAYA - JHAJHA Passenger,Pass,GAYA,JAJ,7,182,42,38,0,38,0,17,0,13.5,0.0,False,0
+54075,Sitapur Delhi Passenger,Pass,SPC,DLI,7,409,64,38,0,38,0,0,0,29.7,0.0,False,0
+54255,VARANASI - LUCKNOW PASSENGER,Pass,BSB,LKO,7,257,43,38,0,38,0,0,0,24.3,0.0,False,0
+55209,Sonepur Gorakhpur Passenger,Pass,SEE,GKP,7,369,50,38,0,38,7,18,0,29.7,0.0,False,0
+53029,Azimganj Bhagalpur Passenger,Pass,AZ,BGP,7,226,42,41,0,38,0,1,0,65.0,0.0,False,0
+14006,Lichhavi Express,Exp,ANVT,SMI,7,1285,191,40,39,37,7,0,2,87.2,100.0,True,1170
+24370-Slip,Triveni Express Slip,Exp,BE,BRWD,7,862,101,38,0,37,17,0,0,83.8,0.0,False,0
+53361,Barka Kana Varanasi Passenger,Pass,BRKA,BSB,7,456,60,55,0,37,0,0,0,24.1,0.0,False,0
+84369,Tribeni Link Express,Exp,BRWD,BE,7,862,101,38,0,37,17,0,0,78.4,0.0,False,0
+15018,GORAKHPUR - MUMBAI LTT Kashi Exp,Exp,GKP,LTT,7,1714,230,71,70,36,15,0,1,91.4,100.0,True,2100
+14005,Lichhavi Express,Exp,SMI,ANVT,7,1285,191,39,38,36,7,0,2,89.5,100.0,True,1140
+15204,Lucknow-Barauni Express,Exp,LJN,BJU,7,674,103,37,36,36,0,0,0,100.0,100.0,True,1080
+14163-Slip,Sangam Express Slip,Exp,ALD,DDN,7,863,115,36,0,36,4,0,0,85.7,0.0,False,0
+14265-Slip,Varanasi-Ramnagar Express Slip,Exp,BSB,RMR,7,705,102,36,0,36,2,0,0,65.7,0.0,False,0
+15018-Slip,Gorakhpur -Kolhapur Slip,Exp,GKP,KOP,7,2108,245,89,0,36,15,0,0,85.2,0.0,False,0
+24370,Triveni Express,Exp,BE,SKTN,7,741,94,36,0,36,18,0,0,71.4,0.0,False,0
+51813,Jhansi Lucknow Passenger,Pass,JHS,LKO,7,294,39,36,0,36,0,0,0,11.4,0.0,False,0
+53207,Islampur Buxar Passenger,Pass,IPR,BXR,7,181,37,36,0,36,0,4,0,48.6,0.0,False,0
+53021,Azimganj Bhagalpur Passenger,Pass,AZ,BGP,7,226,43,38,0,36,0,1,0,75.7,0.0,False,0
+15017,MUMBAI LTT - GORAKHPUR Kashi Exp,Exp,LTT,GKP,7,1714,230,72,69,35,15,0,1,88.7,100.0,True,2070
+15203,Barauni-Lucknow Express,Exp,BJU,LJN,7,674,103,37,35,35,0,0,0,100.0,100.0,True,1050
+14370,Triveni Express,Exp,BE,SGRL,7,723,91,35,0,35,16,0,0,76.5,0.0,False,0
+15209,SAHARSA - AMRITSAR Jan Seva Exp,Exp,SHC,ASR,7,1521,260,45,0,35,0,10,0,79.5,0.0,False,0
+18238-Slip,Chhattisgarh Express Slip,Exp,ASR,CWA,7,1557,190,75,0,35,8,0,0,74.3,0.0,False,0
+24369,Triveni Express,Exp,SKTN,BE,7,742,94,35,0,35,18,0,0,70.6,0.0,False,0
+53022,Bhagalpur Azimganj Passenger,Pass,BGP,AZ,7,226,42,38,0,35,0,1,0,70.3,0.0,False,0
+54539,Nizamuddin Ambala Passenger,Pass,NZM,UMB,7,278,46,42,0,35,22,0,0,39.0,0.0,False,0
+59386-Slip,Panchvalley Passenger Slip1,Pass,CWA,ASR,7,1545,189,69,0,35,7,0,0,80.9,0.0,False,0
+15027,Maurya Express,Exp,HTE,GKP,7,857,132,49,54,34,0,0,0,95.8,100.0,True,1620
+15028,Maurya Express,Exp,GKP,HTE,7,864,132,49,52,34,0,0,0,95.8,100.0,True,1560
+18626,Hatia-Patna Super Express,Exp,HTE,PNBE,7,415,55,19,49,34,0,15,2,100.0,100.0,True,1470
+18625,Patna-Hatia Super Express,Exp,PNBE,HTE,7,418,55,19,47,34,0,15,2,100.0,100.0,True,1410
+15008,Krishak Express,Exp,LJN,MUV,7,513,78,38,34,34,10,0,0,97.3,100.0,True,986
+11039-Slip,Kolhapur-Gorakhpur Express Slip,Exp,KOP,GKP,7,2107,247,91,0,34,14,0,0,87.8,0.0,False,0
+14258,Kashi Vishwanath Express,Exp,NDLS,BSB,7,794,119,34,0,34,0,0,0,87.9,0.0,False,0
+51814,Lucknow-Jhansi Passenger,Pass,LKO,JHS,7,294,39,34,0,34,0,0,0,6.1,0.0,False,0
+54078,Shajahanpur Passenger Slip Ex Bareilly,Pass,DLI,BE,7,274,47,34,0,34,16,0,0,27.3,0.0,False,0
+55132,Manduadih Chhapra Passenger,Pass,MUV,CPR,7,209,35,34,0,34,20,0,0,15.2,0.0,False,0
+55021,Samastipur Siwan InterCity Fast Passenger,Pass,SPJ,SV,7,226,37,34,0,34,0,0,0,54.5,0.0,False,0
+55014,Manduadih Chhapra Passenger,Pass,MUV,CPR,7,209,35,34,0,34,20,0,0,15.2,0.0,False,0
+18237,Chhattisgarh Express,Exp,BSP,ASR,7,2008,249,83,90,33,7,0,3,84.1,100.0,True,2700
+18238,Chhattisgarh Express,Exp,ASR,BSP,7,2022,250,86,83,33,8,0,3,82.4,100.0,True,2490
+14369,Tribeni Express,Exp,SGRL,BE,7,723,91,33,0,33,15,0,0,75.0,0.0,False,0
+18102-Slip,Jammu-Tata Muri Express Slip,Exp,JAT,TATA,7,2026,265,69,0,33,6,0,0,85.3,0.0,False,0
+51911,Delhi Shamli Saharanpur Passenger,Pass,DLI,SRE,7,164,35,33,0,33,30,0,0,3.1,0.0,False,0
+54304,Kalka Delhi Passenger,Pass,KLK,DLI,7,337,47,47,0,33,22,0,0,39.1,0.0,False,0
+54506,Ambala Delhi Passenger,Pass,UMB,DLI,7,268,40,39,0,33,22,0,0,36.8,0.0,False,0
+54505,Delhi Ambala Passenger,Pass,DLI,UMB,7,268,40,40,0,33,22,0,0,38.5,0.0,False,0
+55013,Chhapra Varanasi Passenger,Pass,CPR,BSB,7,205,34,33,0,33,19,0,0,15.6,0.0,False,0
+55131,Chhapra Varanasi Passenger,Pass,CPR,BSB,7,205,34,33,0,33,19,0,0,15.6,0.0,False,0
+55329,Shikohabad Farrukhabad Passenger,Pass,SKB,KSJ,7,214,33,33,0,33,15,0,0,9.4,0.0,False,0
+15211,DARBHANGA - AMRITSAR Jan Nayak Exp,Exp,DBG,ASR,7,1499,246,46,43,32,2,11,0,84.4,100.0,True,1290
+12391,Shramjeevi Express,SF,RGD,NDLS,7,1103,170,32,33,32,0,5,1,87.1,100.0,True,990
+12392,Shramjeevi Express,SF,NDLS,RGD,7,1103,170,32,33,32,0,5,1,87.1,100.0,True,990
+15007,Krishak Express,Exp,MUV,LJN,7,513,77,37,32,32,10,0,0,97.2,100.0,True,960
+15212,AMRITSAR - DARBHANGA Jan Nayak Exp,Exp,ASR,DBG,7,1499,246,42,0,32,2,10,0,80.5,0.0,False,0
+51912,Saharanpur Delhi Passenger,Pass,SRE,DLI,7,164,35,32,0,32,29,0,0,3.2,0.0,False,0
+52243,PILIBHIT - AISHBAGH PASSENGER,Pass,PBE,ASSH,7,316,38,32,0,32,31,0,0,0.0,0.0,False,0
+54109,Mughal Sarai Faizabad Passenger,Pass,MGS,FD,7,223,35,32,0,32,5,0,0,12.9,0.0,False,0
+54540,Ambala Delhi Passenger,Pass,UMB,NZM,7,278,45,39,0,32,19,0,0,28.9,0.0,False,0
+55119,Gorakhpur Varanasi Passenger,Pass,GKP,BSB,7,231,32,32,0,32,18,0,0,41.9,0.0,False,0
+55535,Katihar Darbhanga Passenger,Pass,KIR,DBG,7,266,34,32,0,32,0,7,0,64.5,0.0,False,0
+55711,Malda Town New Jalpaiguri Passenger,Pass,MLDT,NJP,7,232,40,40,0,32,0,0,0,7.7,0.0,False,0
+55712,New Jalpaiguri Malda Town Passenger,Pass,NJP,MLDT,7,232,40,40,0,32,0,0,0,7.7,0.0,False,0
+55029,Muzaffarpur Gorakhpur Passenger,Pass,MFP,GKP,7,310,41,32,0,32,7,20,0,29.0,0.0,False,0
+52244,AISHBAGH - PILIBHIT PASSENGER,Pass,ASSH,PBE,7,316,34,32,0,32,31,0,0,0.0,0.0,False,0
+11108,Varanasi-Gwalior Bundelkhand Express,Exp,BSB,GWL,7,624,67,36,34,31,16,0,3,82.9,100.0,True,1020
+14257,Kashi Vishwanath Express,Exp,BSB,NDLS,7,794,119,31,0,31,0,0,0,83.3,0.0,False,0
+15210,AMRITSAR - SAHARSA Jan Seva Exp,Exp,ASR,SHC,7,1533,260,41,0,31,0,7,0,85.0,0.0,False,0
+53362,Varanasi-Barkakana Passenger,Pass,BSB,BRKA,7,456,60,49,0,31,0,0,0,29.2,0.0,False,0
+18621,Patliputra Express,Exp,PNBE,HTE,7,547,89,42,43,30,0,0,1,85.4,100.0,True,1290
+14217,Unchahar Express,Exp,ALD,CDG,7,913,126,41,41,30,14,0,1,95.0,100.0,True,1230
+18622,Patliputra Express,Exp,HTE,PNBE,7,547,89,42,43,30,0,0,1,85.4,100.0,True,817
+51901,Agra Delhi Passenger,Pass,AGC,DLI,7,197,31,30,0,30,0,0,0,51.7,0.0,False,0
+51902,Delhi Agra Passenger,Pass,DLI,AGC,7,197,31,30,0,30,0,0,0,51.7,0.0,False,0
+52203,Kasganj Tanakpur Passenger,Pass,KSJF,TPU,7,223,33,31,0,30,26,0,1,16.7,0.0,False,0
+52204,Tanakpur-Bareilly Passenger,Pass,TPU,KSJF,7,223,33,31,0,30,26,0,1,16.7,0.0,False,0
+53228,Kamla Ganga Fast Passenger,Pass,PNBE,DBG,7,197,37,30,0,30,0,0,0,86.2,0.0,False,0
+53403,Rampurhat Gaya Passenger,Pass,RPH,GAYA,7,435,50,30,0,30,0,2,0,75.9,0.0,False,0
+53654,Gaya Patna Passenger MEMU,Pass,GAYA,PNBE,7,92,30,30,0,30,0,15,0,86.2,0.0,False,0
+54110,Faizabad Mughal Sarai Passenger,Pass,FD,MGS,7,223,35,30,0,30,4,0,0,20.7,0.0,False,0
+54325,Sitapur Kanpur DMU,Pass,SCC,CNB,7,186,31,30,0,30,22,0,0,10.3,0.0,False,0
+55120,Varanasi Gorakhpur Passenger,Pass,BSB,GKP,7,231,32,30,0,30,16,0,0,48.3,0.0,False,0
+55150,Manduadih-Gorakhpur Passenger,Pass,MUV,GKP,7,235,33,30,0,30,16,0,0,51.7,0.0,False,0
+55554,Samastipur Dauram Madhepura Passenger,Pass,SPJ,DMH,7,158,30,30,0,30,0,11,0,27.6,0.0,False,0
+53131,Sealdah Muzaffarpur Fast Passenger,Pass,SDAH,MFP,7,576,99,46,0,30,0,0,0,68.9,0.0,False,0
+14218,Chandigarh Allahabad Unchahar Express,Exp,CDG,ALD,7,913,126,37,41,29,13,0,1,88.9,100.0,True,1230
+14511-Slip,Allahabad-Saharanpur Nauchandi Express Slip,Exp,ALD,KRJ,7,695,100,29,0,29,15,0,0,78.6,0.0,False,0
+23347,Palamu Express,Exp,SGRL,PNBE,7,481,58,29,0,29,5,5,0,82.1,0.0,False,0
+51913,DELHI - SAHARANPUR Passenger,Pass,DLI,SRE,7,164,37,29,0,29,26,0,0,0.0,0.0,False,0
+51883,Bina Gwalior Passenger,Pass,BINA,GWL,7,345,29,29,0,29,0,0,0,82.1,0.0,False,0
+51884,Gwalior Bina Passenger,Pass,GWL,BINA,7,345,29,29,0,29,0,0,0,82.1,0.0,False,0
+52237,PILIBHIT - AISHBAGH PASS,Pass,PBE,ASSH,7,258,35,29,0,29,29,0,0,0.0,0.0,False,0
+23040,Rajgir Howrah Passenger,Pass,RGD,HWH,7,552,98,39,0,29,0,8,0,84.2,0.0,False,0
+53653,Patna Gaya Passenger,Pass,PNBE,GAYA,7,92,29,29,0,29,0,15,0,89.3,0.0,False,0
+54254,Lucknow Pratapgarh,Pass,LKO,PRG,7,225,32,29,0,29,6,0,0,10.7,0.0,False,0
+55207,Muzaffarpur Gorakhpur Passenger,Pass,MFP,GKP,7,310,41,29,0,29,7,17,0,42.9,0.0,False,0
+55149,Gorakhpur Manduadih Passenger,Pass,GKP,MUV,7,235,33,29,0,29,16,0,0,46.4,0.0,False,0
+63207,Jhajha Patna Passenger MEMU,MEMU,JAJ,PNBE,7,176,35,29,0,29,0,0,0,82.1,0.0,False,0
+63208,Patna Jhajha Passenger MEMU,MEMU,PNBE,JAJ,7,176,35,29,0,29,0,0,0,82.1,0.0,False,0
+13024,Gaya-Howrah Express,Exp,GAYA,HWH,7,654,99,31,33,28,0,7,0,96.7,100.0,True,990
+13023,Howrah-Gaya Express,Exp,HWH,GAYA,7,654,99,31,34,28,0,7,0,96.7,100.0,True,986
+14235,Varanasi Bareilly Express,Exp,BSB,BE,7,559,78,45,29,28,2,0,1,40.9,100.0,True,522
+13039,Howrah-Rajgir Express Slip,Exp,HWH,RGD,7,552,98,37,0,28,0,8,0,83.3,0.0,False,0
+14512,Saharanpur-Allahabad Nauchandi Express,Exp,SRE,ALD,7,774,111,28,0,28,13,0,0,96.3,0.0,False,0
+14511,Allahabad-Saharanpur Nauchandi Express,Exp,ALD,SRE,7,774,111,28,0,28,14,0,0,96.3,0.0,False,0
+19709,JAIPUR - KAMAKHYA Kavi Guru Exp,Exp,JP,KYQ,7,2212,342,37,0,28,0,1,0,88.9,0.0,False,0
+54316,Saharanpur Moradabad Passenger,Pass,SRE,MB,7,194,31,28,0,28,0,0,0,0.0,0.0,False,0
+51810,Tundla Kanpur Passenger,Pass,TDL,CNB,7,232,29,28,0,28,0,0,0,7.4,0.0,False,0
+52240,AISHBAGH - TIKUNIA PASSENGER,Pass,ASSH,TQN,7,267,32,28,0,28,27,0,0,0.0,0.0,False,0
+53227,Darbhanga-Patna Kamala Ganga Fast Passenger,Pass,DBG,PNBE,7,196,39,28,0,28,0,0,0,81.5,0.0,False,0
+54077,Bareilly Delhi Passenger,Pass,BE,DLI,7,274,47,28,0,28,16,0,0,40.7,0.0,False,0
+54473,Delhi Saharanpur Passenger,Pass,DLI,SRE,7,195,33,28,0,28,18,0,0,63.0,0.0,False,0
+54521,Delhi Saharanpur Passenger,Pass,DLI,SRE,7,187,28,28,0,28,22,0,0,51.9,0.0,False,0
+54522,Saharanpur Delhi Passenger,Pass,SRE,DLI,7,187,28,28,0,28,22,0,0,51.9,0.0,False,0
+55536,Darbhanga Katihar Passenger,Pass,DBG,KIR,7,267,33,28,0,28,0,5,0,77.8,0.0,False,0
+63209,Jhajha Patna MEMU,MEMU,JAJ,PNBE,7,176,35,28,0,28,0,0,0,81.5,0.0,False,0
+63212,Patna-Jhajha Passenger MEMU,MEMU,PNBE,JAJ,7,176,35,28,0,28,0,0,0,81.5,0.0,False,0
+55539,Katihar Hajipur Passenger,Pass,KIR,HJP,7,268,33,28,0,28,0,13,0,48.1,0.0,False,0
+11061,MUMBAI LTT - DARBHANGA Pawan Exp,Exp,LTT,DBG,7,1791,278,37,45,27,8,0,2,88.9,100.0,True,1350
+15159,Sarnath Express,Exp,CPR,DURG,7,1083,140,44,44,27,11,0,1,88.4,100.0,True,1320
+15160,Sarnath Express,Exp,DURG,CPR,7,1083,140,40,44,27,11,0,1,89.7,100.0,True,1320
+11062,DARBHANGA - MUMBAI LTT Pawan Exp,Exp,DBG,LTT,7,1791,278,34,43,27,8,0,2,87.9,100.0,True,1290
+13022,Mithila Express,Exp,RXL,HWH,7,693,112,41,36,27,0,8,0,75.0,100.0,True,1080
+18183,Tata-Danapur Express,Exp,TATA,DNR,7,512,83,36,37,27,0,0,0,94.3,100.0,True,1036
+18184,Danapur-Tatanagar Express,Exp,DNR,TATA,7,512,84,35,36,27,0,0,0,94.1,100.0,True,1008
+15010,Chitrakoot Express,Exp,JBP,LJN,7,582,69,27,28,27,19,0,1,84.6,100.0,True,840
+15009,Chitrakoot Express,Exp,LJN,JBP,7,582,69,27,28,27,19,0,1,80.8,100.0,True,812
+13402,InterCity Express,Exp,DNR,BGP,7,231,45,27,27,27,0,0,0,100.0,100.0,True,729
+13401,InterCity Express,Exp,BGP,DNR,7,231,45,27,27,27,0,0,0,100.0,100.0,True,675
+18191,Utsarg Express,Exp,CPR,CPA,7,549,77,27,0,27,0,0,0,92.3,0.0,False,0
+18192,Utsarg Express,Exp,CPA,CPR,7,549,77,27,0,27,0,0,0,88.5,0.0,False,0
+19710,KAMAKHYA - JAIPUR Kavi Guru Exp,Exp,KYQ,JP,7,2212,342,37,0,27,0,1,0,88.9,0.0,False,0
+51190,ALLAHABAD - ITARSI Passenger,Pass,ALD,ET,7,611,72,58,0,27,11,0,0,86.0,0.0,False,0
+51809,Kanpur Tundla Passenger,Pass,CNB,TDL,7,232,29,27,0,27,0,0,0,11.5,0.0,False,0
+52257,Gonda Mailani Passenger,Pass,GD,MLN,7,330,27,27,0,27,26,0,0,19.2,0.0,False,0
+52258,Mailani Gonda Passenger,Pass,MLN,GD,7,330,27,27,0,27,26,0,0,19.2,0.0,False,0
+54155,Manikpur Kanpur Passenger,Pass,MKP,CNB,7,267,30,27,0,27,24,0,0,61.5,0.0,False,0
+54156,Kanpur Manikpur Passenger,Pass,CNB,MKP,7,259,30,27,0,27,24,0,0,61.5,0.0,False,0
+54253,Prayag Ghat Lucknow Passenger,Pass,PRG,LKO,7,225,32,27,0,27,7,0,0,7.7,0.0,False,0
+54351,Aligarh Bareilly Passenger,Pass,ALJN,BE,7,167,27,27,0,27,25,0,0,19.2,0.0,False,0
+54352,Bareilly Aligarh Passenger,Pass,BE,ALJN,7,160,27,27,0,27,25,0,0,19.2,0.0,False,0
+54272,Mughal Sarai-Sasaram-Arrah Passenger,Pass,MGS,ARA,7,198,27,27,0,27,0,11,0,11.5,0.0,False,0
+54354,BAREILLY - ALIGARH PASSENGER,Pass,BE,ALJN,7,160,27,27,0,27,25,0,0,19.2,0.0,False,0
+54474,Saharanpur Delhi Passenger,Pass,SRE,DLI,7,196,33,27,0,27,17,0,0,69.2,0.0,False,0
+63211,JASIDIH - PATNA MEMU,MEMU,JSME,PNBE,7,176,57,27,0,27,0,0,0,76.9,0.0,False,0
+52238,AISHBAGH - PILIBHIT PASS,Pass,ASSH,PBE,7,256,35,27,0,27,26,0,0,0.0,0.0,False,0
+13348-Slip,Palamau Express Slip Slip,Exp,PNBE,SGRL,7,481,58,27,0,27,5,4,0,76.9,0.0,False,0
+51189,ITARSI - ALLAHABAD Passenger,Pass,ET,ALD,7,612,72,64,0,27,10,0,0,87.3,0.0,False,0
+55540,Hajipur-Katihar Passenger,Pass,HJP,KIR,7,268,33,27,0,27,0,13,0,57.7,0.0,False,0
+63241,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,28,27,0,27,0,14,0,76.9,0.0,False,0
+18477,Utkal Express,Exp,PURI,HW,7,2379,250,53,76,26,6,0,2,94.2,100.0,True,2280
+18478,Utkal Express,Exp,HW,PURI,7,2378,251,55,76,26,6,0,2,92.6,100.0,True,2280
+15658,GUWAHATI - KOLKATA SEALDAH KanchanJungha Exp,Exp,GHY,SDAH,7,975,181,31,44,26,0,0,2,93.3,100.0,True,1320
+15003,Chauri Chaura Express,Exp,CPA,GKP,7,552,83,31,29,26,10,0,3,83.3,100.0,True,870
+12553,Vaishali SF Express,SF,BJU,NDLS,7,1185,175,21,26,26,0,2,0,95.0,100.0,True,780
+12554,Vaishali SF Express,SF,NDLS,BJU,7,1185,175,21,26,26,0,2,0,95.0,100.0,True,780
+13244,Dehri On Sone Patna InterCity Express,Exp,DOS,PNBE,7,177,26,20,26,26,0,9,0,100.0,100.0,True,754
+13243,Patna Dehri On Sone InterCity Express,Exp,PNBE,DOS,7,177,26,20,26,26,0,9,0,100.0,100.0,True,676
+15004,Chauri Chaura Express,Exp,GKP,CPA,7,552,83,27,29,26,10,0,3,80.8,100.0,True,522
+54056,Delhi Moradabad Passenger,Pass,DLI,MB,7,175,29,26,0,26,0,0,0,20.0,0.0,False,0
+54315,Moradabad Sahranpur Passenger,Pass,MB,SRE,7,194,31,26,0,26,0,0,0,0.0,0.0,False,0
+14055,DIBRUGARH - OLD DELHI Brahmaputra Exp,Mail,DBRG,DLI,7,2589,440,59,0,26,0,0,0,82.8,0.0,False,0
+52201,Kasganj Lalkuan Passenger,Pass,KSJF,LKKA,7,188,29,28,0,26,25,0,2,14.8,0.0,False,0
+54055,Moradabad Delhi Passenger,Pass,MB,DLI,7,164,28,26,0,26,0,0,0,20.0,0.0,False,0
+54271,Arrah-Sasaram-Mughal Sarai Passenger,Pass,ARA,MGS,7,198,27,26,0,26,0,10,0,12.0,0.0,False,0
+54326,KANPUR SITAPUR PASS,Pass,CNB,SCC,7,185,27,26,0,26,20,0,0,12.0,0.0,False,0
+54461,BANDIKUI - BAREILLY Passenger,Pass,BKI,BE,7,418,66,31,0,26,1,0,0,56.7,0.0,False,0
+55020,Gorakhpur Chhapra Passenger,Pass,GKP,CPR,7,180,26,26,0,26,0,0,0,68.0,0.0,False,0
+63210,PATNA - JHAJHA Passenger,MEMU,PNBE,JAJ,7,176,49,26,0,26,0,0,0,84.0,0.0,False,0
+24512,Khurja Allahabad Link Express,Exp,BSC,ALD,7,672,97,26,0,26,12,0,0,84.0,0.0,False,0
+55022,Siwan Samastipur Intercity Passenger,Pass,SV,SPJ,7,226,36,27,0,26,0,1,1,76.9,0.0,False,0
+15657,KOLKATA SEALDAH - GUWAHATI KanchanJungha Exp,Exp,SDAH,GHY,7,975,181,32,43,25,0,0,2,93.5,100.0,True,1161
+11107,Gwalior-Varanasi Bundelkhand Express,Exp,GWL,BSB,7,624,67,30,28,25,16,0,3,79.3,100.0,True,812
+14236,Bareilly Varanasi Express,Exp,BE,BSB,7,559,78,42,26,25,2,0,1,36.6,100.0,True,780
+15284,Janaki Express,Exp,JYG,SHC,7,245,32,11,26,25,0,10,1,100.0,100.0,True,780
+12189,JABALPUR - DELHI H NIZAMUDDIN Mahakoshal SF Exp,SF,JBP,NZM,7,961,114,29,29,25,7,0,1,92.9,100.0,True,580
+15283,Janaki Express,Exp,SHC,JYG,7,245,32,13,26,25,0,10,1,100.0,100.0,True,468
+14056,OLD DELHI - DIBRUGARH Brahmaputra Exp,Mail,DLI,DBRG,7,2589,450,59,0,25,0,0,0,82.8,0.0,False,0
+51117,Katni Chopan Mix Passenger,Pass,KTE,CPU,7,326,38,36,0,25,6,0,0,8.6,0.0,False,0
+52254,Mailani Gonda Passenger,Pass,MLN,GD,7,330,27,25,0,25,24,0,0,20.8,0.0,False,0
+52270,Gonda Anandnagar Passenger,Pass,GD,ANDN,7,179,25,25,0,25,24,0,0,37.5,0.0,False,0
+52271,Anand Nagar Gonda Passenger,Pass,ANDN,GD,7,179,25,25,0,25,24,0,0,37.5,0.0,False,0
+52272,Gonda Anandnagar Passenger,Pass,GD,ANDN,7,179,25,25,0,25,24,0,0,37.5,0.0,False,0
+52273,Anand Nagar Gonda Passenger,Pass,ANDN,GD,7,179,25,25,0,25,24,0,0,37.5,0.0,False,0
+52275,Anand Nagar Gonda Passenger,Pass,ANDN,GD,7,179,25,25,0,25,24,0,0,37.5,0.0,False,0
+53208,Buxar Islampur Passenger,Pass,BXR,IPR,7,181,26,25,0,25,0,3,0,75.0,0.0,False,0
+53204,Buxar Patna Passenger,Pass,BXR,PNBE,7,117,25,25,0,25,0,0,0,41.7,0.0,False,0
+52253,Gonda Mailani Passenger,Pass,GD,MLN,7,330,26,25,0,25,24,0,0,20.8,0.0,False,0
+55015,Sonpur-Narkatiaganj Passenger,Pass,SEE,NKE,7,219,30,25,0,25,0,15,0,20.8,0.0,False,0
+55019,Chhapra Gorakhpur Passenger,Pass,CPR,GKP,7,180,26,25,0,25,0,0,0,75.0,0.0,False,0
+53432,JAMALPUR RAMPURHAT PASS,Pass,JMP,SBG,7,127,26,25,0,25,0,0,0,79.2,0.0,False,0
+55330,Kasganj Shikohabad Passenger,Pass,KSJ,SKB,7,211,28,25,0,25,13,0,0,25.0,0.0,False,0
+53431,Sahibganj Jamalpur Passenger,Pass,SBG,JMP,7,135,26,25,0,25,0,0,0,79.2,0.0,False,0
+53415,Sahibganj Jamalpur Passenger,Pass,SBG,JMP,7,135,26,25,0,25,0,0,0,79.2,0.0,False,0
+53416,JAMALPUR RAMPURHAT PASS,Pass,JMP,SBG,7,127,26,25,0,25,0,0,0,79.2,0.0,False,0
+13201,RAJENDRA NAGAR PATNA - MUMBAI LTT Janta Exp,Exp,RJPB,LTT,7,1715,244,63,61,24,2,0,2,88.7,100.0,True,1647
+13021,Mithila Express,Exp,HWH,RXL,7,693,112,42,40,24,0,8,0,82.9,100.0,True,1200
+12190,DELHI H NIZAMUDDIN - JABALPUR Mahakoshal SF Exp,SF,NZM,JBP,7,961,116,29,28,24,7,0,1,89.3,100.0,True,560
+51118,Chopan Katni Passenger,Pass,CPU,KTE,7,326,37,34,0,24,6,0,0,9.1,0.0,False,0
+54391,ALIGARH - MORADABAD PASSENGER,Pass,ALJN,MB,7,142,24,24,0,24,22,0,0,8.7,0.0,False,0
+51815,Jhansi Agra Passenger,Pass,JHS,AGC,7,216,24,24,0,24,0,0,0,95.7,0.0,False,0
+51832,Agra Jhansi Passenger,Pass,AGC,JHS,7,216,24,24,0,24,0,0,0,95.7,0.0,False,0
+51825,Kanpur Farrukhabaad Passenger,Pass,CNB,FBD,7,140,25,24,0,24,0,0,0,17.4,0.0,False,0
+51914,SAHARANPUR - DELHI Passenger,Pass,SRE,DLI,7,164,37,24,0,24,21,0,0,8.7,0.0,False,0
+52208,Pilibhit Kasganj Passenger,Pass,PBE,KSJF,7,162,27,24,0,24,23,0,0,8.7,0.0,False,0
+52239,TIKUNIA - AISHBAGH PASSENGER,Pass,TQN,ASSH,7,269,29,24,0,24,24,0,0,0.0,0.0,False,0
+53050,Mokameh Howrah Passenger,Pass,MKA,HWH,7,455,81,47,0,24,0,0,0,84.8,0.0,False,0
+51816,Agra Jhansi Passenger,Pass,AGC,JHS,7,216,24,24,0,24,0,0,0,95.7,0.0,False,0
+53049,Howrah Mokameh Passenger,Pass,HWH,MKA,7,455,81,47,0,24,0,0,0,82.6,0.0,False,0
+53417,Barddhaman MaldaTown Passenger,Pass,BWN,MLDT,7,233,39,39,0,24,0,0,0,92.1,0.0,False,0
+53418,Malda Town Barddhaman Passenger,Pass,MLDT,BWN,7,233,39,39,0,24,0,0,0,92.1,0.0,False,0
+54157,Jhansi Kanpur Passenger,Pass,JHS,CNB,7,222,26,24,0,24,0,0,0,4.3,0.0,False,0
+54158,Kanpur Jhansi Passenger,Pass,CNB,JHS,7,214,26,24,0,24,0,0,0,4.3,0.0,False,0
+55002,Ayodhya Gorakhpur Passenger,Pass,AY,GKP,7,161,24,24,0,24,0,0,0,43.5,0.0,False,0
+55025,Gorakhpur Gonda Passenger,Pass,GKP,GD,7,152,24,24,0,24,0,0,0,39.1,0.0,False,0
+55026,Gonda Gorakhpur Passenger,Pass,GD,GKP,7,152,24,24,0,24,0,0,0,39.1,0.0,False,0
+55027,Gorakhpur Gonda Passenger,Pass,GKP,GD,7,152,24,24,0,24,0,0,0,39.1,0.0,False,0
+55028,Gonda Gorakhpur Passenger,Pass,GD,GKP,7,152,24,24,0,24,0,0,0,39.1,0.0,False,0
+55031,Gonda Lucknow Passenger,Pass,GD,LJN,7,126,24,24,0,24,0,0,0,26.1,0.0,False,0
+55032,Lucknow Gonda Passenger,Pass,LJN,GD,7,126,24,24,0,24,0,0,0,26.1,0.0,False,0
+55049,Gonda Lucknow Passenger,Pass,GD,LJN,7,126,24,24,0,24,0,0,0,26.1,0.0,False,0
+55050,Lucknow-Gonda Passenger,Pass,LJN,GD,7,126,24,24,0,24,0,0,0,26.1,0.0,False,0
+55134,Manduadih Ballia Passenger,Pass,MUV,BUI,7,144,24,24,0,24,20,0,0,8.7,0.0,False,0
+54101,Allahabad Kanpur Passenger,Pass,ALD,CNB,7,214,30,25,0,24,19,0,1,70.8,0.0,False,0
+55001,Gorakhpur Ayodhya Passenger,Pass,GKP,AY,7,161,24,24,0,24,0,0,0,43.5,0.0,False,0
+12333,Vibhuti Express,SF,HWH,ALY,7,882,150,26,33,23,1,0,3,76.0,100.0,True,990
+12334,Vibhuti Express,SF,ALY,HWH,7,882,150,28,33,23,1,0,3,81.5,100.0,True,990
+13105,Sealdah-Ballia Express,Exp,SDAH,BUI,7,679,116,29,32,23,0,4,0,78.6,100.0,True,960
+13106,Ballia-Sealdah Express,Exp,BUI,SDAH,7,679,117,27,32,23,0,4,0,80.8,100.0,True,960
+14114,Link Express,Exp,DDN,ALD,7,863,129,31,23,23,6,0,0,83.3,100.0,True,690
+14163,Sangam Express,Exp,ALD,MTC,7,639,85,28,23,23,3,0,0,85.2,100.0,True,690
+11065,MUMBAI LTT - DARBHANGA Pawan Exp,Exp,LTT,DBG,7,1880,273,40,0,23,8,0,0,82.1,0.0,False,0
+11066,DARBHANGA - MUMBAI LTT Pawan Exp,Exp,DBG,LTT,7,1880,273,38,0,23,8,0,0,89.2,0.0,False,0
+55123,Bhatani Manduadih Passenger,Pass,BTT,MUV,7,165,23,23,0,23,19,0,0,31.8,0.0,False,0
+55122,Manduadih Bhatni Passenger,Pass,MUV,BTT,7,165,23,23,0,23,19,0,0,31.8,0.0,False,0
+15645,MUMBAI LTT - GUWAHATI Exp,Exp,LTT,GHY,7,2594,396,46,0,23,0,1,0,88.9,0.0,False,0
+15646,GUWAHATI - MUMBAI LTT Exp,Exp,GHY,LTT,7,2594,396,48,0,23,0,1,0,89.4,0.0,False,0
+54307,Moradabad Delhi Passenger,Pass,MB,DLI,7,175,29,23,0,23,0,0,0,27.3,0.0,False,0
+51831,Jhansi Agra Passenger,Pass,JHS,AGC,7,216,24,23,0,23,0,0,0,90.9,0.0,False,0
+51826,Farrukhabad Kanpur Passenger,Pass,FBD,CNB,7,140,25,23,0,23,0,0,0,18.2,0.0,False,0
+51905,Delhi Shamli Passenger,Pass,DLI,SMQL,7,94,23,23,0,23,21,0,0,4.5,0.0,False,0
+52207,Kasganj Pilibhit Passenger,Pass,KSJF,PBE,7,162,26,24,0,23,23,0,1,13.0,0.0,False,0
+54057,Delhi Shamli Passenger,Pass,DLI,SMQL,7,94,23,23,0,23,21,0,0,4.5,0.0,False,0
+54294,Lucknow Partapgarh Passenger,Pass,LKO,PBH,7,173,25,23,0,23,0,0,0,9.1,0.0,False,0
+55036,SITAPUR -GONDA Pass,Pass,SCC,GD,7,250,25,23,0,23,1,0,0,0.0,0.0,False,0
+55137,Ballia Shahganj Passenger,Pass,BUI,SHG,7,168,23,23,0,23,0,0,0,22.7,0.0,False,0
+55327,Kanpur Farrukhabad Passenger,Pass,CNB,FBD,7,140,25,23,0,23,0,0,0,18.2,0.0,False,0
+55328,Farrukhabad Kanpur Passenger,Pass,FBD,CNB,7,140,25,23,0,23,0,0,0,13.6,0.0,False,0
+55530,Raxaul-Samastipur Passenger,Pass,RXL,SPJ,7,182,26,23,0,23,0,13,0,22.7,0.0,False,0
+55537,Katihar-Samastipur Passenger,Pass,KIR,SPJ,7,230,27,23,0,23,0,6,0,59.1,0.0,False,0
+55538,Samastipur-Katihar Passenger,Pass,SPJ,KIR,7,230,27,23,0,23,0,5,0,77.3,0.0,False,0
+53613,Gaya Mughal Sarai Fast Passenger,Pass,GAYA,MGS,7,205,30,23,0,23,0,0,0,72.7,0.0,False,0
+13202,MUMBAI LTT - RAJENDRA NAGAR PATNA Janta Exp,Exp,LTT,RJPB,7,1715,244,61,58,22,2,0,2,86.7,100.0,True,1740
+12367,Vikramshila Express,SF,BGP,ANVT,7,1206,175,19,23,22,0,0,1,94.4,100.0,True,690
+12368,Vikramshila Express,SF,ANVT,BGP,7,1206,175,19,23,22,0,0,1,94.4,100.0,True,690
+55121,Bhatni Varanasi Passenger,Pass,BTT,BSB,7,161,22,22,0,22,18,0,0,33.3,0.0,False,0
+15315,Gonda-Kasganj Gokul Express,Exp,GD,KSJ,7,499,48,22,0,22,19,0,0,42.9,0.0,False,0
+18181-Slip,Tata-Chapra Express Slip,Exp,TATA,KIR,7,600,82,33,0,22,0,3,0,90.6,0.0,False,0
+52274,Gonda Anandnagar Passenger,Pass,GD,ANDN,7,179,23,22,0,22,21,0,0,57.1,0.0,False,0
+53073,Rampurhat Sahibganj Passenger,Pass,RPH,SBG,7,133,22,22,0,22,0,0,0,100.0,0.0,False,0
+53074,Sahibganj Rampurhat Passenger,Pass,SBG,RPH,7,133,22,22,0,22,0,0,0,100.0,0.0,False,0
+53351,Barwadih-Chunar Passenger,Pass,BRWD,CAR,7,303,26,25,0,22,13,0,0,16.7,0.0,False,0
+53406,Sahibganj- Rampurhat Passenger,Pass,SBG,RPH,7,133,22,22,0,22,0,0,0,100.0,0.0,False,0
+53614,Mughal Sarai Gaya Fast Passenger,Pass,MGS,GAYA,7,205,30,22,0,22,0,0,0,71.4,0.0,False,0
+54293,Partapgarh Lucknow Passenger,Pass,PBH,LKO,7,173,25,22,0,22,0,0,0,4.8,0.0,False,0
+55007,Hajipur Thawe Passenger,Pass,HJP,THE,7,152,25,22,0,22,0,4,0,95.2,0.0,False,0
+55033,Sitapur Gonda Passenger,Pass,SPC,GD,7,163,25,22,0,22,0,0,0,0.0,0.0,False,0
+55133,Ballia Varanasi Passenger,Pass,BUI,BCY,7,137,22,22,0,22,19,0,0,4.8,0.0,False,0
+55139,Ballia Shahganj Passenger,Pass,BUI,SHG,7,168,22,22,0,22,0,0,0,23.8,0.0,False,0
+55210,Narkatiaganj Sonepur Passenger,Pass,NKE,SEE,7,219,30,22,0,22,0,12,0,33.3,0.0,False,0
+55529,Samastipur-Raxaul Passenger,Pass,SPJ,RXL,7,182,25,22,0,22,0,13,0,28.6,0.0,False,0
+55715,Katihar Siliguri Passenger,Pass,KIR,SGUJ,7,192,32,24,0,22,0,0,0,17.4,0.0,False,0
+55716,Siliguri Katihar Passenger,Pass,SGUJ,KIR,7,192,32,24,0,22,0,0,0,17.4,0.0,False,0
+53405,Rampurhat- Sahibganj Passenger,Pass,RPH,SBG,7,133,22,22,0,22,0,0,0,100.0,0.0,False,0
+53521,ASANSOL VARANASI PASSENGER,Pass,ASN,BSB,7,479,69,37,0,22,0,0,0,36.1,0.0,False,0
+55542,Phulwaria Hajipur Passenger,Pass,BHBR,HJP,7,0,25,22,0,22,1,3,0,85.7,0.0,False,0
+54353,ALIGARH - BAREILLY PASSENGER,Pass,ALJN,BE,7,160,22,22,0,22,20,0,0,28.6,0.0,False,0
+13347,Palamau Express,Exp,BRKA,PNBE,7,494,63,30,30,21,0,5,0,89.7,100.0,True,840
+13348,Palamau Express,Exp,PNBE,BRKA,7,494,63,29,30,21,0,5,0,89.3,100.0,True,810
+13410,InterCity Express,Exp,BGP,MLDT,7,178,23,12,21,21,0,0,0,100.0,100.0,True,630
+13409,InterCity Express,Exp,MLDT,BGP,7,178,23,12,21,21,0,0,0,100.0,100.0,True,609
+55124,Varanasi City- Bhatni Passenger,Pass,BCY,BTT,7,158,21,21,0,21,18,0,0,30.0,0.0,False,0
+14556,Delhi-Bareilly Express,Exp,DLI,BE,7,274,46,21,0,21,9,0,0,85.0,0.0,False,0
+14723,Kalindi Express,Exp,CNB,BNW,7,605,84,31,0,21,2,0,0,90.0,0.0,False,0
+15281,Kosi Express,Exp,SHC,PNBE,7,224,41,21,0,21,0,9,0,75.0,0.0,False,0
+15282,Kosi Express,Exp,PNBE,SHC,7,224,41,21,0,21,0,9,0,75.0,0.0,False,0
+15309,Rohilkhand Express,Exp,KSJF,ASH,7,421,52,21,0,21,17,0,0,75.0,0.0,False,0
+15310,Rohilkhand Express,Exp,ASH,KSJF,7,421,52,21,0,21,17,0,0,75.0,0.0,False,0
+15316,Kasganj-Gonda Gokul Express,Exp,KSJ,GD,7,498,48,21,0,21,18,0,0,55.0,0.0,False,0
+15609-Slip,Jivachh Link Express,Exp,GHY,DBG,7,877,114,33,0,21,0,1,0,100.0,0.0,False,0
+19048,BHAGALPUR - SURAT Tapti Ganga Exp,Exp,BGP,ST,7,1826,296,36,0,21,1,0,0,82.9,0.0,False,0
+54308,Delhi Moradabad Passenger,Pass,DLI,MB,7,175,29,21,0,21,0,0,0,30.0,0.0,False,0
+51675,Katni Chopan Fast Passenger,Pass,KTE,CPU,7,326,36,31,0,21,6,0,0,10.0,0.0,False,0
+51676,Chopan Katni Passenger,Pass,CPU,KTE,7,326,36,31,0,21,6,0,0,10.0,0.0,False,0
+51801,Mahoba Kanpur Pass,Pass,MBA,CNB,7,199,23,21,0,21,18,0,0,50.0,0.0,False,0
+51802,Kanpur Mahoba Passenger,Pass,CNB,MBA,7,191,23,21,0,21,18,0,0,50.0,0.0,False,0
+52202,Lalkuan Kasganj Passenger,Pass,LKKA,KSJF,7,188,29,22,0,21,19,0,1,23.8,0.0,False,0
+52206,Pilibhit Kasganj Passenger,Pass,PBE,KSJF,7,162,27,21,0,21,20,0,0,20.0,0.0,False,0
+52246,AISHBAGH - MAILANI PASSENGER,Pass,ASSH,MLN,7,192,24,21,0,21,20,0,0,5.0,0.0,False,0
+52269,Anand Nagar Gonda Fast Passenger,Pass,ANDN,GD,7,179,24,21,0,21,20,0,0,55.0,0.0,False,0
+53346,ALLAHABAD - CHOPAN Passenger,Pass,ALD,CPU,7,223,24,21,0,21,6,0,0,5.0,0.0,False,0
+53358,Dehari On Sone - Barkakana Passenger,Pass,DOS,BRKA,7,319,44,43,0,21,0,0,0,21.4,0.0,False,0
+54466,TUNDLA - FARRUKHABAD PASSENGER,Pass,TDL,FBD,7,389,21,21,0,21,15,0,0,0.0,0.0,False,0
+54341,Sharanpur Dehradun Passenger,Pass,SRE,DDN,7,132,21,21,0,21,0,0,0,45.0,0.0,False,0
+54392,MORADABAD - ALIGARH PASSENGER,Pass,MB,ALJN,7,172,24,21,0,21,20,0,0,15.0,0.0,False,0
+54465,FARRUKHABAD - TUNDLA PASSENGER,Pass,FBD,TDL,7,389,21,21,0,21,15,0,0,0.0,0.0,False,0
+54542,AMBALA MEERUT PASS,Pass,UMB,MTC,7,194,28,28,0,21,15,0,0,11.1,0.0,False,0
+54541,MEERUT AMBALA PASS,Pass,MTC,UMB,7,194,28,28,0,21,15,0,0,11.1,0.0,False,0
+55008,Thawe Hajipur Passenger,Pass,THE,SEE,7,147,23,22,0,21,0,5,1,90.5,0.0,False,0
+55126,Allahabad Varanasi Passenger,Pass,ALY,BSB,7,130,24,21,0,21,20,0,0,0.0,0.0,False,0
+55127,Varanasi Allahabad Passenger,Pass,BSB,ALY,7,130,24,21,0,21,20,0,0,0.0,0.0,False,0
+55129,Varanasi Allahabad Passenger,Pass,BSB,ALY,7,130,24,21,0,21,20,0,0,0.0,0.0,False,0
+55204,Gorakhpur Narkatiaganj Passenger,Pass,GKP,NKE,7,150,21,21,0,21,10,7,0,20.0,0.0,False,0
+13288,RAJENDRA NAGAR BIHAR - DURG South Bihar Exp,Exp,RJPB,DURG,7,1130,194,52,54,20,0,0,0,94.1,100.0,True,1620
+13287,DURG - RAJENDRA NAGAR South Bihar Exp,Exp,DURG,RJPB,7,1130,194,49,53,20,0,0,0,95.8,100.0,True,1590
+11058,Amritsar Dadar Express,Exp,ASR,DR,7,2037,271,88,84,20,0,0,4,89.7,100.0,True,1428
+12312,Kalka Mail,SF,KLK,HWH,7,1743,256,40,41,20,0,0,2,89.7,100.0,True,1230
+12311,Kalka Mail,SF,HWH,KLK,7,1743,256,39,40,20,0,0,2,89.5,100.0,True,1200
+55138,Shahganj Ballia Passenger,Pass,SHG,BUI,7,168,20,20,0,20,0,0,0,26.3,0.0,False,0
+12569,Jaynagar-Delhi AnandViharT Garib Rath,GR,JYG,ANVT,7,1252,183,20,0,20,0,0,0,84.2,0.0,False,0
+12570,Anand Vihar Terminus-Jaynagar Garib Rath Express,GR,ANVT,JYG,7,1252,183,20,0,20,0,0,0,84.2,0.0,False,0
+14724,Kalindi Express,Exp,BNW,CNB,7,605,84,30,0,20,2,0,0,86.2,0.0,False,0
+51828,Jhansi Itarsi Passenger,Pass,JHS,ET,7,383,45,42,0,20,0,0,0,17.1,0.0,False,0
+52205,Kasganj Pilibhit Passenger,Pass,KSJF,PBE,7,162,26,20,0,20,19,0,0,15.8,0.0,False,0
+52214,Mailani Bareilly Passenger,Pass,MLN,BRY,7,125,20,20,0,20,19,0,0,10.5,0.0,False,0
+52242,Aishbagh Mailani Passenger,Pass,ASH,MLN,7,193,23,20,0,20,17,0,0,10.5,0.0,False,0
+53345,CHOPAN - ALLAHABAD Passenger,Pass,CPU,ALD,7,223,24,20,0,20,5,0,0,5.3,0.0,False,0
+54060,Shamli Delhi Passenger,Pass,SMQL,DLI,7,94,22,20,0,20,18,0,0,5.3,0.0,False,0
+54105,Mughalsarai Allahabad Passenger,Pass,MGS,ALD,7,152,21,20,0,20,0,0,0,10.5,0.0,False,0
+54371,Prayag Faizabad Passenger,Pass,PRG,FD,7,151,21,20,0,20,15,0,0,15.8,0.0,False,0
+54372,Faizabad Prayag Passenger,Pass,FD,PRG,7,151,21,20,0,20,15,0,0,15.8,0.0,False,0
+54374,Faizabad Prayag Passenger,Pass,FD,PRG,7,151,21,20,0,20,15,0,0,15.8,0.0,False,0
+54373,Prayag Faizabad Passenger,Pass,PRG,FD,7,151,21,20,0,20,15,0,0,15.8,0.0,False,0
+55017,Chhapra-Mau Passenger,Pass,CPR,MAU,7,134,21,20,0,20,0,0,0,26.3,0.0,False,0
+55125,Manduadih Allahabad Passenger,Pass,MUV,ALY,7,126,23,20,0,20,20,0,0,0.0,0.0,False,0
+55128,Allahabad Manduadih Passenger,Pass,ALY,MUV,7,126,23,20,0,20,20,0,0,0.0,0.0,False,0
+55130,Allahabad Varanasi Passenger,Pass,ALY,MUV,7,126,23,20,0,20,20,0,0,0.0,0.0,False,0
+55140,Shahganj Ballia Passenger,Pass,SHG,BUI,7,168,20,20,0,20,0,0,0,26.3,0.0,False,0
+55555,Dauram Madhepura Samastipur Passenger,Pass,DMH,SPJ,7,158,20,20,0,20,0,9,0,15.8,0.0,False,0
+59386-Slip2,Panchvalley Passenger Slip2,Pass,CWA,GKP,7,1197,151,57,0,20,0,0,0,71.4,0.0,False,0
+51827,Itarsi Jhansi Passenger,Pass,ET,JHS,7,383,45,42,0,20,0,0,0,17.1,0.0,False,0
+19047,SURAT - BHAGALPUR Tapti Ganga Exp,Exp,ST,BGP,7,1824,296,35,0,20,1,0,0,82.4,0.0,False,0
+52213,Bareilly Mailani Passenger,Pass,BRY,MLN,7,125,21,20,0,20,19,0,0,10.5,0.0,False,0
+11057,Dadar Amritsar Express,Exp,DR,ASR,7,2037,271,88,79,19,0,0,4,90.8,100.0,True,1343
+12505,GUWAHATI - DELHI ANAND VIHAR North East Exp,SF,GHY,ANVT,7,1866,316,28,30,19,0,1,2,85.2,100.0,True,900
+15713,InterCity Express,Exp,KIR,PNBE,7,290,44,18,20,19,0,2,1,100.0,100.0,True,600
+12561,Swatantrata Sainani Express,SF,DBG,NDLS,7,1166,176,17,20,19,3,0,1,87.5,100.0,True,600
+14164,Sangam Express,Exp,MTC,ALD,7,639,85,23,19,19,4,0,0,86.4,100.0,True,570
+15037,Kanpur Kasganj Express,Exp,CNB,KSJ,7,247,38,17,19,19,0,0,0,93.8,100.0,True,570
+15714,InterCity Express,Exp,PNBE,KIR,7,290,42,17,20,19,0,2,1,93.8,100.0,True,560
+13419,Jan Sewa Express,Exp,BGP,MFP,7,240,36,16,19,19,0,0,0,100.0,100.0,True,513
+15038,Kasganj Kanpur Express,Exp,KSJ,CNB,7,247,38,17,19,19,0,0,0,93.8,100.0,True,513
+14041,DELHI SARAI ROHILLA - DEHRADUN Mussoorie Exp,Exp,DEE,DDN,7,339,55,19,19,19,4,0,0,94.4,100.0,True,513
+15039,Farrukhabad Kasganj Express,Exp,FBD,KSJ,7,107,14,8,19,19,0,0,0,100.0,100.0,True,475
+14042,DEHRADUN - DELHI SARAI ROHILLA Mussoorie Exp,Exp,DDN,DEE,7,339,55,19,19,19,4,0,0,94.4,100.0,True,437
+12203,Saharsa Amritsar Garib Rath,GR,SHC,ASR,7,1723,259,21,25,19,0,3,0,100.0,100.0,True,350
+12204,Amritsar Saharsa Garib Rath,GR,ASR,SHC,7,1723,258,22,25,19,0,3,0,100.0,100.0,True,325
+12435,DIBRUGARH TOWN - NEW DELHI Rajdhani Exp,Raj,DBRT,NDLS,7,2463,399,23,21,19,0,0,2,95.5,100.0,True,189
+12538,Bapudham Express,SF,MUV,MKI,7,465,62,12,21,19,5,9,2,81.8,100.0,True,189
+12436,NEW DELHI - DIBRUGARH TOWN Rajdhani Exp,Raj,NDLS,DBRT,7,2463,399,23,21,19,0,0,2,90.9,100.0,True,168
+12537,Bapudham Express,SF,MKI,MUV,7,465,62,12,21,19,5,9,2,81.8,100.0,True,168
+05650,Kamakhya - Mumbai LTT (Weekly) Special,Exp,KYQ,LTT,7,2613,334,40,0,19,1,1,0,84.6,0.0,False,0
+14555,Bareilly-Delhi Express,Exp,BE,DLI,7,274,45,19,0,19,7,0,0,88.9,0.0,False,0
+25610,Jivachh Link Express,Exp,DBG,GHY,7,877,113,31,0,19,0,1,0,96.7,0.0,False,0
+23225,InterCity Link Express,Exp,SHC,DNR,7,229,43,19,0,19,0,8,0,77.8,0.0,False,0
+23226,InterCity Link Express,Exp,DNR,SHC,7,229,43,19,0,19,0,8,0,77.8,0.0,False,0
+51805,Jhansi Banda Passenger,Pass,JHS,BNDA,7,191,19,19,0,19,17,0,0,94.4,0.0,False,0
+51806,Banda Jhansi Passenger,Pass,BNDA,JHS,7,191,19,19,0,19,17,0,0,94.4,0.0,False,0
+51811,Bina Jhansi Passenger,Pass,BINA,JHS,7,153,19,19,0,19,0,0,0,0.0,0.0,False,0
+51821,JHANSI - KHUJURAHO Passenger,Pass,JHS,KURJ,7,201,20,19,0,19,14,0,0,72.2,0.0,False,0
+54058,Shamli Delhi Passenger,Pass,SMQL,DLI,7,94,22,19,0,19,17,0,0,5.6,0.0,False,0
+54106,Allahabad Mughal Sarai Passenger,Pass,ALD,MGS,7,152,21,19,0,19,0,0,0,11.1,0.0,False,0
+54107,Allahabad Jaunpur Passenger,Pass,ALD,JNU,7,113,19,19,0,19,16,0,0,22.2,0.0,False,0
+54108,Allahabad Jaunpur Passenger,Pass,JNU,ALD,7,113,19,19,0,19,16,0,0,22.2,0.0,False,0
+54160,Banda Jhansi Passenger,Pass,BNDA,JHS,7,191,19,19,0,19,17,0,0,94.4,0.0,False,0
+54154,Kanpur Rae Bareli Passenger,Pass,CNB,RBL,7,167,22,19,0,19,14,0,0,83.3,0.0,False,0
+54264,Sultanpur Varanasi Passenger,Pass,SLN,BSB,7,155,23,19,0,19,1,0,0,11.1,0.0,False,0
+54265,Varanasi Sultanpur Passenger,Pass,BSB,SLN,7,155,23,19,0,19,1,0,0,11.1,0.0,False,0
+54266,Sultanpur Varanasi Passenger,Pass,SLN,BSB,7,155,23,19,0,19,1,0,0,11.1,0.0,False,0
+54462,BAREILLY - BANDIKUI Passenger,Pass,BE,BKI,7,160,66,19,0,19,17,0,0,44.4,0.0,False,0
+55034,Gonda Sitapur Passenger,Pass,GD,SCC,7,159,26,19,0,19,0,0,0,0.0,0.0,False,0
+55035,GONDA - SITAPUR Pass,Pass,GD,SCC,7,159,25,19,0,19,0,0,0,0.0,0.0,False,0
+53615,Jamalpur Gaya Passenger,Pass,JMP,GAYA,7,181,20,19,0,19,0,7,0,88.9,0.0,False,0
+55135,AZAMGARH MANDUADIH PASS,Pass,AMH,MUV,7,140,19,19,0,19,12,0,0,33.3,0.0,False,0
+55556,Samastipur Dauram Madhepura Passenger,Pass,SPJ,DMH,7,158,20,19,0,19,0,9,0,16.7,0.0,False,0
+54159,Jhansi Banda Passenger,Pass,JHS,BNDA,7,191,19,19,0,19,17,0,0,94.4,0.0,False,0
+05649,Mumbai LTT - Kamakhya (Weekly) Special,Exp,LTT,KYQ,7,2665,334,41,0,19,1,1,0,87.5,0.0,False,0
+53404,Gaya Jamalpur Passenger,Pass,GAYA,JMP,7,183,20,19,0,19,0,7,0,88.9,0.0,False,0
+83112,Danapur Giridih Express,Exp,DNR,GRD,7,298,47,19,0,19,0,0,0,72.2,0.0,False,0
+11071,Kamayani Express,Exp,LTT,BSB,7,1640,200,39,49,18,5,0,3,84.2,100.0,True,1470
+12506,DELHI ANAND VIHAR - GUWAHATI North East Exp,SF,ANVT,GHY,7,1867,316,27,29,18,0,1,2,84.6,100.0,True,870
+13331,Dhanbad Patna Express,Exp,DHN,PNBE,7,373,62,16,22,18,0,0,0,100.0,100.0,True,660
+13332,Patna Dhanbad Express,Exp,PNBE,DHN,7,373,62,16,22,18,0,0,0,100.0,100.0,True,660
+12487,Seemanchal Express,SF,JBN,ANVT,7,1383,171,15,20,18,0,1,2,64.3,100.0,True,600
+15012,CHANDIGARH - LUCKNOW Exp,Exp,CDG,LJN,7,724,114,19,20,18,6,0,0,88.9,100.0,True,600
+12488,Seemanchal Express,SF,ANVT,JBN,7,1383,171,15,20,18,0,1,2,64.3,100.0,True,600
+12562,Swatantrata Sainani Express,SF,NDLS,DBG,7,1166,176,17,19,18,3,0,1,87.5,100.0,True,551
+12557,Sapt Kranti SF Express,SF,MFP,ANVT,7,1060,154,14,18,18,2,10,0,100.0,100.0,True,540
+12558,Sapt Kranti SF Express,SF,ANVT,MFP,7,1060,154,14,18,18,2,10,0,100.0,100.0,True,540
+13225,Jaynagar-Danapur Intercity,Exp,JYG,DNR,7,277,49,22,18,18,0,0,0,95.2,100.0,True,540
+13226,Danapur-Jaynagar Intercity,Exp,DNR,JYG,7,277,49,22,18,18,0,0,0,95.2,100.0,True,540
+15011,LUCKNOW - CHANDIGARH Exp,Exp,LJN,CDG,7,724,114,19,20,18,6,0,0,83.3,100.0,True,440
+15040,Farrukhabad Express,Exp,KSJ,FBD,7,107,14,8,18,18,0,0,0,100.0,100.0,True,432
+22406,AnandVihar Terminal-Bhagalpur Garib Rath,GR,ANVT,BGP,7,1207,176,17,20,18,0,0,2,81.2,100.0,True,260
+22405,Bhagalpur - Delhi AnandVihar T. Garib Rath Express,GR,BGP,ANVT,7,1207,176,19,20,18,0,0,2,77.8,100.0,True,240
+13420,Jan Sewa Express,Exp,MFP,BGP,7,240,36,17,18,18,0,0,0,100.0,100.0,True,180
+12491,BARAUNI - JAMMU TAWI Maur Dhwaj Express,SF,BJU,JAT,7,1510,272,18,23,18,1,0,0,76.5,100.0,True,115
+12492,JAMMU TAWI - BARAUNI Maur Dhwaj Express,SF,JAT,BJU,7,1510,271,18,23,18,1,0,0,76.5,100.0,True,92
+14546,Saharanpur Farukhnagar Express,Exp,SRE,FN,7,216,47,23,0,18,15,0,0,31.8,0.0,False,0
+54395,MORADABAD - NAJIBABAD PASSENGER,Pass,MB,NBD,7,161,23,18,0,18,6,0,0,17.6,0.0,False,0
+54396,NAJIBABAD - MORADABAD PASSENGER,Pass,NBD,MB,7,161,23,18,0,18,7,0,0,23.5,0.0,False,0
+51614,KATNI - KOTA Passenger,Pass,KMZ,KOTA,7,455,70,44,0,18,0,0,0,51.2,0.0,False,0
+51812,Jhansi Bina Passenger,Pass,JHS,BINA,7,153,19,18,0,18,0,0,0,5.9,0.0,False,0
+52171,Gwalior Sheopur Passenger,Pass,GWO,SOE,7,200,28,28,0,18,0,0,1,0.0,0.0,False,0
+52229,Shahjahanpur Tanakpur Passenger,Pass,SZP,TPU,7,145,19,19,0,18,14,0,1,11.1,0.0,False,0
+52230,Tanakpur Shahjahanpur Passenger,Pass,TPU,SZP,7,145,19,19,0,18,14,0,1,11.1,0.0,False,0
+52241,Mailani Aishbagh Passenger,Pass,MLN,ASH,7,193,23,18,0,18,15,0,0,11.8,0.0,False,0
+52245,MAILANI - AISHBAGH PASSENGER,Pass,MLN,ASSH,7,191,23,18,0,18,18,0,0,0.0,0.0,False,0
+52276,Gonda Anandnagar Passenger,Pass,GD,ANDN,7,179,22,18,0,18,17,0,0,76.5,0.0,False,0
+53350,Dehri on Sone Barwadih Passenger,Pass,DOS,BRWD,7,164,23,21,0,18,0,0,0,20.0,0.0,False,0
+54022,Tilak Bridge Delhi Bulandshahr Passenger,Pass,TKJ,BSC,7,124,20,19,0,18,5,0,0,38.9,0.0,False,0
+53611,Barwadih Dehri on Sone Passenger,Pass,BRWD,DOS,7,164,23,21,0,18,0,0,0,20.0,0.0,False,0
+53612,Dehri on Sone Barwadih Passenger,Pass,DOS,BRWD,7,164,23,21,0,18,0,0,0,20.0,0.0,False,0
+53616,GAYA JAMALPUR PASS,Pass,GAYA,JMP,7,183,20,18,0,18,0,6,0,82.4,0.0,False,0
+54102,Kanpur Allahabad Passenger,Pass,CNB,ALD,7,214,30,18,0,18,14,0,0,52.9,0.0,False,0
+54234,Lucknow Faizabad Passenger,Pass,LKO,FD,7,127,24,18,0,18,0,0,0,29.4,0.0,False,0
+54153,Rae Bareli Kanpur Passenger,Pass,RBL,CNB,7,167,22,18,0,18,13,0,0,82.4,0.0,False,0
+54212,Kanpur Rae Bareli Passenger,Pass,CNB,RBL,7,189,25,18,0,18,13,0,0,64.7,0.0,False,0
+54233,Faizabad Lucknow Passenger,Pass,FD,LKO,7,127,24,18,0,18,0,0,0,29.4,0.0,False,0
+54263,Varanasi Sultanpur Passenger,Pass,BSB,SLN,7,155,23,18,0,18,1,0,0,11.8,0.0,False,0
+54292,Partapgarh Varanasi Passenger,Pass,PBH,BSB,7,128,59,18,0,18,0,0,0,47.1,0.0,False,0
+54335,Balamau Kanpur Passenger,Pass,BLM,CNB,7,117,19,18,0,18,13,0,0,17.6,0.0,False,0
+54342,Dehradun Saharanpur Passenger,Pass,DDN,SRE,7,132,21,18,0,18,0,0,0,29.4,0.0,False,0
+54375,Prayag Jaunpur Passenger,Pass,PRG,JNU,7,107,18,18,0,18,16,0,0,23.5,0.0,False,0
+54376,Jaunpur Prayag Passenger,Pass,JNU,PRG,7,107,18,18,0,18,16,0,0,23.5,0.0,False,0
+54411,Rewari Meerut Cantt. Passenger,Pass,RE,MUT,7,167,38,35,0,18,9,0,0,97.1,0.0,False,0
+54412,Meerut NDLS Rewari Passenger,Pass,MUT,RE,7,167,38,35,0,18,9,0,0,97.1,0.0,False,0
+55012,Gorakhpur Siwan Passenger,Pass,GKP,SV,7,119,18,18,0,18,0,0,0,52.9,0.0,False,0
+55018,Mau- Chhapra Passenger,Pass,MAU,CPR,7,134,20,18,0,18,0,0,0,41.2,0.0,False,0
+55553,Dauram Madhepura Samastipur Passenger,Pass,DMH,SPJ,7,158,20,18,0,18,0,8,0,29.4,0.0,False,0
+55557,Samastipur Sonpur Passenger,Pass,SPJ,SEE,7,111,18,18,0,18,0,0,0,23.5,0.0,False,0
+55558,Sonpur Samastipur Passenger,Pass,SEE,SPJ,7,111,18,18,0,18,0,0,0,23.5,0.0,False,0
+55566,Samastipur Saharsa Passenger,Pass,SPJ,SHC,7,136,18,18,0,18,0,7,0,17.6,0.0,False,0
+55568,Samastipur Saharsa Passenger,Pass,SPJ,SHC,7,136,18,18,0,18,0,7,0,17.6,0.0,False,0
+55707,Radhikapur Katihar Passenger,Pass,RDP,KIR,7,123,22,22,0,18,0,1,0,4.8,0.0,False,0
+55708,Katihar Radhikapur Passenger,Pass,KIR,RDP,7,123,22,22,0,18,0,1,0,4.8,0.0,False,0
+55734,Jogbani Katihar Passenger,Pass,JBN,KIR,7,108,18,18,0,18,0,0,0,0.0,0.0,False,0
+55735,Katihar Jogbani Passenger,Pass,KIR,JBN,7,108,18,18,0,18,0,0,0,0.0,0.0,False,0
+55736,Jogbani Katihar Passenger,Pass,JBN,KIR,7,108,18,18,0,18,0,0,0,0.0,0.0,False,0
+55739,Katihar Jogbani Passenger,Pass,KIR,JBN,7,108,18,18,0,18,0,0,0,0.0,0.0,False,0
+55740,Jogbani Katihar Passenger,Pass,JBN,KIR,7,108,18,18,0,18,0,0,0,0.0,0.0,False,0
+55743,Katihar Jogbani Passenger,Pass,KIR,JBN,7,108,18,18,0,18,0,0,0,0.0,0.0,False,0
+63218,Danapur Mokameh passenger,MEMU,DNR,MKA,7,99,22,18,0,18,0,0,0,100.0,0.0,False,0
+53349,Barwadih Dehri on Sone Passenger,Pass,BRWD,DOS,7,164,23,21,0,18,0,0,0,20.0,0.0,False,0
+51613,KOTA - KATNI Passenger,Pass,KOTA,KTE,7,455,71,48,0,18,0,0,0,51.1,0.0,False,0
+12225,Kaifiat Express,SF,AMH,DLI,7,803,109,15,18,17,0,0,1,78.6,100.0,True,540
+12226,Kaifiat Express,SF,DLI,AMH,7,803,110,15,18,17,0,0,1,78.6,100.0,True,540
+13071,Jamalpur Express,Exp,HWH,JMP,7,467,78,21,21,17,0,0,0,100.0,100.0,True,441
+13072,Howrah Express,Exp,JMP,HWH,7,467,78,21,20,17,0,0,0,100.0,100.0,True,440
+14212,NewDelhi-Agra InterCity Express,Exp,NDLS,AGC,7,195,29,16,18,17,0,0,1,86.7,100.0,True,324
+14211,Agra-New Delhi Intercity Express,Exp,AGC,NDLS,7,195,29,16,18,17,0,0,1,86.7,100.0,True,306
+14545,Farukhnagar Saharanpur Express,Exp,FN,SRE,7,216,47,22,0,17,14,0,0,33.3,0.0,False,0
+15716-Slip,Garib Nawaz Express,Exp,AII,RDP,7,1812,283,25,0,17,0,0,0,75.0,0.0,False,0
+25715,Radhikapur Delhi Link Express,Exp,RDP,DLI,7,1372,212,19,0,17,0,0,0,88.9,0.0,False,0
+29019,Nimach Kota Link Exp,Exp,NMH,MTC,7,755,86,34,0,17,4,0,0,87.9,0.0,False,0
+23111,Danapur Express,Exp,GRD,DNR,7,298,47,17,0,17,0,0,0,68.8,0.0,False,0
+52172,Sheopur Gwalior Passenger,Pass,SOE,GWL,7,207,28,25,0,17,0,0,0,0.0,0.0,False,0
+54311,Bareilly Moradabad Passenger,Pass,BE,MB,7,113,18,17,0,17,15,0,0,18.8,0.0,False,0
+53203,Patna Buxar Passenger,Pass,PNBE,BXR,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+53205,Patna Buxar Passenger,Pass,PNBE,BXR,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+53206,Buxar Patna Passenger,Pass,BXR,PNBE,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+53219,Buxar Mughal Sarai Passenger,Pass,BXR,MGS,7,94,17,17,0,17,0,0,0,93.8,0.0,False,0
+53229,Rajgir Danapur Passenger,Pass,RGD,DNR,7,108,25,17,0,17,0,5,0,100.0,0.0,False,0
+53036,Barharwa Azimganj Passenger,Pass,BHW,AZ,7,94,21,20,0,17,0,1,0,42.1,0.0,False,0
+53609,Dehri on Sone Mughal Sarai Passenger,Pass,DOS,MGS,7,120,18,17,0,17,0,0,0,18.8,0.0,False,0
+54232,Lucknow-Faizabad Passenger,Pass,LKO,FD,7,127,24,17,0,17,0,0,0,31.2,0.0,False,0
+54211,Rae Bareli Kanpur Passenger,Pass,RBL,CNB,7,127,19,17,0,17,12,0,0,75.0,0.0,False,0
+54231,Faizabad Lucknow Passenger,Pass,FD,LKO,7,127,24,17,0,17,0,0,0,31.2,0.0,False,0
+54282,Lucknow Sultanpur Passenger,Pass,LKO,SLN,7,140,17,17,0,17,0,0,0,0.0,0.0,False,0
+54283,Sultanpur Lucknow Passenger,Pass,SLN,LKO,7,140,17,17,0,17,0,0,0,0.0,0.0,False,0
+54291,Varanasi Partapgarh Passenger,Pass,BSB,PBH,7,128,18,17,0,17,0,0,0,50.0,0.0,False,0
+54312,Moradabad Bareilly Passenger,Pass,MB,BE,7,113,18,17,0,17,15,0,0,18.8,0.0,False,0
+55136,Manduadih Azamgarh Pass,Pass,MUV,AMH,7,140,18,17,0,17,11,0,0,37.5,0.0,False,0
+55506,Runnisaidpur-Samastipur Passenger,Pass,RUSD,SPJ,7,120,25,17,0,17,0,3,0,50.0,0.0,False,0
+55531,Katihar-Barauni Passenger,Pass,KIR,BJU,7,180,20,17,0,17,0,5,0,50.0,0.0,False,0
+63225,Patna Buxar Passenger MEMU,MEMU,PNBE,BXR,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+63226,Buxar Patna Passenger,MEMU,BXR,PNBE,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+63227,Patna Buxar Passenger MEMU,MEMU,PNBE,BXR,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+63228,Baxur Patna Passenger MEMU,MEMU,BXR,PNBE,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+63231,Patna Buxar Passenger DMU,MEMU,PNBE,BXR,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+63232,Buxar Patna Passenger,MEMU,BXR,PNBE,7,117,17,17,0,17,0,0,0,68.8,0.0,False,0
+53610,Mughal Sarai Dehri on Sone Passenger,Pass,MGS,DOS,7,120,18,17,0,17,0,0,0,18.8,0.0,False,0
+11077,Jhelum Express,Exp,PUNE,JAT,7,2177,276,63,65,16,0,0,4,85.5,100.0,True,1950
+12137,Punjab Mail,SF,CSTM,FZR,7,1930,264,56,54,16,0,0,4,89.1,100.0,True,1620
+11072,Kamayani Express,Exp,BSB,LTT,7,1640,200,37,47,16,5,0,3,83.3,100.0,True,1410
+12919,Malwa Express,SF,INDB,JAT,7,1540,207,43,49,16,0,0,5,83.3,100.0,True,882
+14207,Padmavat Express,Exp,PBH,DLI,7,660,100,13,18,16,0,0,2,91.7,100.0,True,540
+14208,Padmavat Express,Exp,DLI,PBH,7,660,100,13,18,16,0,0,2,91.7,100.0,True,540
+12419,Gomti Express,SF,LKO,NDLS,7,511,74,13,17,16,0,0,1,100.0,100.0,True,510
+12420,Gomti Express,SF,NDLS,LKO,7,511,74,12,17,16,0,0,1,100.0,100.0,True,510
+15104,Manduadih Gorakhpur InterCity,Exp,MUV,GKP,7,235,33,16,17,16,9,0,1,93.3,100.0,True,510
+14315,Bareilly-NewDelhi InterCity,Exp,BE,NDLS,7,258,46,15,16,16,0,0,0,100.0,100.0,True,480
+14316,NewDelhi-Bareilly InterCity,Exp,NDLS,BE,7,258,46,15,16,16,0,0,0,100.0,100.0,True,480
+55201,Narkatiaganj Gorakhpur Passenger,Pass,NKE,GKP,7,150,21,16,0,16,7,5,0,46.7,0.0,False,0
+54305,Moradabad Hapur Passenger,Pass,MB,HPU,7,118,19,16,0,16,0,0,0,6.7,0.0,False,0
+54306,Hapur Moradabad Passenger,Pass,HPU,MB,7,118,19,16,0,16,0,0,0,6.7,0.0,False,0
+53064,Barharwa Barddhaman Passenger,Pass,BHW,BWN,7,212,31,31,0,16,0,0,0,100.0,0.0,False,0
+53230,Danapur Rajgir Passenger,Pass,DNR,RGD,7,108,25,16,0,16,0,5,0,100.0,0.0,False,0
+53232,Rajgir Danapur Passenger,Pass,RGD,DNR,7,108,25,16,0,16,0,5,0,100.0,0.0,False,0
+54021,Tilak Bridge Passenger,Pass,BSC,NDLS,7,101,18,16,0,16,5,0,0,40.0,0.0,False,0
+54104,Mughal Sarai Allahabad Passenger,Pass,ALD,CAR,7,120,17,16,0,16,0,0,0,6.7,0.0,False,0
+54059,Delhi Shamli Passenger,Pass,DLI,SMQL,7,94,22,16,0,16,14,0,0,13.3,0.0,False,0
+54284,Lucknow Sultanpur Passenger,Pass,LKO,SLN,7,140,17,16,0,16,0,0,0,6.7,0.0,False,0
+55009,Bhatni Chhapra Passenger,Pass,BTT,CPR,7,110,16,16,0,16,0,0,0,73.3,0.0,False,0
+55241,Barauni-Sonpur Passenger,Pass,BJU,SEE,7,93,16,16,0,16,0,10,0,33.3,0.0,False,0
+55242,Sanpur-Barauni Passenger,Pass,SEE,BJU,7,93,16,16,0,16,0,10,0,33.3,0.0,False,0
+55243,Barauni-Sonpur Passenger,Pass,BJU,SEE,7,93,16,16,0,16,0,10,0,33.3,0.0,False,0
+55244,Sonpur Barauni Passenger,Pass,SEE,BJU,7,93,16,16,0,16,0,10,0,33.3,0.0,False,0
+55245,Barauni-Sonpur Passenger,Pass,BJU,SEE,7,93,16,16,0,16,0,10,0,33.3,0.0,False,0
+55246,Sonpur-Barauni Passenger,Pass,SEE,BJU,7,93,16,16,0,16,0,10,0,33.3,0.0,False,0
+55203,Narkatiaganj Gorakhpur Passenger,Pass,NKE,GKP,7,150,21,16,0,16,7,5,0,46.7,0.0,False,0
+55513,Samastipur Jaynagar Passenger,Pass,SPJ,JYG,7,109,17,16,0,16,0,0,0,80.0,0.0,False,0
+55514,Jaynagar Samastipur Passenger,Pass,JYG,SPJ,7,109,17,16,0,16,0,0,0,80.0,0.0,False,0
+55515,Samastipur-Jaynagar Passenger,Pass,SPJ,JYG,7,109,17,16,0,16,0,0,0,80.0,0.0,False,0
+55565,Saharsa Samastipur Passenger,Pass,SHC,SPJ,7,136,18,16,0,16,0,6,0,33.3,0.0,False,0
+55567,Saharsa Samastipur Passenger,Pass,SHC,SPJ,7,136,18,16,0,16,0,6,0,33.3,0.0,False,0
+59811,Haldighati Passenger,Pass,RTM,AF,7,694,72,65,0,16,6,0,0,68.8,0.0,False,0
+59812,Haldighati Passenger,Pass,AF,RTM,7,694,72,62,0,16,6,0,0,70.5,0.0,False,0
+59814,Agra Fort Bayana Passenger,Pass,AF,KOTA,7,333,43,42,0,16,6,0,0,65.9,0.0,False,0
+63549,Hazaribagh Road-Gaya Passenger,MEMU,HZD,GAYA,7,109,17,16,0,16,0,0,0,26.7,0.0,False,0
+54103,Chunar Allahabad Passenger,Pass,CAR,ALD,7,120,17,16,0,16,0,0,0,6.7,0.0,False,0
+54336,Kanpur Balamau Passenger,Pass,CNB,BLM,7,117,17,16,0,16,11,0,0,20.0,0.0,False,0
+53063,Barddhaman Barharwa Passenger,Pass,BWN,BHW,7,212,31,31,0,16,0,0,0,100.0,0.0,False,0
+55532,Barauni-Katihar Passenger,Pass,BJU,KIR,7,180,20,16,0,16,0,5,0,73.3,0.0,False,0
+11078,Jhelum Express,Exp,JAT,PUNE,7,2173,274,64,64,15,0,0,4,87.3,100.0,True,1920
+12138,Punjab Mail,SF,FZR,CSTM,7,1930,264,54,52,15,0,0,4,88.7,100.0,True,1560
+12322,MUMBAI CST - HOWRAH Mail (via Allahabad),SF,CSTM,HWH,7,2177,351,50,47,15,1,0,3,89.8,100.0,True,1363
+12321,HOWRAH - MUMBAI CST Mail (via Allahabad),SF,HWH,CSTM,7,2177,351,48,46,15,1,0,3,87.2,100.0,True,1334
+12920,Malwa Express,SF,JAT,INDB,7,1540,207,41,49,15,0,0,5,82.5,100.0,True,882
+14632,Amritsar Dehradun Express,Exp,ASR,DDN,7,463,66,27,26,15,0,0,0,92.3,100.0,True,754
+12352,Danapur- Howrah Express,SF,DNR,HWH,7,541,97,26,21,15,0,0,0,100.0,100.0,True,546
+12351,Howrah- Danapur Express,SF,HWH,DNR,7,541,97,25,21,15,0,0,0,95.8,100.0,True,504
+14307,Bareilly Express,Exp,PRG,BE,7,461,65,40,16,15,3,0,1,35.9,100.0,True,464
+15103,Gorakhpur Manduadih Intercity Express,Exp,GKP,MUV,7,235,33,13,16,15,9,0,1,91.7,100.0,True,464
+12565,Bihar Sampark Kranti Express,SKr,DBG,NDLS,7,1172,170,11,15,15,0,0,0,100.0,100.0,True,450
+12566,Bihar Sampark Kranti Express,SKr,NDLS,DBG,7,1172,170,11,15,15,0,0,0,100.0,100.0,True,450
+14308,Bareilly-Prayag Passenger,Pass,BE,PRG,7,461,65,40,16,15,3,0,1,35.9,100.0,True,416
+14214,Gonda-Varanasi Intercity Express,Exp,GD,BSB,7,256,34,7,15,15,5,0,0,100.0,100.0,True,330
+14213,Varanasi-Gonda Intercity Express,Exp,BSB,GD,7,256,34,7,15,15,5,0,0,100.0,100.0,True,315
+12307-Slip,Howrah-Bikaner Express,SF,HWH,JU,7,1814,264,26,0,15,0,0,0,80.0,0.0,False,0
+55010,Chhapra Bhatni Passenger,Pass,CPR,BTT,7,110,16,15,0,15,0,0,0,85.7,0.0,False,0
+15313,Aishbagh Bareilly Express,Exp,ASH,BRY,7,317,35,15,0,15,11,0,0,85.7,0.0,False,0
+15314,Aishbagh Express,Exp,BRY,ASH,7,317,35,15,0,15,11,0,0,85.7,0.0,False,0
+29020,Dehradun Express Slip,Exp,MTC,NMH,7,755,85,33,0,15,4,0,0,84.4,0.0,False,0
+51822,KHUJURAHO - JHANSI Passenger,Pass,KURJ,JHS,7,201,20,15,0,15,12,0,0,92.9,0.0,False,0
+51906,Shamli Delhi Passenger,Pass,SMQL,DLI,7,94,22,15,0,15,13,0,0,14.3,0.0,False,0
+52248,Sitapur Mailani Passenger,Pass,STP,MLN,7,106,15,15,0,15,15,0,0,0.0,0.0,False,0
+53003,Howrah Malda Town Fast Passenger,Pass,HWH,MLDT,7,339,82,39,0,15,0,0,0,89.5,0.0,False,0
+53231,Danapur Rajgir Passenger,Pass,DNR,RGD,7,108,25,15,0,15,0,4,0,100.0,0.0,False,0
+53629,Kiul Gaya Passenger,Pass,KIUL,GAYA,7,129,16,15,0,15,0,10,0,28.6,0.0,False,0
+55024,Raxaul Muzaffarpur Passenger,Pass,RXL,MFP,7,130,18,15,0,15,0,13,0,21.4,0.0,False,0
+55030,Lucknow Gonda Passenger,Pass,GKP,MFP,7,310,41,15,0,15,9,2,0,28.6,0.0,False,0
+55041,Gorakhpur Nautanwa Pass,Pass,NKE,GKP,7,150,21,15,0,15,7,5,0,57.1,0.0,False,0
+55042,Gorakhpur Hajipur Passenger,Pass,GKP,SEE,7,369,66,15,0,15,9,1,0,21.4,0.0,False,0
+55043,Gorakhpur Nautanwa Passenger,Pass,GKP,NTV,7,82,15,15,0,15,13,0,0,14.3,0.0,False,0
+55044,Nautanwa Gorakhpur Passenger,Pass,NTV,GKP,7,82,15,15,0,15,13,0,0,14.3,0.0,False,0
+55212,Raxaul Muzaffarpur Passenger,Pass,RXL,MFP,7,130,18,15,0,15,0,13,0,21.4,0.0,False,0
+55142,Nautanwa Gorakhpur Passenger,Pass,NTV,GKP,7,82,15,15,0,15,13,0,0,14.3,0.0,False,0
+55248,Hajipur-Barauni Passenger,Pass,HJP,BJU,7,88,15,15,0,15,0,10,0,28.6,0.0,False,0
+55516,Jaynagar-Samastipur Passenger,Pass,JYG,SPJ,7,109,17,15,0,15,0,0,0,78.6,0.0,False,0
+55552,Hajipur-Barauni Passenger,Pass,HJP,BJU,7,88,15,15,0,15,0,10,0,28.6,0.0,False,0
+55727,Katihar Radhikapur Passenger,Pass,KIR,RDP,7,93,19,19,0,15,0,1,0,0.0,0.0,False,0
+55728,Radhikapur Katihar Passenger,Pass,RDP,KIR,7,93,19,19,0,15,0,1,0,0.0,0.0,False,0
+55729,Katihar Radhikapur Passenger,Pass,KIR,RDP,7,93,19,19,0,15,0,1,0,0.0,0.0,False,0
+55730,Radhikapur Katihar Passenger,Pass,RDP,KIR,7,93,19,19,0,15,0,1,0,0.0,0.0,False,0
+55741,Katihar Jogbani Fast Passenger,Pass,KIR,JBN,7,108,15,15,0,15,0,0,0,0.0,0.0,False,0
+59342,Bina Nagda Passenger,Pass,BINA,NAD,7,429,44,42,0,15,0,0,0,51.2,0.0,False,0
+59357,Bayana Yamunabridge Passenger,Pass,BXN,JAB,7,88,16,15,0,15,5,0,0,92.9,0.0,False,0
+59358,Yamuna Bridge Bayana Passenger,Pass,JAB,BXN,7,88,16,15,0,15,5,0,0,92.9,0.0,False,0
+59813,Kota Agra Yamuna Bridge Passenger,Pass,KOTA,JAB,7,336,44,37,0,15,4,0,0,52.8,0.0,False,0
+59821,KOTA - BHIND Passenger,Pass,KOTA,BIX,7,495,55,26,0,15,0,0,0,36.0,0.0,False,0
+63217,Mokama Danapur Passenger,MEMU,MKA,DNR,7,99,22,15,0,15,0,0,0,100.0,0.0,False,0
+55011,Siwan Gorakhpur Passenger,Pass,SV,GKP,7,119,18,15,0,15,0,0,0,85.7,0.0,False,0
+55247,Barauni-Hajipur Passenger,Pass,BJU,HJP,7,88,15,15,0,15,0,10,0,28.6,0.0,False,0
+55549,Barauni-Hajipur Passenger,Pass,BJU,HJP,7,88,15,15,0,15,0,10,0,28.6,0.0,False,0
+55040,Nautanwa Gorakhpur Passenger,Pass,NTV,GKP,7,82,15,15,0,15,13,0,0,14.3,0.0,False,0
+14661,Delhi Barmer Link Express,Exp,JU,BME,7,209,24,8,62,14,9,0,0,100.0,100.0,True,1860
+14662,Barmer-Delhi MALANI Express,Exp,BME,DLI,7,829,114,35,63,14,9,0,0,100.0,100.0,True,1827
+11447,JABALPUR - KOL HOWRAH Shaktipunj Exp,Exp,JBP,HWH,7,1152,191,40,44,14,4,0,0,84.6,100.0,True,1320
+11448,HOWRAH - JABALPUR Shaktipunj Exp,Exp,HWH,JBP,7,1152,191,41,44,14,4,0,0,85.0,100.0,True,1320
+12722,Dakshin SF Express,SF,NZM,HYB,7,1670,194,45,43,14,0,0,3,88.6,100.0,True,1290
+12801,Purushottam SF Express,SF,PURI,NDLS,7,1863,274,28,33,14,0,0,2,85.2,100.0,True,990
+18624,Hatia-Rajendranagar Express,Exp,HTE,RJPB,7,421,56,23,27,14,0,4,0,95.5,100.0,True,810
+18623,Patna Rajendra Nagar-Hatia Express,Exp,RJPB,HTE,7,421,56,26,27,14,0,4,0,92.0,100.0,True,783
+12232,Chandigarh - Lucknow Sadhbhavna SF Express,SF,CDG,LKO,7,667,95,15,16,14,0,0,0,85.7,100.0,True,448
+13233,Rajgriha Express,Exp,RGD,DNR,7,109,25,15,14,14,0,5,0,85.7,100.0,True,406
+13234,Rajgriha Express,Exp,DNR,RGD,7,109,25,15,14,14,0,5,0,85.7,100.0,True,406
+12231,Lucknow-Chandigarh Express,SF,LKO,CDG,7,667,95,15,16,14,0,0,0,85.7,100.0,True,336
+12211,Muzaffarpur-Anand Vihar(T) Garib Rath Exp.,GR,MFP,ANVT,7,1060,154,12,14,14,0,6,0,90.9,100.0,True,56
+12212,Anand Vihar T.- Muzaffarpur Garib Rath,GR,ANVT,MFP,7,1060,154,11,14,14,0,6,0,90.0,100.0,True,56
+13141-Slip,Testa Torsa Express Slip,Exp,SDAH,HDB,7,628,129,29,0,14,0,0,0,92.9,0.0,False,0
+14041-Slip,Mussoorie Express Slip,Exp,DEE,KTW,7,243,34,15,0,14,5,0,0,100.0,0.0,False,0
+15320,AISHBAGH - PALIA KALAN EXP,Exp,ASSH,PLK,7,222,19,14,0,14,13,0,0,30.8,0.0,False,0
+15307,Nainital Express,Exp,LKU,ASH,7,363,39,14,0,14,9,0,0,84.6,0.0,False,0
+15308,Nainital Express,Exp,ASH,LKU,7,363,39,14,0,14,9,0,0,84.6,0.0,False,0
+15308-Slip,Nainital Express Slip,Exp,ASH,TPU,7,322,34,14,0,14,6,0,0,69.2,0.0,False,0
+23142,Teesta Torsa Express,Exp,HDB,SDAH,7,628,129,29,0,14,0,0,0,92.9,0.0,False,0
+24042,KOTDWAR - NAJIBABAD Mussoorie Exp,Exp,KTW,DEE,7,243,42,15,0,14,5,0,0,85.7,0.0,False,0
+51607,Bina Guna Passenger,Pass,BINA,GUNA,7,118,14,14,0,14,0,0,0,61.5,0.0,False,0
+51608,Guna Bina Passenger,Pass,GUNA,BINA,7,118,14,14,0,14,0,0,0,61.5,0.0,False,0
+51610,Guna Bina Passenger,Pass,GUNA,BINA,7,118,14,14,0,14,0,0,0,61.5,0.0,False,0
+51611,KOTA - BINA Passenger,Pass,KOTA,BINA,7,303,38,31,0,14,0,0,0,43.3,0.0,False,0
+51612,BINA - KOTA Passenger,Pass,BINA,KOTA,7,303,35,29,0,14,0,0,0,53.6,0.0,False,0
+52174,Sabalgarh Gwalior Passenger,Pass,SBL,GWL,7,92,16,14,0,14,0,0,0,0.0,0.0,False,0
+52224,Lakhimpur Pilibhit Passenger,Pass,LMP,PBE,7,127,15,14,0,14,14,0,0,0.0,0.0,False,0
+52233,Pilibhit Shahjahanpur Passenger,Pass,PBE,SZP,7,84,16,16,0,14,16,0,2,0.0,0.0,False,0
+52234,Shahjahanpur Pilibhit Passenger,Pass,SZP,PBE,7,84,16,16,0,14,16,0,2,0.0,0.0,False,0
+52235,Pilibhit Shahjahanpur Passenger,Pass,PBE,SZP,7,84,14,14,0,14,14,0,0,0.0,0.0,False,0
+52249,Sitapur Aishbagh Passenger,Pass,STP,ASH,7,86,14,14,0,14,11,0,0,7.7,0.0,False,0
+53004,Malda Howrah Fast Passenger,Pass,MLDT,HWH,7,339,82,34,0,14,0,0,0,87.9,0.0,False,0
+53035,Azimganj Barharwa Passenger,Pass,AZ,BHW,7,94,18,16,0,14,0,1,0,53.3,0.0,False,0
+53343,NSCB GOMOH - CHOPAN Passenger,Pass,GMO,CPU,7,455,62,44,0,14,6,0,0,30.2,0.0,False,0
+53344,CHOPAN - NSCB GOMOH Passenger,Pass,CPU,GMO,7,455,62,44,0,14,5,0,0,32.6,0.0,False,0
+52173,Gwalior Sabalgarh Passenger,Pass,GWL,SBL,7,92,16,14,0,14,0,0,0,0.0,0.0,False,0
+53607,Gaya Dehri on Sone Passenger,Pass,GAYA,DOS,7,85,14,14,0,14,0,0,0,69.2,0.0,False,0
+53623,JHAJHA - GAYA Passenger,Pass,JAJ,GAYA,7,182,44,14,0,14,0,6,0,69.2,0.0,False,0
+54281,Sultanpur Lucknow Passenger,Pass,SLN,LKO,7,140,17,14,0,14,0,0,0,7.7,0.0,False,0
+54403,Khurja Meerut Passenger,Pass,KRJ,MTC,7,94,14,14,0,14,12,0,0,15.4,0.0,False,0
+54402,Meerut Khurja Passenger,Pass,MTC,KRJ,7,94,14,14,0,14,12,0,0,15.4,0.0,False,0
+54405,Khurja Meerut Passenger,Pass,KRJ,MTC,7,94,14,14,0,14,12,0,0,15.4,0.0,False,0
+54811,Bhopal Jodhpur Passenger,Pass,BPL,JU,7,993,107,89,0,14,0,0,0,59.1,0.0,False,0
+55517,Darbhanga Jaynagar Passenger,Pass,DBG,JYG,7,79,14,14,0,14,0,0,0,100.0,0.0,False,0
+55733,Katihar Jogbani Passenger,Pass,KIR,JBN,7,108,15,14,0,14,0,0,0,0.0,0.0,False,0
+59822,BHIND - KOTA PASSENGER,Pass,BIX,KOTA,7,500,47,25,0,14,0,0,0,41.7,0.0,False,0
+63230,Mughal Sarai Buxar Passenger,MEMU,MGS,BXR,7,94,16,14,0,14,0,0,0,76.9,0.0,False,0
+63243,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63244,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63245,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63246,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63247,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63248,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63249,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63250,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63251,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63252,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63253,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63254,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63255,Patna Gaya Passenger MEMU,MEMU,PNBE,GAYA,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63256,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+63242,Gaya Patna Passenger MEMU,MEMU,GAYA,PNBE,7,92,14,14,0,14,0,12,0,76.9,0.0,False,0
+52228,Tanakpur Aishbagh Express,Pass,TPU,ASH,7,322,34,14,0,14,6,0,0,69.2,0.0,False,0
+54404,Meerut City Khurja Passenger,Pass,MTC,KRJ,7,94,14,14,0,14,12,0,0,15.4,0.0,False,0
+53220,Mughal Sarai Buxar Passenger,Pass,MGS,BXR,7,94,16,14,0,14,0,0,0,76.9,0.0,False,0
+19019,Bandra T - Dehradun Express,Exp,BDTS,DDN,7,1682,237,94,74,13,3,0,1,90.3,100.0,True,2220
+19020,Dehradun - Bandra Terminus Express,Exp,DDN,BDTS,7,1682,237,89,70,13,3,0,1,87.5,100.0,True,2100
+12721,Dakshin SF Express,SF,HYB,NZM,7,1670,194,45,43,13,0,0,3,88.6,100.0,True,1290
+12802,Purushottam SF Express,SF,NDLS,PURI,7,1863,274,27,32,13,0,0,2,84.6,100.0,True,928
+13404,Vananchal Express,Exp,BGP,RNC,7,561,79,24,26,13,0,0,0,82.6,100.0,True,728
+13186,Ganga Sagar Express,Exp,JYG,SDAH,7,624,106,21,22,13,0,0,0,100.0,100.0,True,616
+13185,Ganga Sagar Express,Exp,SDAH,JYG,7,624,106,22,23,13,0,0,0,100.0,100.0,True,598
+13403,Vananchal Express,Exp,RNC,BGP,7,558,79,24,26,13,0,0,0,82.6,100.0,True,494
+12397,Mahabodhi Express,SF,GAYA,NDLS,7,990,139,15,15,13,0,0,2,64.3,100.0,True,450
+14123,Pratapgarh Kanpur InterCity Express,Exp,PBH,CNB,7,245,38,13,15,13,0,0,2,75.0,100.0,True,450
+12398,Mahabodhi Express,SF,NDLS,GAYA,7,990,139,15,15,13,0,0,2,64.3,100.0,True,435
+14124,Kanpur Pratapgarh InterCity Express,Exp,CNB,PBH,7,245,38,13,15,13,0,0,2,75.0,100.0,True,435
+12179,Lucknow Agra Intercity SF Express,SF,LJN,AGC,7,330,48,10,14,13,0,0,1,88.9,100.0,True,420
+12180,Agra Lucknow Intercity SF Express,SF,AGC,LJN,7,330,48,10,14,13,0,0,1,88.9,100.0,True,420
+12428,DELHI ANAND VIHAR - REWA SF Exp,SF,ANVT,REWA,7,860,124,12,14,13,2,0,1,72.7,100.0,True,420
+14204,Lucknow Varanasi InterCity Express,Exp,LKO,BSB,7,302,41,12,15,13,0,0,2,72.7,100.0,True,375
+14203,Varanasi Lucknow InterCity Express,Exp,BSB,LKO,7,302,41,12,15,13,0,0,2,72.7,100.0,True,345
+12349,Bhagalpur-NewDelhi Weekly SF Express,SF,BGP,NDLS,7,1220,180,9,17,13,0,3,4,75.0,100.0,True,85
+12350,NewDelhi-Bhagalpur Weekly SF Express,SF,NDLS,BGP,7,1220,180,9,17,13,0,3,4,75.0,100.0,True,51
+11105,Pratham Swatantrata Sangram Express,Exp,KOAA,JHS,7,1326,204,18,0,13,0,0,0,52.9,0.0,False,0
+11106,Pratham Swatantrata Sangram Express,Exp,JHS,KOAA,7,1326,204,18,0,13,0,0,0,52.9,0.0,False,0
+55334,Mathura-KasGanj Passenger,Pass,AF,KSJ,7,162,18,13,0,13,0,0,0,8.3,0.0,False,0
+14043,KOTDWAR - OLD DELHI Garhwal Exp,Exp,KTW,DLI,7,238,38,13,0,13,5,0,0,100.0,0.0,False,0
+14044,OLD DELHI - KOTDWAR Garhwal Exp,Exp,DLI,KTW,7,238,38,13,0,13,4,0,0,91.7,0.0,False,0
+14645,Shalimar Express,Exp,DLI,JAT,7,640,90,29,0,13,8,0,0,78.6,0.0,False,0
+14646,Shalimar Express,Exp,JAT,DLI,7,640,90,27,0,13,8,0,0,73.1,0.0,False,0
+15319,PALIA KALAN - AISHBAGH Exp,Exp,PLK,ASSH,7,222,19,13,0,13,13,0,0,33.3,0.0,False,0
+18623-Slip,Hatia Express Slip,Exp,RJPB,BRKA,7,365,50,26,0,13,0,6,0,64.0,0.0,False,0
+19023,Mumbai Firozpur Janata Express,Exp,BCT,FZR,7,1772,262,92,0,13,0,0,0,93.4,0.0,False,0
+19024,Firozpur Mumbai Janata Express,Exp,FZR,BCT,7,1770,262,88,0,13,0,0,0,90.8,0.0,False,0
+55303,MORADABAD - KATHGODAM Pass,Pass,MB,KGM,7,131,18,13,0,13,3,0,0,25.0,0.0,False,0
+51777,Gwalior Bhind Passenger,Pass,GWL,BIX,7,79,16,13,0,13,0,0,0,0.0,0.0,False,0
+51778,Bhind Gwalior Passenger,Pass,BIX,GWL,7,79,16,13,0,13,0,0,0,0.0,0.0,False,0
+51779,Gwalior Bhind Passenger,Pass,GWL,BIX,7,79,16,13,0,13,0,0,0,0.0,0.0,False,0
+51780,Bhind Gwalior Passenger,Pass,BIX,GWL,7,79,16,13,0,13,0,0,0,0.0,0.0,False,0
+55306,RAMNAGAR - MORADABAD Fast Passenger,Pass,RMR,MB,7,77,14,13,0,13,5,0,0,0.0,0.0,False,0
+51881,Gwalior Agra Fast Passenger,Pass,GWL,AGC,7,118,14,13,0,13,0,0,0,91.7,0.0,False,0
+52261,Gonda Nepalganj Passenger,Pass,GD,NPR,7,114,13,13,0,13,12,0,0,41.7,0.0,False,0
+52262,Nepalganj Gonda Passenger,Pass,NPR,GD,7,114,13,13,0,13,12,0,0,41.7,0.0,False,0
+52264,Nepalganj Gonda Passenger,Pass,NPR,GD,7,114,13,13,0,13,12,0,0,41.7,0.0,False,0
+52265,Gonda Nepalganj Passenger,Pass,GD,NPR,7,114,13,13,0,13,12,0,0,41.7,0.0,False,0
+52266,Nepalganj Gonda Passenger,Pass,NPR,GD,7,114,13,13,0,13,12,0,0,41.7,0.0,False,0
+52280,Chhapra-Thawe Passenger,Pass,CPR,THE,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+52282,Chhapra Thawe Passenger,Pass,CPR,THE,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+52283,Thawe Chhapra Passenger,Pass,THE,CPR,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+52285,Thawe Chhapra Passenger,Pass,THE,CPR,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+52286,Chhapra Thawe Passenger,Pass,CPR,THE,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+52295,Bareilly Lal Kuan Passenger,Pass,THE,CPR,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+15632-Slip,Guwahati Barmer Express Slip,Exp,GHY,BKN,7,2333,314,29,0,13,0,0,0,89.3,0.0,False,0
+25631,Bikaner Guwahati Express,Exp,BKN,GHY,7,2333,370,29,0,13,0,0,0,85.7,0.0,False,0
+53137,Rampurhat- Barharwa Passenger,Pass,RPH,BHW,7,79,13,13,0,13,0,0,0,100.0,0.0,False,0
+53567,asansol jhajha mEMU,Pass,ASN,JAJ,7,155,20,20,0,13,0,0,0,78.9,0.0,False,0
+51882,Agra Gwalior Fast Passenger,Pass,AGC,GWL,7,118,14,13,0,13,0,0,0,91.7,0.0,False,0
+53631,Kiul Gaya Passenger,Pass,KIUL,GAYA,7,129,14,13,0,13,0,8,0,50.0,0.0,False,0
+53138,Barharwa- Rampurhat Passenger,Pass,BHW,RPH,7,79,13,13,0,13,0,0,0,100.0,0.0,False,0
+54151,Fatehpur Kanpur Passenger,Pass,FTP,CNB,7,77,13,13,0,13,0,0,0,100.0,0.0,False,0
+54273,Arrah Sasaram Passenger,Pass,ARA,SSM,7,98,13,13,0,13,0,11,0,0.0,0.0,False,0
+54274,Sasaram Arrah Passenger,Pass,SSM,ARA,7,98,13,13,0,13,0,11,0,0.0,0.0,False,0
+54329,Balamau Shahjahanpur Passenger,Pass,BLM,SPN,7,96,14,13,0,13,0,0,0,8.3,0.0,False,0
+54330,Shahjehanpur Balamu Passenger,Pass,SPN,BLM,7,96,14,13,0,13,0,0,0,8.3,0.0,False,0
+54322,Sitapur Cantt Balamau Passenger,Pass,SCC,BLM,7,69,13,13,0,13,9,0,0,0.0,0.0,False,0
+54401,Khurja Meerut Passenger,Pass,KRJ,MTC,7,94,13,13,0,13,11,0,0,16.7,0.0,False,0
+55045,Shahjehanpur Sitapur Passenger,Pass,SCC,SPN,7,92,13,13,0,13,0,0,0,0.0,0.0,False,0
+55211,Muzaffarpur Raxaul Passenger,Pass,MFP,RXL,7,130,18,13,0,13,0,11,0,16.7,0.0,False,0
+55301,Moradabad Kathgodam Passenger,Pass,MB,KGM,7,116,14,13,0,13,2,0,0,25.0,0.0,False,0
+55333,KasGanj-AgraFort Passenger,Pass,KSJ,AF,7,162,18,13,0,13,0,0,0,8.3,0.0,False,0
+55338,Achhnera Kasganj Fast Passenger,Pass,AH,KSJ,7,140,14,13,0,13,0,0,0,16.7,0.0,False,0
+55342,BTE KSJ PASS,Pass,BTE,KSJ,7,139,19,13,0,13,0,0,0,16.7,0.0,False,0
+59355,Ratlam Mathura Passenger,Pass,RTM,MTJ,7,591,70,68,0,13,1,0,0,34.3,0.0,False,0
+63220,Ara Danapur Passenger,MEMU,RPR,PNBE,7,85,13,13,0,13,0,0,0,75.0,0.0,False,0
+63567,Asansol Jhajha Passenger,MEMU,ASN,JAJ,7,154,20,20,0,13,0,0,0,78.9,0.0,False,0
+54261,Mughal Sarai Jaunpur Passenger,Pass,MGS,JNU,7,74,14,13,0,13,1,0,0,25.0,0.0,False,0
+15202,Raxaul Hajipur InterCity,Exp,RXL,HJP,7,184,26,13,0,13,0,8,0,66.7,0.0,False,0
+52279,Kaptanganj Thawe Passenger,Pass,THE,CPR,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+52296,Lal Kuan Bareilly Passenger,Pass,CPR,THE,7,105,13,13,0,13,0,11,0,41.7,0.0,False,0
+53660,Sasaram-Patna Passenger,Pass,SSM,PNBE,7,147,22,13,0,13,0,4,0,83.3,0.0,False,0
+12722-Slip,Dakshin Link SF Express,SF,NZM,VSKP,7,2097,258,59,0,13,0,0,0,91.4,0.0,False,0
+12903,Golden Temple Mail,SF,BCT,ASR,7,1891,270,34,34,12,4,0,2,81.8,100.0,True,1020
+12904,Golden Temple Mail,SF,ASR,BCT,7,1891,270,34,34,12,4,0,2,75.8,100.0,True,1020
+14115,Haridwar Express,Exp,ALD,HW,7,725,106,15,23,12,6,0,6,78.6,100.0,True,690
+14116,Allahabad Express,Exp,HW,ALD,7,725,106,15,23,12,6,0,6,78.6,100.0,True,690
+14631,Dehradun Amritsar Express,Exp,DDN,ASR,7,463,66,24,23,12,0,0,0,78.3,100.0,True,552
+12427,REWA - DELHI ANAND VIHAR SF Exp,SF,REWA,ANVT,7,860,124,11,13,12,2,0,1,80.0,100.0,True,390
+12037,New Delhi-Ludhiana Shatabdi Express,Shtb,NDLS,LDH,7,329,53,4,12,12,5,0,0,33.3,100.0,True,360
+12038,Ludhiana-New Delhi Shatabdi Express,Shtb,LDH,NDLS,7,329,53,4,12,12,5,0,0,33.3,100.0,True,360
+14109,Chitrakoot Kanpur Express,Exp,CKTD,CNB,7,213,23,6,12,12,10,0,0,80.0,100.0,True,360
+14110,Kanpur Chitrakoot Express,Exp,CNB,CKTD,7,213,23,6,12,12,10,0,0,80.0,100.0,True,324
+51817,Agra Fort Bandikui Pass,Pass,AF,BKI,7,150,23,23,0,12,0,0,0,100.0,0.0,False,0
+53446,Bhagalpur Mandar Hill Passenger,Pass,BGP,MDLE,7,0,12,12,0,12,0,11,0,18.2,0.0,False,0
+53448,Bhagalpur Banka Passenger,Pass,BGP,BAKA,7,53,12,12,0,12,0,11,0,45.5,0.0,False,0
+15201,Hajipur Raxaul InterCity,Exp,HJP,RXL,7,184,25,12,0,12,0,8,0,100.0,0.0,False,0
+15215,Muzaffarpur-Narkatiaganj Express,Exp,MFP,NKE,7,160,21,12,0,12,0,11,0,45.5,0.0,False,0
+55321,MORADABAD - RAMNAGAR PASSENGER,Pass,MB,RMR,7,77,12,12,0,12,5,0,0,0.0,0.0,False,0
+55302,KGM-MB PASS.,Pass,KGM,MB,7,116,14,12,0,12,2,0,0,18.2,0.0,False,0
+55304,KATHGODAM - MORADABAD Pass,Pass,KGM,MB,7,131,18,12,0,12,2,0,0,36.4,0.0,False,0
+53450,Bhagalpur Banka Passenger,Pass,BGP,BAKA,7,53,12,12,0,12,0,11,0,45.5,0.0,False,0
+51818,BANDIKUI AGRA PASS,Pass,BKI,AF,7,150,23,23,0,12,0,0,0,100.0,0.0,False,0
+55308,RAMNAGAR - MORADABAD PASSENGER,Pass,RMR,MB,7,76,12,12,0,12,5,0,0,0.0,0.0,False,0
+52225,Pilibhit Lakhimpur Passenger,Pass,PBE,LMP,7,127,15,12,0,12,12,0,0,0.0,0.0,False,0
+52231,Pilibhit Shahjahanpur Passenger,Pass,PBE,SZP,7,84,13,13,0,12,13,0,1,0.0,0.0,False,0
+52232,Shahjahanpur Pilibhit Passenger,Pass,SZP,PBE,7,84,13,13,0,12,13,0,1,0.0,0.0,False,0
+52263,Gonda Nepalganj Passenger,Pass,GD,NPR,7,114,13,12,0,12,11,0,0,54.5,0.0,False,0
+53364,Dehri On Sone Gaya Passenger,Pass,DOS,GAYA,7,85,13,12,0,12,0,0,0,100.0,0.0,False,0
+53401,Sahibganj- Malda Town Passenger,Pass,SBG,MLDT,7,105,18,12,0,12,0,0,0,100.0,0.0,False,0
+53602,Dehri On Sone Gaya Passenger,Pass,DOS,GAYA,7,85,13,12,0,12,0,0,0,100.0,0.0,False,0
+53603,Gaya Dehri On Sone Passenger,Pass,GAYA,DOS,7,85,13,12,0,12,0,0,0,100.0,0.0,False,0
+53604,Dehri-on-Sone Gaya Passenger,Pass,DOS,GAYA,7,85,13,12,0,12,0,0,0,100.0,0.0,False,0
+54003,H Nizamuddin Kosi Kalan,Pass,KSV,NZM,7,93,12,12,0,12,0,0,0,72.7,0.0,False,0
+54004,H Nizamuddin Kosi Kalan,Pass,NZM,KSV,7,93,12,12,0,12,0,0,0,72.7,0.0,False,0
+54328,Shahjehanpur Sitapur Passenger,Pass,SPN,SCC,7,92,12,12,0,12,0,0,0,0.0,0.0,False,0
+53608,Dehri on Sone Gaya Passenger,Pass,DOS,GAYA,7,85,13,12,0,12,0,0,0,100.0,0.0,False,0
+53423,JAMALPUR KIUL PASS,Pass,JMP,KIUL,7,45,12,12,0,12,0,0,0,63.6,0.0,False,0
+54793,Sawai Madhopur Mathura Passenger,Pass,BXN,MTJ,7,76,12,12,0,12,1,0,0,0.0,0.0,False,0
+54794,Mathura Bayana Passenger,Pass,MTJ,SWM,7,217,28,22,0,12,1,0,0,33.3,0.0,False,0
+54812,Jodhpur Bhopal Passenger,Pass,JU,BPL,7,993,107,86,0,12,0,0,0,60.0,0.0,False,0
+53430,JAMALPUR RAMPURHAT PASS,Pass,JMP,BGP,7,53,13,12,0,12,0,0,0,72.7,0.0,False,0
+55046,Shahjehanpur Sitapur Passenger,Pass,SPN,SCC,7,92,12,12,0,12,0,0,0,0.0,0.0,False,0
+53424,KIUL JAMALPUR PASS,Pass,KIUL,JMP,7,45,12,12,0,12,0,0,0,63.6,0.0,False,0
+55339,KasGanj-Mathura Passenger,Pass,KSJ,MTJ,7,105,13,12,0,12,0,0,0,9.1,0.0,False,0
+55341,KasGanj-Bharatpur Passenger,Pass,KSJ,BTE,7,139,19,12,0,12,0,0,0,18.2,0.0,False,0
+55347,Kasganj Mathura Passenger,Pass,KSJ,MTJ,7,105,13,12,0,12,0,0,0,9.1,0.0,False,0
+55737,Katihar Jogbani Passenger,Pass,KIR,JBN,7,108,15,12,0,12,0,0,0,0.0,0.0,False,0
+55744,Jogbani Katihar Passenger,Pass,JBN,KIR,7,108,15,12,0,12,0,0,0,9.1,0.0,False,0
+53429,Bhagalpur Jamalpur Passenger,Pass,BGP,JMP,7,60,13,12,0,12,0,0,0,72.7,0.0,False,0
+59356,Mathura Ratlam Passenger,Pass,MTJ,RTM,7,591,70,24,0,12,1,0,0,30.4,0.0,False,0
+54321,Balamau Sitapur Cantt Passenger,Pass,BLM,SCC,7,68,12,12,0,12,9,0,0,0.0,0.0,False,0
+53363,Gaya Dehri On Sone Passenger,Pass,GAYA,DOS,7,85,13,12,0,12,0,0,0,100.0,0.0,False,0
+53601,Gaya Dehri On Sone Passenger,Pass,GAYA,DOS,7,85,13,12,0,12,0,0,0,100.0,0.0,False,0
+55541,Hajipur-Fulwaria Passenger,Pass,HJP,SV,7,120,21,12,0,12,0,0,0,90.9,0.0,False,0
+55742,Jogbani Katihar Passenger,Pass,JBN,KIR,7,108,15,12,0,12,0,0,0,9.1,0.0,False,0
+53445,Mandar Hill Bhagalpur Passenger,Pass,MDLE,BGP,7,0,12,12,0,12,0,11,0,18.2,0.0,False,0
+53447,Banka Bhagalpur Passenger,Pass,BAKA,BGP,7,53,12,12,0,12,0,11,0,45.5,0.0,False,0
+53449,Banka Bhagalpur Passenger,Pass,BAKA,BGP,7,53,12,12,0,12,0,11,0,45.5,0.0,False,0
+19106,Haridwar-Ahmedabad Mail,Mail,HW,ADI,7,1207,185,41,0,12,7,0,0,87.5,0.0,False,0
+53421,JAMALPUR KIUL PASS,Pass,JMP,KIUL,7,45,12,12,0,12,0,0,0,63.6,0.0,False,0
+12715,Sachkhand SF Express,SF,NED,ASR,7,2081,257,35,39,11,0,0,1,94.1,100.0,True,1170
+15013,Ranikhet Express,Exp,DLI,KGM,7,278,39,12,39,11,1,0,0,81.8,100.0,True,1170
+15014,Ranikhet Express,Exp,KGM,DLI,7,278,39,11,39,11,1,0,0,60.0,100.0,True,1170
+13141,Testa Torsa Express,Exp,SDAH,NOQ,7,716,141,34,30,11,0,0,0,93.9,100.0,True,900
+13142,Teesta Torsa Express,Exp,NOQ,SDAH,7,716,141,34,29,11,0,0,0,93.9,100.0,True,870
+13150,Kanchan Kanya Express,Exp,APDJ,SDAH,7,735,128,25,29,11,0,0,0,95.8,100.0,True,870
+13149,Kanchan Kanya Express,Exp,SDAH,APDJ,7,735,128,25,29,11,0,0,0,95.8,100.0,True,812
+13147,Uttar Banga Express,Exp,SDAH,NCB,7,693,122,20,27,11,0,0,0,94.7,100.0,True,729
+12988,Ajmer Sealdah Express,SF,AII,SDAH,7,1642,249,17,23,11,0,0,2,81.2,100.0,True,690
+14681,New Delhi-Jalandhar Express,Exp,NDLS,JUC,7,439,63,21,22,11,6,0,0,75.0,100.0,True,660
+14682,Jalandhar NDLS Express,Exp,JUC,NDLS,7,439,63,21,22,11,6,0,0,75.0,100.0,True,660
+12556,Gorakhdham Express,SF,HSR,GKP,7,962,141,14,21,11,0,0,0,100.0,100.0,True,630
+12555,Gorakhdham Express,SF,GKP,HSR,7,962,141,14,21,11,0,0,0,100.0,100.0,True,630
+12987,Sealdah Ajmer Express,SF,SDAH,AII,7,1642,249,18,23,11,0,0,2,64.7,100.0,True,529
+12024,Patna-Howrah Jan Shatabdi,JShtb,PNBE,HWH,7,532,96,14,16,11,0,0,0,100.0,100.0,True,400
+12023,Howrah-Patna Jan Shatabdi,JShtb,HWH,PNBE,7,532,96,14,16,11,0,0,0,100.0,100.0,True,384
+12447,UP Sampark Kranti Express,SKr,MKP,NZM,7,695,76,12,12,11,7,0,1,81.8,100.0,True,360
+12448,UP Sampark Kranti Express,SKr,NZM,MKP,7,695,76,12,12,11,7,0,1,81.8,100.0,True,360
+14215,Ganga Gomti Express,Exp,ALD,LKO,7,201,27,10,12,11,8,0,1,66.7,100.0,True,360
+14216,Ganga Gomti Express,Exp,LKO,ALD,7,201,27,10,12,11,8,0,1,66.7,100.0,True,312
+12531,Gorakhpur Lucknow InterCity Express,SF,GKP,LJN,7,279,45,10,11,11,0,0,0,100.0,100.0,True,308
+12532,Lucknow Gorakhpur Inter City Express,SF,LJN,GKP,7,279,45,10,11,11,0,0,0,100.0,100.0,True,297
+14119,Kathgodam Dehradun Express,Exp,KGM,DDN,7,335,43,11,11,11,1,0,0,100.0,100.0,True,286
+12198,Gwalior Bhopal InterCity Express,SF,GWL,BPL,7,485,36,9,14,11,0,0,0,100.0,100.0,True,280
+12197,Bhopal Gwalior InterCity Express,SF,BPL,GWL,7,485,36,10,14,11,0,0,0,100.0,100.0,True,266
+12279,Jhansi-H.Nizamuddin Taj Express,SF,JHS,NZM,7,403,48,11,12,11,0,0,1,90.0,100.0,True,228
+12280,H.Nizamuddin-Jhansi Taj Express,SF,NZM,JHS,7,403,48,11,12,11,0,0,1,90.0,100.0,True,228
+12529,Bhopal-Jabalpur Intercity Express,SF,HBJ,JBP,7,331,35,7,11,11,0,0,0,66.7,100.0,True,209
+12530,Jabalpur-Bhopal Intercity,SF,JBP,HBJ,7,331,35,7,11,11,0,0,0,66.7,100.0,True,209
+14120,Dehradun Kathgodam Express,Exp,DDN,KGM,7,335,43,11,11,11,1,0,0,100.0,100.0,True,143
+11069,Tulsi Express,Exp,LTT,ALD,7,1511,182,25,0,11,6,0,0,79.2,0.0,False,0
+11070,Tulsi Express,Exp,ALD,LTT,7,1511,182,25,0,11,6,0,0,79.2,0.0,False,0
+14126,Saryu Express,Exp,FD,ALD,7,157,20,11,0,11,7,0,0,50.0,0.0,False,0
+15216,Narkatiaganj-Muzaffarpur Express,Exp,NKE,MFP,7,160,21,11,0,11,0,10,0,40.0,0.0,False,0
+15311,KUMAON EXPRESS,Exp,KSJF,LKKA,7,188,29,12,0,11,9,0,1,81.8,0.0,False,0
+15312,Kumaun Express,Exp,LKKA,KSJF,7,188,29,12,0,11,9,0,1,81.8,0.0,False,0
+19105,Ahmedabad-Haridwar Mail,Mail,ADI,HW,7,1208,185,39,0,11,6,0,0,86.8,0.0,False,0
+23154,Gour Express,Exp,BLGT,SDAH,7,454,84,28,0,11,0,0,0,59.3,0.0,False,0
+55309,MORADABAD - RAMNAGAR PASSENGER,Pass,MB,RMR,7,77,12,11,0,11,5,0,0,0.0,0.0,False,0
+51807,Banda Manikpur Passenger,Pass,BNDA,MKP,7,99,11,11,0,11,11,0,0,100.0,0.0,False,0
+51808,Manikpur Banda Passenger,Pass,MKP,BNDA,7,99,11,11,0,11,11,0,0,100.0,0.0,False,0
+52221,Pilibhit Mailani Passenger,Pass,PBE,MLN,7,67,12,11,0,11,11,0,0,0.0,0.0,False,0
+52223,Pilibhit Mailani Passenger,Pass,PBE,MLN,7,67,12,11,0,11,11,0,0,0.0,0.0,False,0
+52236,Shahjahanpur Pilibhit Passenger,Pass,SZP,PBE,7,84,13,13,0,11,13,0,2,0.0,0.0,False,0
+52247,Mailani Sitapur Passenger,Pass,MLN,STP,7,107,12,11,0,11,11,0,0,0.0,0.0,False,0
+52250,AISHBAGH - SITAPUR PASSENGER,Pass,ASSH,STP,7,86,14,11,0,11,10,0,0,0.0,0.0,False,0
+52251,SITAPUR - AISHBAGH PASSENGER,Pass,STP,ASSH,7,86,14,11,0,11,10,0,0,0.0,0.0,False,0
+52252,Aishbagh Sitapur Passenger,Pass,ASH,STP,7,86,12,11,0,11,8,0,0,10.0,0.0,False,0
+52288,Chhapra Thawe Passenger,Pass,LKU,BRY,7,85,13,11,0,11,8,0,0,60.0,0.0,False,0
+53217,Buxar Mughal Sarai Passenger,Pass,BXR,MGS,7,94,16,11,0,11,0,0,0,50.0,0.0,False,0
+53214,Mughal Sarai Buxar Passenger,Pass,MGS,BXR,7,94,16,11,0,11,0,0,0,50.0,0.0,False,0
+53216,Mughal Sarai Buxar Passenger,Pass,MGS,BXR,7,94,16,11,0,11,0,0,0,50.0,0.0,False,0
+53218,Mughal Sarai Buxar Passenger,Pass,MGS,BXR,7,94,16,11,0,11,0,0,0,50.0,0.0,False,0
+53625,Kiul Gaya Passenger,Pass,KIUL,GAYA,7,129,12,11,0,11,0,7,0,80.0,0.0,False,0
+53626,Gaya Kiul Passenger,Pass,GAYA,KIUL,7,129,12,11,0,11,0,7,0,80.0,0.0,False,0
+53627,Kiul Gaya Passenger,Pass,KIUL,GAYA,7,129,12,11,0,11,0,7,0,80.0,0.0,False,0
+53628,Gaya Kiul Passenger,Pass,GAYA,KIUL,7,129,12,11,0,11,0,7,0,80.0,0.0,False,0
+53630,Gaya Kiul Passenger,Pass,GAYA,KIUL,7,129,12,11,0,11,0,7,0,80.0,0.0,False,0
+53632,Gaya Kiul Passenger,Pass,GAYA,KIUL,7,129,12,11,0,11,0,7,0,80.0,0.0,False,0
+54152,Kanpur Fatehpur Passenger,Pass,CNB,FTP,7,77,13,11,0,11,0,0,0,80.0,0.0,False,0
+54324,SITAPUR - BURHWAL Passenger,Pass,SCC,BUW,7,97,14,11,0,11,0,0,0,0.0,0.0,False,0
+54327,Sitapur Shahjehanpur Passenger,Pass,SPC,SPN,7,87,11,11,0,11,0,0,0,0.0,0.0,False,0
+54355,Roza Bareilly Passenger,Pass,ROZA,BE,7,78,13,11,0,11,0,0,0,10.0,0.0,False,0
+54356,Bareilley Roza junction passenger,Pass,BE,ROZA,7,78,13,11,0,11,0,0,0,10.0,0.0,False,0
+54382,Najibabad Gajraula Passenger,Pass,NBD,GJL,7,107,12,11,0,11,7,0,0,40.0,0.0,False,0
+54383,Gajraula Najibabad Passenger,Pass,GJL,NBD,7,107,12,11,0,11,7,0,0,40.0,0.0,False,0
+54384,Najibabad Gajraula Passenger,Pass,NBD,GJL,7,107,12,11,0,11,7,0,0,40.0,0.0,False,0
+54406,Meerut Khurja Passenger,Pass,MTC,KRJ,7,94,13,11,0,11,9,0,0,30.0,0.0,False,0
+55037,BURHWAL - SITAPUR PASS,Pass,BUW,SPC,7,97,17,11,0,11,0,0,0,0.0,0.0,False,0
+55038,SITAPUR - BURHWAL PASS,Pass,SCC,BUW,7,97,15,11,0,11,1,0,0,0.0,0.0,False,0
+53427,Jamalpur Kiul Passenger,Pass,JMP,KIUL,7,46,11,11,0,11,0,0,0,80.0,0.0,False,0
+55217,Sonpur Chhapra Passenger,Pass,SEE,CPR,7,54,12,11,0,11,0,0,0,100.0,0.0,False,0
+55219,Sonepur Chhapra Passenger,Pass,SEE,CPR,7,54,12,11,0,11,0,0,0,100.0,0.0,False,0
+55332,Kasganj Farrukhabad Passenger,Pass,KSJ,FBD,7,107,14,11,0,11,0,0,0,60.0,0.0,False,0
+55331,Farrukhabad Kasganj Passenger,Pass,FBD,KSJ,7,107,14,11,0,11,0,0,0,60.0,0.0,False,0
+55559,Khagaria Samastipur Passenger,Pass,KGG,SPJ,7,85,11,11,0,11,0,1,0,0.0,0.0,False,0
+55560,Samastipur Khagaria Passenger,Pass,SPJ,KGG,7,85,11,11,0,11,0,1,0,0.0,0.0,False,0
+55738,Jogbani Katihar Passenger,Pass,JBN,KIR,7,108,15,11,0,11,0,0,0,10.0,0.0,False,0
+59341,Nagda Bina Passenger,Pass,NAD,BINA,7,429,39,34,0,11,0,0,0,57.6,0.0,False,0
+63219,Danapur Ara MEMU,MEMU,DNR,RPR,7,76,11,11,0,11,0,0,0,70.0,0.0,False,0
+63229,Buxar Mughal Sarai Passenger MEMU,MEMU,BXR,MGS,7,94,16,11,0,11,0,0,0,50.0,0.0,False,0
+63572,Kiul Jasidih Passenger MEMU,MEMU,KIUL,JSME,7,97,13,11,0,11,0,0,0,80.0,0.0,False,0
+63574,Kiul Jhajha Passenger,MEMU,KIUL,JSME,7,97,13,11,0,11,0,0,0,80.0,0.0,False,0
+64491,Palwal NDLS Ladies Special,MEMU,PWL,NDLS,7,56,12,11,0,11,0,0,0,100.0,0.0,False,0
+14125,Saryu Express,Exp,ALD,FD,7,157,20,11,0,11,7,0,0,50.0,0.0,False,0
+54381,Gajraula Najibabad Passenger,Pass,GJL,NBD,7,107,12,11,0,11,7,0,0,40.0,0.0,False,0
+12687-Slip,Chennai Chandigarh Express Slip,SF,MAS,DDN,7,2488,317,20,0,11,2,0,0,84.2,0.0,False,0
+64492,New Delhi Palwal Ladies Special,MEMU,NDLS,PWL,7,56,12,11,0,11,0,0,0,100.0,0.0,False,0
+12716,Sachkhand SF Express,SF,ASR,NED,7,2081,257,34,38,10,0,0,1,93.9,100.0,True,1140
+12615,Grand Trunk (GT) Express,SF,MAS,NDLS,7,2184,274,38,40,10,0,0,3,86.5,100.0,True,1080
+12191,Shridham Express,SF,NDLS,JBP,7,1038,122,19,25,10,0,0,3,72.2,100.0,True,750
+12192,Jabalpur-New Delhi Superfast Express,SF,JBP,NDLS,7,1038,122,19,25,10,0,0,3,72.2,100.0,True,725
+13148,Uttar Banga Express,Exp,NCB,SDAH,7,693,122,20,24,10,0,0,0,94.7,100.0,True,720
+13319,Baidyanthdham-Ranchi Express,Exp,BDME,RNC,7,328,50,15,23,10,0,0,0,92.9,100.0,True,690
+13320,Ranchi-Baidyanathdham Express,Exp,RNC,BDME,7,333,50,18,23,10,0,0,0,94.1,100.0,True,690
+12401,Magadh Express,SF,IPR,NDLS,7,1063,151,27,14,10,2,0,0,84.6,100.0,True,420
+12402,Magadh Express,SF,NDLS,IPR,7,1063,151,27,14,10,2,0,0,84.6,100.0,True,364
+11109,Jhansi-Lucknow Intercity Express,Exp,JHS,LKO,7,292,39,11,11,10,0,0,1,90.0,100.0,True,330
+14205,Faizabad Delhi Express,Exp,FD,DLI,7,615,93,9,11,10,0,0,1,87.5,100.0,True,330
+14210,Lucknow-Vindhyachal InterCity,Exp,LKO,BDL,7,284,38,11,11,10,5,0,1,80.0,100.0,True,330
+14209,Vindhyachal-Lucknow InterCity,Exp,BDL,LKO,7,284,38,11,11,10,5,0,1,80.0,100.0,True,330
+14206,Delhi-Faizabad Express,Exp,DLI,FD,7,615,93,9,11,10,0,0,1,87.5,100.0,True,319
+12056,Dehradun Jan Shatabdi Express,JShtb,DDN,NDLS,7,305,48,10,10,10,4,0,0,100.0,100.0,True,300
+15035,Uttarakhand Sampark Kranti Express,SKr,DLI,KGM,7,278,39,9,10,10,1,0,0,87.5,100.0,True,300
+15036,Uttarakhand Sampark Kranti Express,SKr,KGM,DLI,7,278,39,9,10,10,1,0,0,87.5,100.0,True,300
+12230,Lucknow Mail,SF,NDLS,LKO,7,493,79,9,10,10,0,0,0,100.0,100.0,True,250
+12360,KOLKATA CHITPUR - PATNA Garib Rath Exp,GR,PNBE,KOAA,7,534,136,13,13,10,0,0,0,91.7,100.0,True,78
+12359,KOLKATA CHITPUR - PATNA Garib Rath Exp,GR,KOAA,PNBE,7,534,136,13,13,10,0,0,0,91.7,100.0,True,65
+12207,Kathgodam-Jammu Garib Rath Express,GR,KGM,JAT,7,769,105,15,15,10,1,0,0,64.3,100.0,True,60
+12235,DIBRUGARH - NEW DELHI Rajdhani Exp,Raj,DBRG,NDLS,7,2453,338,25,12,10,0,0,2,100.0,100.0,True,48
+12236,NEW DELHI - DIBRUGARH Rajdhani Exp,Raj,NDLS,DBRG,7,2474,337,24,12,10,0,0,2,95.7,100.0,True,48
+12208,Jammu-Kathgodam Garib Rath Express,GR,JAT,KGM,7,769,105,15,15,10,1,0,0,64.3,100.0,True,45
+12209,Kanpur-Kathgodam Garib Rath,GR,CNB,KGM,7,459,65,9,10,10,1,0,0,87.5,100.0,True,40
+12210,Kathgodam-Kanpur Garib Rath,GR,KGM,CNB,7,459,65,8,10,10,1,0,0,71.4,100.0,True,40
+13153-Slip,Gour Express Slip,Exp,SDAH,BLGT,7,454,84,27,0,10,0,0,0,57.7,0.0,False,0
+15101,Chhapra-Mumbai Jansadharan Express,Exp,CPR,CSTM,7,1973,257,17,0,10,0,0,0,75.0,0.0,False,0
+15102,Mumbai CST Chhapra Jansadharan Express,Exp,CSTM,CPR,7,1973,257,17,0,10,0,0,0,75.0,0.0,False,0
+28624,Barkakana Rajendranagar Slip Express,Exp,BRKA,RJPB,7,365,50,25,0,10,0,3,0,62.5,0.0,False,0
+23348,Palamau Express (Slip),Exp,GHD,SGRL,7,201,20,10,0,10,5,0,0,66.7,0.0,False,0
+51609,Bina Guna Passenger,Pass,BINA,GUNA,7,118,11,10,0,10,0,0,0,44.4,0.0,False,0
+51701,JABALPUR - REWA Passenger,Pass,JBP,REWA,7,238,27,22,0,10,0,0,0,85.7,0.0,False,0
+52209,Bareilly Lalkuan Passenger,Pass,BRY,LKKA,7,84,12,11,0,10,8,0,1,50.0,0.0,False,0
+52210,Lalkuan Bareilly Passenger,Pass,LKKA,BRY,7,84,12,11,0,10,8,0,1,50.0,0.0,False,0
+52226,Mailani Pilibhit Passenger,Pass,MLN,PBE,7,67,11,10,0,10,10,0,0,0.0,0.0,False,0
+52287,Thawe Chhapra Passenger,Pass,BRY,LKKA,7,84,12,11,0,10,8,0,1,50.0,0.0,False,0
+14202,Rai Bareli Jaunpur Express,Exp,RBL,JNU,7,203,32,10,0,10,2,0,0,77.8,0.0,False,0
+53007,Katwa Rampurhat Passenger,Pass,KWAE,RPH,7,134,30,28,0,10,0,0,0,22.2,0.0,False,0
+53213,Buxar Mughal Sarai Passenger,Pass,BXR,MGS,7,94,16,10,0,10,0,0,0,44.4,0.0,False,0
+53215,Buxar Mughal Sarai Passenger,Pass,BXR,MGS,7,94,16,10,0,10,0,0,0,44.4,0.0,False,0
+53412,Sahibganj Barharwa Passenger,Pass,SBG,BHW,7,53,10,10,0,10,0,0,0,100.0,0.0,False,0
+54262,Mughal Sarai Jaunpur Passenger,Pass,JNU,BSB,7,57,11,10,0,10,1,0,0,22.2,0.0,False,0
+53411,Barharwa Sahibganj Passenger,Pass,BHW,SBG,7,53,10,10,0,10,0,0,0,100.0,0.0,False,0
+53425,Jamalpur Kiul Passenger,Pass,JMP,KIUL,7,45,10,10,0,10,0,0,0,100.0,0.0,False,0
+55337,Kasganj Achhnera Fast Passenger,Pass,KSJ,AF,7,162,18,10,0,10,0,0,0,22.2,0.0,False,0
+55507,Darbhanga-Bairgania Passenger,Pass,DBG,BGU,7,97,18,10,0,10,0,3,0,11.1,0.0,False,0
+55508,Bairgania-Darbhanga Passenger,Pass,BGU,DBG,7,97,18,10,0,10,0,3,0,11.1,0.0,False,0
+55573,Raxaul Narkatiaganj Passenger,Pass,RXL,NKE,7,88,10,10,0,10,0,9,0,33.3,0.0,False,0
+55574,Narkatiaganj Raxaul Passenger,Pass,NKE,RXL,7,88,10,10,0,10,0,9,0,33.3,0.0,False,0
+55731,Katihar Barsoi Passenger,Pass,KIR,BOE,7,38,10,10,0,10,0,0,0,0.0,0.0,False,0
+55732,Barsoi Katihar Passenger,Pass,BOE,KIR,7,38,10,10,0,10,0,0,0,0.0,0.0,False,0
+55335,Bareilly Lalkua Pass,Pass,BE,LKU,7,84,13,10,0,10,6,0,0,77.8,0.0,False,0
+51702,REWA - JABALPUR PASSENGER,Pass,REWA,JBP,7,238,26,22,0,10,0,0,0,90.5,0.0,False,0
+12791,SECUNDERABAD - DANAPUR SF EXP,SF,SC,DNR,7,1840,261,26,30,9,2,0,3,72.0,100.0,True,900
+12792,DANAPUR - SECUNDERABAD SF EXP,SF,DNR,SC,7,1840,261,24,29,9,2,0,3,73.9,100.0,True,870
+12423,DIBRUGARH TOWN - NEW DELHI Rajdhani Exp,Raj,DBRT,NDLS,7,2443,408,18,23,9,0,0,2,76.5,100.0,True,690
+12424,NEW DELHI - DIBRUGARH TOWN Rajdhani Exp,Raj,NDLS,DBRT,7,2443,408,18,23,9,0,0,2,70.6,100.0,True,690
+13012,InterCity Express,Exp,MLDT,HWH,7,340,69,17,18,9,0,0,0,100.0,100.0,True,540
+13015,Howrah Bolpur KaviGuru Express,Exp,HWH,BHP,7,158,43,5,20,9,0,2,4,100.0,100.0,True,540
+13016,Bolpur-Howrah Kavi Guru Express,Exp,BHP,HWH,7,158,43,5,20,9,0,2,4,100.0,100.0,True,540
+12237,Varanasi-Jammu Tawi SF Express,SF,BSB,JAT,7,1261,177,10,16,9,0,0,0,77.8,100.0,True,480
+12238,Jammu-Varanasi SF Express,SF,JAT,BSB,7,1261,177,10,16,9,0,0,0,77.8,100.0,True,480
+13054,Siuri-Howrah Intercity Express,Exp,SURI,HWH,7,211,45,6,16,9,0,0,0,100.0,100.0,True,480
+13053,Howrah-Siuri Intercity Express,Exp,HWH,SURI,7,211,45,6,16,9,0,0,0,100.0,100.0,True,480
+13011,InterCity Express,Exp,HWH,MLDT,7,340,69,17,18,9,0,0,0,100.0,100.0,True,414
+13146,Radhikapur Express,Exp,RDP,KOAA,7,476,95,16,18,9,0,0,0,100.0,100.0,True,324
+11110,Lucknow-Jhansi InterCity,Exp,LKO,JHS,7,292,39,11,10,9,0,0,1,90.0,100.0,True,300
+12055,Dehradun Jan Shatabdi Express,JShtb,NDLS,DDN,7,303,48,9,9,9,4,0,0,100.0,100.0,True,270
+12229,Lucknow Mail,SF,LKO,NDLS,7,493,79,9,9,9,0,0,0,100.0,100.0,True,225
+12877,Ranchi-New Delhi Garib Rath,GR,RNC,NDLS,7,1341,179,12,16,9,0,0,2,63.6,100.0,True,208
+12878,New Delhi-Ranchi Garib Rath,GR,NDLS,RNC,7,1344,179,12,16,9,0,0,2,63.6,100.0,True,192
+12571,Howrah Prasanti Nilayam SF Express,SF,HWH,SSPN,7,1763,260,15,10,9,4,0,1,85.7,100.0,True,170
+12572,Prashanti Nilayam Howrah SF Express,SF,SSPN,HWH,7,1763,260,15,10,9,4,0,1,85.7,100.0,True,170
+12688,Dehradun Chennai Express,SF,DDN,MAS,7,2488,317,21,31,9,2,0,1,85.0,100.0,True,124
+12527,Mumbai CST-Latur Superfast Express.,SF,CSTM,LUR,7,530,96,11,11,9,1,0,0,90.0,100.0,True,55
+12528,Latur-Mumbai CST Superfast Express,SF,LUR,CSTM,7,530,96,11,11,9,1,0,0,90.0,100.0,True,33
+08043,Kolkata Shalimar-Haridwar Puja Special,Exp,SHM,HW,7,1595,237,15,0,9,0,0,0,85.7,0.0,False,0
+03283,Rajendra Nagar-Tatanagar Special,Exp,RJPB,TATA,7,496,81,18,0,9,0,0,0,100.0,0.0,False,0
+03284,Tatanagar-Rajendra Nagar Special,Exp,TATA,RJPB,7,496,81,18,0,9,0,0,0,100.0,0.0,False,0
+16359,ERNAKULAM - PATNA Exp,Exp,ERS,PNBE,7,2988,439,43,0,9,2,0,0,85.7,0.0,False,0
+12563,Mumbai LTT - Faizabad SF Express,SF,LTT,FD,7,1600,199,15,0,9,2,0,0,57.1,0.0,False,0
+12564,Faizabad-Mumbai LTT SF Express,SF,FD,LTT,7,1600,199,15,0,9,2,0,0,57.1,0.0,False,0
+15322,Kapilavastu Express,Exp,GD,ANDN,7,179,22,9,0,9,8,0,0,62.5,0.0,False,0
+15321,Kapilavastu Express,Exp,ANDN,GD,7,179,22,9,0,9,8,0,0,62.5,0.0,False,0
+15719,Katihar sguj InterCity Express,Exp,KIR,SGUJ,7,190,27,12,0,9,0,0,0,54.5,0.0,False,0
+15720,Siliguri Katihar InterCity Express,Exp,SGUJ,KIR,7,190,27,12,0,9,0,0,0,54.5,0.0,False,0
+16309,Ernakulam-Patna Express,Exp,ERS,PNBE,7,2790,455,43,0,9,0,0,0,97.6,0.0,False,0
+16360,PATNA - ERNAKULAM Express,Exp,PNBE,ERS,7,2988,443,43,0,9,2,0,0,85.7,0.0,False,0
+54398,Moradabad Sambahal Hatim Sarai Pass,Pass,MB,SHTS,7,45,9,9,0,9,8,0,0,0.0,0.0,False,0
+55311,MORADABAD - KASHIPUR PASSENGER,Pass,MB,KPV,7,50,9,9,0,9,5,0,0,0.0,0.0,False,0
+51677,Chopan Shaktinagar Passenger,Pass,CPU,SKTN,7,83,12,9,0,9,7,0,0,0.0,0.0,False,0
+51678,Shaktinagar Chopan Passenger,Pass,SKTN,CPU,7,83,12,9,0,9,7,0,0,0.0,0.0,False,0
+51763,Satna Manikpur Passenger,Pass,STA,MKP,7,77,12,9,0,9,1,0,0,50.0,0.0,False,0
+51765,Satna Manikpur Passenger,Pass,STA,MKP,7,77,12,9,0,9,1,0,0,50.0,0.0,False,0
+51766,Manikpur Satna Passenger,Pass,MKP,STA,7,77,12,9,0,9,1,0,0,50.0,0.0,False,0
+51976,Mathura-KasGanj Passenger,Pass,MTJ,KSJ,7,105,13,9,0,9,0,0,0,25.0,0.0,False,0
+55312,KASHIPUR - MORADABAD PASSENGER,Pass,KPV,MB,7,50,9,9,0,9,5,0,0,0.0,0.0,False,0
+52215,Bareilly Pilibhit Passenger,Pass,BRY,PBE,7,58,10,9,0,9,8,0,0,37.5,0.0,False,0
+52216,Pilibhit Bareilly Passenger,Pass,PBE,BRY,7,58,10,9,0,9,8,0,0,37.5,0.0,False,0
+52268,Nepalganj Gonda Passenger,Pass,NPR,GD,7,114,11,9,0,9,8,0,0,37.5,0.0,False,0
+52536,Bihariganj Purnia Passenger,Pass,BHGJ,PRNA,7,64,12,12,0,9,0,10,3,90.9,0.0,False,0
+53008,Rampurhat Katwa Passenger,Pass,RPH,KWAE,7,134,30,29,0,9,0,0,0,14.3,0.0,False,0
+53553,Jasidih-Dumka Passenger,Pass,JSME,DUMK,7,72,9,9,0,9,0,0,0,37.5,0.0,False,0
+54323,BURHWAL - SITAPUR CANT PASSENGER,Pass,BUW,SCC,7,97,11,9,0,9,0,0,0,0.0,0.0,False,0
+55115,Chhapra sv Passenger,Pass,CPR,SV,7,61,9,9,0,9,0,0,0,100.0,0.0,False,0
+55116,Siwan Chhapra Passenger,Pass,SV,CPR,7,61,9,9,0,9,0,0,0,100.0,0.0,False,0
+53422,KIUL JAMALPUR PASS,Pass,KIUL,JMP,7,54,9,9,0,9,0,0,0,100.0,0.0,False,0
+55143,Aunrihar-Jaunpur Passenger,Pass,ARJ,JNU,7,58,9,9,0,9,9,0,0,12.5,0.0,False,0
+55144,Jaunpur-Aunrihar Passenger,Pass,JNU,ARJ,7,58,9,9,0,9,9,0,0,12.5,0.0,False,0
+55238,Samastipur-Barauni Passenger,Pass,SPJ,BJU,7,50,9,9,0,9,0,0,0,100.0,0.0,False,0
+55239,Samastipur Muzaffarpur Passenger,Pass,SPJ,MFP,7,52,9,9,0,9,0,0,0,25.0,0.0,False,0
+55240,Muzaffarpur-Samastipur Passenger,Pass,MFP,SPJ,7,52,9,9,0,9,0,0,0,25.0,0.0,False,0
+55231,Begusarai Mokama Passenger,Pass,LAK,MKA,7,43,10,9,0,9,0,3,0,12.5,0.0,False,0
+55509,Darbhanga-Bairgania Passenger,Pass,DBG,BGU,7,97,18,9,0,9,0,2,0,12.5,0.0,False,0
+55510,Bairgania-Darbhanga Passenger,Pass,BGU,DBG,7,97,18,9,0,9,0,2,0,12.5,0.0,False,0
+55518,Jaynagar-Darbhanga Passenger,Pass,JYG,DBG,7,73,10,9,0,9,0,0,0,62.5,0.0,False,0
+55519,Darbhanga-Jaynagar Passenger,Pass,DBG,JYG,7,73,10,9,0,9,0,0,0,62.5,0.0,False,0
+55520,Jaynagar Darbhanga Passenger,Pass,JYG,DBG,7,73,10,9,0,9,0,0,0,62.5,0.0,False,0
+55528,Samastipur-Barauni Passenger,Pass,SPJ,BJU,7,50,9,9,0,9,0,0,0,100.0,0.0,False,0
+55525,Barauni-Samastipur Passenger,Pass,BJU,SPJ,7,50,9,9,0,9,0,0,0,100.0,0.0,False,0
+53426,KIUL JAMALPUR PASS,Pass,KIUL,JMP,7,54,9,9,0,9,0,0,0,100.0,0.0,False,0
+53428,KIUL JAMALPUR PASS,Pass,KIUL,JMP,7,54,9,9,0,9,0,0,0,100.0,0.0,False,0
+63223,Patna Ara Passenger DEMU,MEMU,PNBE,ARA,7,49,9,9,0,9,0,0,0,100.0,0.0,False,0
+63224,Ara Patna MEMU,MEMU,ARA,PNBE,7,49,9,9,0,9,0,0,0,100.0,0.0,False,0
+63550,Koderma Dhanbad Passenger MEMU,MEMU,KQR,DHN,7,133,19,15,0,9,0,0,0,28.6,0.0,False,0
+63561,asansol jasidih mEMU,MEMU,ASN,JSME,7,111,16,16,0,9,0,0,0,86.7,0.0,False,0
+63562,baidyanath dham asansol passenger,MEMU,BDME,ASN,7,117,18,16,0,9,0,0,0,80.0,0.0,False,0
+63563,Asansol Jasidh MEMU,MEMU,ASN,JSME,7,110,16,16,0,9,0,0,0,86.7,0.0,False,0
+63564,jasidih Asansol mEMU,MEMU,JSME,ASN,7,111,16,16,0,9,0,0,0,86.7,0.0,False,0
+63570,Baidyanathdham Asansol Passenger,MEMU,BDME,ASN,7,117,18,16,0,9,0,0,0,80.0,0.0,False,0
+64089,Nizamuddin Parikrama,Del,NZM,PGMD,7,32,21,20,0,9,0,0,0,31.6,0.0,False,0
+12448-Slip,Nizamuddin KhajurahoLink Express Slip,SKr,NZM,KURJ,7,604,63,9,0,9,3,0,0,75.0,0.0,False,0
+55237,Barauni-Samastipur Passenger,Pass,BJU,SPJ,7,50,9,9,0,9,0,0,0,100.0,0.0,False,0
+14888,Barmer-Kalka Express,Exp,BME,KLK,7,1117,113,36,43,8,0,0,0,82.9,100.0,True,1290
+14887,Kalka - Barmer Chandigarh Express,Exp,KLK,BME,7,1117,113,36,43,8,0,0,0,82.9,100.0,True,1032
+12616,GrandTrunk Express,SF,NDLS,MAS,7,2184,274,38,38,8,0,0,3,86.5,100.0,True,1026
+13145,Radhikapur Express,Exp,KOAA,RDP,7,476,95,16,19,8,0,0,0,100.0,100.0,True,513
+12186,REWA - BHOPAL HABIBGANJ Rewanchal Exp,SF,REWA,HBJ,7,554,69,15,16,8,0,0,1,92.9,100.0,True,464
+12185,BHOPAL HABIBGANJ - REWA Rewanchal Exp,SF,HBJ,REWA,7,554,69,15,16,8,0,0,1,92.9,100.0,True,352
+12002,New Delhi-Bhopal Shatabdi Express,Shtb,NDLS,BPL,7,701,87,7,11,8,0,0,2,66.7,100.0,True,319
+12001,Bhopal-New Delhi Shatabdi Express,Shtb,BPL,NDLS,7,701,87,7,11,8,0,0,2,66.7,100.0,True,319
+12003,Lucknow-NewDelhi Swarn Shatabdi Express,Shtb,LKO,NDLS,7,511,74,6,8,8,0,0,0,100.0,100.0,True,240
+12004,NewDelh-Lucknowi Swarn Shatabdi Express,SF,NDLS,LKO,7,511,74,6,8,8,0,0,0,100.0,100.0,True,240
+12017,New Delhi-Dehradun Shatabdi,Shtb,NDLS,DDN,7,315,49,8,8,8,2,0,0,100.0,100.0,True,240
+12018,Dehradun-New Delhi Shatabdi,Shtb,DDN,NDLS,7,315,49,8,8,8,2,0,0,100.0,100.0,True,240
+12687,Chennai Dehradun Express,SF,MAS,DDN,7,2488,317,20,31,8,2,0,1,84.2,100.0,True,155
+22409,Sasaram-Anand ViharT Delhi GariRath Express,GR,SSM,ANVT,7,874,120,7,10,8,0,0,2,50.0,100.0,True,50
+22410,Anand ViharT Delhi-Sasaram GaribRath Express,GR,ANVT,SSM,7,874,120,7,10,8,0,0,2,50.0,100.0,True,40
+11093,MUMBAI CST - VARANASI Mahanagari Exp,Exp,CSTM,BSB,7,1533,211,26,0,8,1,0,0,92.0,0.0,False,0
+11094,VARANASI - MUMBAI CST Mahanagari Exp,Exp,BSB,CSTM,7,1533,202,25,0,8,1,0,0,87.5,0.0,False,0
+55117,Siwan Bhatni Passenger,Pass,SV,BTT,7,49,8,8,0,8,0,0,0,42.9,0.0,False,0
+15041,Farrukhabad Kasganj Express,Exp,FBD,KSJ,7,107,14,8,0,8,0,0,0,85.7,0.0,False,0
+15042,Farrukhabad Express,Exp,KSJ,FBD,7,107,14,8,0,8,0,0,0,85.7,0.0,False,0
+16310,Patna - Ernakulam Express,Exp,PNBE,ERS,7,2790,455,41,0,8,0,0,0,97.5,0.0,False,0
+18507,VISAKHAPATNAM - AMRITSAR Hirakud Exp,Exp,VSKP,ASR,7,2574,353,45,0,8,0,0,0,86.4,0.0,False,0
+54314,Moradabad Chandausi Passenger,Pass,MB,CH,7,44,8,8,0,8,7,0,0,0.0,0.0,False,0
+12288,DEHRADUN - KOCHUVELI SF Express,SF,DDN,KCVL,7,3459,459,24,0,8,3,0,0,78.3,0.0,False,0
+55307,MORADABAD - RAMNAGAR PASSENGER,Pass,MB,RMR,7,76,8,8,0,8,3,0,0,14.3,0.0,False,0
+54313,Chandausi Moradabad Passenger,Pass,CH,MB,7,44,8,8,0,8,7,0,0,0.0,0.0,False,0
+54394,Gajraula Moradabad Passenger,Pass,GJL,MB,7,54,10,8,0,8,0,0,0,0.0,0.0,False,0
+54397,Moradabad Sambahal Hatim Sarai Pass,Pass,SHTS,MB,7,45,8,8,0,8,7,0,0,0.0,0.0,False,0
+51764,Manikpur Satna Passenger,Pass,MKP,STA,7,77,12,8,0,8,1,0,0,71.4,0.0,False,0
+55310,RAMNAGAR - MORADABAD PASSENGER,Pass,RMR,MB,7,77,8,8,0,8,3,0,0,14.3,0.0,False,0
+52175,Gwalior Sabalgarh Fast Passenger,Pass,GWL,SBL,7,92,15,8,0,8,0,0,0,0.0,0.0,False,0
+52181,Dhaulpur Tantpur Passenger,Pass,DHO,TPO,7,58,8,8,0,8,2,0,0,0.0,0.0,False,0
+52211,Bareilly Lal Kuan Passenger,Pass,BRY,LKKA,7,84,12,9,0,8,6,0,1,87.5,0.0,False,0
+52212,Lal Kuan Bareilly Passenger,Pass,LKKA,BRY,7,84,12,9,0,8,6,0,1,87.5,0.0,False,0
+52222,Mailani Pilibhit Passenger,Pass,MLN,PBE,7,67,9,8,0,8,8,0,0,0.0,0.0,False,0
+52267,Gonda Nepalganj Passenger,Pass,GD,NPR,7,114,11,8,0,8,7,0,0,42.9,0.0,False,0
+18508,AMRITSAR - VISAKHAPATNAM Hirakud Exp,Exp,ASR,VSKP,7,2574,353,46,0,8,0,0,0,86.7,0.0,False,0
+53659,Patna-Sasaram Passenger,Pass,PNBE,SSM,7,146,21,8,0,8,0,0,0,57.1,0.0,False,0
+54222,Lalganj Dalmau Rai Bareli Passenger,Pass,RRS,RBL,7,56,8,8,0,8,7,0,0,57.1,0.0,False,0
+54224,LalGanj Rae Bareli Passenger,Pass,RRS,RBL,7,56,8,8,0,8,7,0,0,57.1,0.0,False,0
+54469,Tundla Barhan Etah Passenger,Pass,TDL,ETAH,7,73,8,8,0,8,5,0,0,28.6,0.0,False,0
+55232,Mokama Begusarai Passenger,Pass,MKA,BGS,7,35,9,8,0,8,0,2,0,14.3,0.0,False,0
+55501,Samastipur-Darbhanga Passenger,Pass,SPJ,DBG,7,36,8,8,0,8,0,0,0,100.0,0.0,False,0
+55502,Darbhanga-Samastipur Passenger,Pass,DBG,SPJ,7,36,8,8,0,8,0,0,0,100.0,0.0,False,0
+55503,Samastipur-Darbhanga Passenger,Pass,SPJ,DBG,7,36,8,8,0,8,0,0,0,100.0,0.0,False,0
+55504,Darbhanga-Samastipur Passenger,Pass,DBG,SPJ,7,36,8,8,0,8,0,0,0,100.0,0.0,False,0
+54393,Moradabad Gajraula Passenger,Pass,MB,GJL,7,54,10,8,0,8,0,0,0,0.0,0.0,False,0
+54467,Tundla Barhan Etah Passenger,Pass,TDL,ETAH,7,73,8,8,0,8,5,0,0,28.6,0.0,False,0
+12617,ERNAKULAM - NEW DELHI H NIZAMUDDIN Mangala Lakshadweep Exp,SF,ERS,NZM,7,3067,371,46,48,7,0,0,1,93.3,100.0,True,1440
+12625,Kerala Express,SF,TVC,NDLS,7,3036,398,41,43,7,0,0,1,92.5,100.0,True,1290
+12618,NEW DELHI H NIZAMUDDIN - ERNAKULAM Mangala Lakshadweep Exp,SF,NZM,ERS,7,3067,369,46,43,7,0,0,1,93.3,100.0,True,1290
+12296,PATLIPUTRA - BANGALORE Sanghamitra SF Exp,SF,PPTA,SBC,7,2729,413,35,35,7,0,0,3,82.4,100.0,True,1015
+12295,BANGALORE - PATLIPUTRA Sanghamitra SF Exp,SF,SBC,PPTA,7,2729,413,33,35,7,0,0,3,84.4,100.0,True,980
+14609,Hemkunt Express,Exp,RKSH,JAT,7,558,83,19,23,7,0,0,2,66.7,100.0,True,690
+12365,Patna-Ranchi Jan Shatabdi Express,JShtb,PNBE,RNC,7,411,53,8,13,7,0,2,0,100.0,100.0,True,390
+12366,Ranchi Patna Jan Shatabdi Express,JShtb,RNC,PNBE,7,411,53,8,13,7,0,2,0,100.0,100.0,True,390
+13154,Malda Town-Sealdah Gour Express,Exp,MLDT,SDAH,7,347,71,15,13,7,0,0,0,100.0,100.0,True,182
+13329,Ganga Damodar Express,Exp,DHN,PNBE,7,291,39,11,11,7,0,2,0,100.0,100.0,True,143
+13330,Ganga Damodar Express,Exp,PNBE,DHN,7,291,39,11,11,7,0,2,0,100.0,100.0,True,132
+12535,Lucknow-Raipur Garib Rath Express,GR,LJN,R,7,917,108,12,14,7,4,0,0,90.9,100.0,True,98
+12536,Raipur-Lucknow Garib Rath,GR,R,LJN,7,917,108,12,14,7,4,0,0,90.9,100.0,True,70
+03686,Delhi Gaya S,SF,DLI,GAYA,7,972,136,7,0,7,0,0,0,50.0,0.0,False,0
+12205,New Delhi-Dehradun AC Express,SF,NDLS,DDN,7,303,48,7,0,7,2,0,0,100.0,0.0,False,0
+12206,Dehradun-NewDelhi AC Express,SF,DDN,NDLS,7,303,48,7,0,7,2,0,0,100.0,0.0,False,0
+12287,Kochuveli-Dehradun Weekly Express,SF,KCVL,DDN,7,3459,421,23,0,7,2,0,0,86.4,0.0,False,0
+12541,Gorakhpur-Mumbai LTT SF Express,SF,GKP,LTT,7,1680,221,13,0,7,0,0,0,75.0,0.0,False,0
+55118,Bhatni Chhapra Passenger,Pass,BTT,SV,7,49,8,7,0,7,0,0,0,66.7,0.0,False,0
+13251,Islampur Rajendra Nagar Express,Exp,IPR,RJPB,7,63,10,7,0,7,0,4,0,100.0,0.0,False,0
+13252,Rajendra Nagar Islampur Express,Exp,RJPB,IPR,7,63,10,7,0,7,0,4,0,100.0,0.0,False,0
+15013-Slip,Ranikhet Express Slip,Exp,DLI,RMR,7,239,39,7,0,7,0,0,0,100.0,0.0,False,0
+15764,NewJalpaiguri-Balurghat Intercity Express,Exp,NJP,BLGT,7,303,45,10,0,7,0,0,0,88.9,0.0,False,0
+16318-Slip,Himsagar Express Slip,Exp,JAT,TEN,7,3561,458,65,0,7,0,0,0,84.4,0.0,False,0
+16688,Navyug Express,Exp,JAT,MAQ,7,3609,486,63,0,7,0,0,0,87.1,0.0,False,0
+16688-Slip,Navyug Express Slip,Exp,JAT,TEN,7,3601,458,63,0,7,0,0,0,85.5,0.0,False,0
+52179,Dhaulpur Sirmuttra Passenger,Pass,DHO,SRMT,7,70,9,7,0,7,0,0,0,0.0,0.0,False,0
+18605,Ranchi-Jaynagar Express,Exp,RNC,JYG,7,612,90,11,0,7,0,0,0,90.0,0.0,False,0
+18606,Jaynagar-Ranchi Express,Exp,JYG,RNC,7,612,90,11,0,7,0,0,0,90.0,0.0,False,0
+19569,Okha Varanasi Express,Exp,OKHA,BSB,7,2041,263,23,0,7,0,0,0,90.9,0.0,False,0
+19570,Varanasi Okha Weekly Express,Exp,BSB,OKHA,7,2041,263,23,0,7,0,0,0,90.9,0.0,False,0
+55305,MORADABAD - RAMNAGAR Fast Passenger,Pass,MB,RMR,7,77,14,7,0,7,2,0,0,33.3,0.0,False,0
+51751,Rewa Bilaspur Fast Passenger,Pass,REWA,BSP,7,466,49,38,0,7,0,0,0,62.2,0.0,False,0
+51753,Rewa Chirmiri Fast Passenger,Pass,REWA,CHRM,7,401,41,29,0,7,0,0,0,50.0,0.0,False,0
+52227,Pilibhit Tanakpur Passenger,Pass,PBE,TPU,7,61,7,7,0,7,2,0,0,33.3,0.0,False,0
+52176,Sabalgarh Gwalior Fast Passenger,Pass,SBL,GWL,7,92,15,7,0,7,0,0,0,0.0,0.0,False,0
+52180,Sirmuttra Dhaulpur Passenger,Pass,SRMT,DHO,7,70,9,7,0,7,0,0,0,0.0,0.0,False,0
+52184,Sirmuttra Dhaulpur Passenger,Pass,SRMT,DHO,7,70,9,7,0,7,0,0,0,0.0,0.0,False,0
+52322,Saharsa-Forbesganj Passenger,Pass,SHC,FBG,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52323,Forbesganj-Saharsa Passenger,Pass,FBG,SHC,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52324,Saharsa-forbesganj Passenger,Pass,SHC,FBG,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52325,Forbesganj-Saharsa Passenger,Pass,FBG,SHC,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52326,Saharsa-Forbesganj Passenger,Pass,SHC,FBG,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52327,Forbesganj-Saharsa Passenger,Pass,FBG,SHC,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52328,Saharsa-Forbesganj Passenger,Pass,SHC,FBG,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52329,Forbesganj-Saharsa Passenger,Pass,FBG,SHC,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52330,Saharsa-Forbesganj Passenger,Pass,SHC,FBG,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+52523,Sakri Nirmali Passenger,Pass,SKI,NMA,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52524,Nirmali Sakri Pass,Pass,NMA,SKI,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52525,Sakri Nirmali Pass,Pass,SKI,NMA,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52526,Nirmali Sakri Passenger,Pass,NMA,SKI,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52527,Sakri Nirmali Pass,Pass,SKI,NMA,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52528,Nirmali Sakri Pass,Pass,NMA,SKI,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52529,Sakri Nirmali Pass,Pass,SKI,NMA,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52530,Nirmali Sakri Pass,Pass,NMA,SKI,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52531,Sakri Nirmali Pass,Pass,SKI,NMA,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52532,Nirmali Sakri Pass,Pass,NMA,SKI,7,51,8,8,0,7,0,6,1,14.3,0.0,False,0
+52534,Bihariganj Banmankhi Passenger,Pass,BHGJ,BNKI,7,27,7,7,0,7,0,6,0,83.3,0.0,False,0
+52535,Banmankhi Bihariganj Passenger,Pass,BNKI,BHGJ,7,27,7,7,0,7,0,6,0,83.3,0.0,False,0
+52537,Purnia Bihariganj Passenger,Pass,BNKI,BHGJ,7,27,7,7,0,7,0,6,0,83.3,0.0,False,0
+53352,Chunar Chopan Passenger,Pass,CAR,CPU,7,103,8,7,0,7,6,0,0,0.0,0.0,False,0
+53402,Malda Town- Sahibganj Passenger,Pass,MLDT,SBG,7,106,13,7,0,7,0,0,0,50.0,0.0,False,0
+53511,Madhupur Giridih Pass,Pass,MDP,GRD,7,38,7,7,0,7,0,0,0,0.0,0.0,False,0
+53512,GIRIDIH MADHUPUR PASS,Pass,GRD,MDP,7,38,7,7,0,7,0,0,0,0.0,0.0,False,0
+53513,MADHUPUR GIRIDIH PASS,Pass,MDP,GRD,7,36,7,7,0,7,0,0,0,0.0,0.0,False,0
+53514,Giridih-Madhupur Passenger,Pass,GRD,MDP,7,36,7,7,0,7,0,0,0,0.0,0.0,False,0
+53517,MADHUPUR GIRIDIH PASS,Pass,MDP,GRD,7,38,7,7,0,7,0,0,0,0.0,0.0,False,0
+53518,GIRIDIH MADHUPUR PASS,Pass,GRD,MDP,7,38,7,7,0,7,0,0,0,0.0,0.0,False,0
+53519,MADHUPUR GIRIDIH PASS,Pass,MDP,GRD,7,38,7,7,0,7,0,0,0,0.0,0.0,False,0
+53520,Giridih-Madhupur Passenger,Pass,GRD,MDP,7,36,7,7,0,7,0,0,0,0.0,0.0,False,0
+53641,Dildarnagar Mughal Sarai Passenger,Pass,DLN,MGS,7,58,9,7,0,7,0,0,0,50.0,0.0,False,0
+53642,Mughal Sarai Dildarnagar Passenger,Pass,MGS,DLN,7,58,9,7,0,7,0,0,0,50.0,0.0,False,0
+54221,RBL RAGHURAJ SINGH PASS,Pass,RBL,RRS,7,56,8,7,0,7,6,0,0,50.0,0.0,False,0
+54223,RBL RAGHURAJ SINGH PASS,Pass,RBL,RRS,7,56,8,7,0,7,6,0,0,66.7,0.0,False,0
+54237,Mankapur Ayodhya Passenger,Pass,MUR,FD,7,43,7,7,0,7,0,0,0,16.7,0.0,False,0
+54238,Faizabad Mankapur Passenger,Pass,FD,MUR,7,43,7,7,0,7,0,0,0,16.7,0.0,False,0
+54468,Etah Tundla Passenger,Pass,ETAH,TDL,7,73,7,7,0,7,5,0,0,0.0,0.0,False,0
+55039,Gorakhpur Nautanwa Passenger,Pass,GKP,NTV,7,82,14,7,0,7,5,0,0,83.3,0.0,False,0
+55218,Chhapra Sonpur Passenger,Pass,CPR,SEE,7,54,8,7,0,7,0,0,0,83.3,0.0,False,0
+55511,Darbhanga-Bairgania Passenger,Pass,DBG,SMI,7,68,15,7,0,7,0,0,0,16.7,0.0,False,0
+55512,Bairgania-Darbhanga Passenger,Pass,SMI,DBG,7,68,15,7,0,7,0,0,0,16.7,0.0,False,0
+55575,Darbhanga-Biraul Passenger,Pass,DBG,BIRL,7,54,10,10,0,7,0,4,3,55.6,0.0,False,0
+55576,Biraul-Darbhanga Passenger,Pass,BIRL,DBG,7,54,10,10,0,7,0,4,3,55.6,0.0,False,0
+63569,Asansol jasidih mEMU,MEMU,ASN,JSME,7,111,16,14,0,7,0,0,0,92.3,0.0,False,0
+52555,Purnia Murliganj Passenger,Pass,PRNA,MRIJ,7,56,10,10,0,7,0,9,3,55.6,0.0,False,0
+01102,Gwalior Mumbai LTT (Weekly) Special,Exp,GWL,LTT,7,1216,152,16,0,7,0,0,0,86.7,0.0,False,0
+01101,Mumbai LTT - Gwalior (Weekly) Special,Exp,LTT,GWL,7,1216,152,16,0,7,0,0,0,86.7,0.0,False,0
+12542,Mumbai LTT-Gorakhpur SF Express,SF,LTT,GKP,7,1680,221,13,0,7,0,0,0,75.0,0.0,False,0
+52321,Forbesganj-Saharsa Passenger,Pass,FBG,SHC,7,112,11,10,0,7,0,9,3,55.6,0.0,False,0
+12925,Paschim Express,SF,BDTS,ASR,7,1821,262,42,41,6,0,0,1,97.6,100.0,True,1230
+12627,Karnataka Express,SF,SBC,NDLS,7,2406,276,34,34,6,0,0,2,81.8,100.0,True,986
+14033,Jammu Mail,Mail,DLI,UHP,7,637,96,29,29,6,0,0,1,57.1,100.0,True,870
+14034,Jammu Mail,Mail,UHP,DLI,7,637,96,26,28,6,0,0,1,64.0,100.0,True,840
+12415,Indore-Nizamuddin Express,SF,INDB,NZM,7,817,97,20,22,6,0,0,1,89.5,100.0,True,660
+14610,Hemkunt Express,Exp,JAT,RKSH,7,558,83,20,22,6,0,0,2,68.4,100.0,True,638
+12150,PATLIPUTRA - PUNE SF Exp,SF,PPTA,PUNE,7,1780,244,17,21,6,0,0,3,75.0,100.0,True,630
+12149,PUNE - PATLIPUTRA SF Exp,SF,PUNE,PPTA,7,1781,245,17,21,6,0,0,3,68.8,100.0,True,588
+12723,Andhra Pradesh Express,SF,HYB,NDLS,7,1677,198,17,18,6,0,0,1,87.5,100.0,True,540
+12142,PATLIPUTRA - MUMBAI LTT SF Exp,SF,PPTA,LTT,7,1714,247,11,16,6,0,0,2,70.0,100.0,True,480
+12141,MUMBAI LTT - PATLIPUTRA SF Exp,SF,LTT,PPTA,7,1714,247,12,17,6,0,0,2,63.6,100.0,True,459
+13466,InterCity Express,Exp,MLDT,HWH,7,331,84,13,15,6,0,0,0,100.0,100.0,True,450
+12963,Mewar Express,SF,NZM,UDZ,7,743,78,15,18,6,0,0,1,85.7,100.0,True,360
+12964,Mewar Express,SF,UDZ,NZM,7,743,78,15,18,6,0,0,1,85.7,100.0,True,360
+13465,InterCity Express,Exp,HWH,MLDT,7,331,84,13,15,6,0,0,0,100.0,100.0,True,345
+13153,Sealdah-Malda Town Gour Express,Exp,SDAH,MLDT,7,347,71,14,12,6,0,0,0,100.0,100.0,True,240
+12393,Sampoorna Kranti Express,SF,RJPB,NDLS,7,1001,142,3,7,6,0,0,1,50.0,100.0,True,210
+12394,Sampoorna Kranti Express,SF,NDLS,RJPB,7,1001,142,3,7,6,0,0,1,50.0,100.0,True,196
+12430,Delhi H Nizamuddin-Bangalore Rajdhani Express,Raj,NZM,SBC,7,2382,275,12,6,6,0,0,0,63.6,100.0,True,168
+12429,Bangalore - Hazrat Nizamuddin Rajdhani Express,Raj,SBC,NZM,7,2365,275,12,6,6,0,0,0,63.6,100.0,True,150
+12453,Ranchi-New Delhi Rajdhani Express,Raj,RNC,NDLS,7,1341,179,6,10,6,2,0,2,40.0,100.0,True,50
+12454,New Delhi-Ranchi Rajdhani Express,Raj,NDLS,RNC,7,1341,179,6,10,6,2,0,2,40.0,100.0,True,30
+11067-Slip,Saket Express Slip,Exp,LTT,RBL,7,1502,187,20,0,6,1,0,0,84.2,0.0,False,0
+55102,Barhaj Bazar Bhatni Passenger,Pass,BHJ,BTT,7,0,6,6,0,6,4,0,0,0.0,0.0,False,0
+55103,Bhatani Barhaj Passenger,Pass,BTT,BHJ,7,0,6,6,0,6,4,0,0,0.0,0.0,False,0
+55104,Barhaj Bazar Bhatni Passenger,Pass,BHJ,BTT,7,0,6,6,0,6,4,0,0,0.0,0.0,False,0
+12925-Slip,Paschim Express Slip,SF,BDTS,ASR,7,1821,262,42,0,6,0,0,0,97.6,0.0,False,0
+15275,Saharsa-Barauni Express,Exp,SHC,BJU,7,107,16,6,0,6,0,3,0,100.0,0.0,False,0
+15276,Barauni-Saharsa Express,Exp,BJU,SHC,7,107,16,6,0,6,0,3,0,100.0,0.0,False,0
+55323,MORADABAD - RAMNAGAR PASSENGER,Pass,MB,RMR,7,77,6,6,0,6,2,0,0,60.0,0.0,False,0
+51752,Bilaspur Rewa Fast Passenger,Pass,BSP,REWA,7,466,48,37,0,6,0,0,0,61.1,0.0,False,0
+51767,Katni Satna Passenger,Pass,KTE,STA,7,99,10,9,0,6,0,0,0,100.0,0.0,False,0
+51768,Satna Katni Passenger,Pass,STA,KTE,7,99,10,9,0,6,0,0,0,100.0,0.0,False,0
+51803,Mahoba Banda Passenger,Pass,MBA,BNDA,7,53,6,6,0,6,6,0,0,100.0,0.0,False,0
+51804,Banda Mahoba Passenger,Pass,BNDA,MBA,7,53,6,6,0,6,6,0,0,100.0,0.0,False,0
+51975,Kasganj-Mathura Passenger,Pass,KSJ,MTJ,7,105,13,6,0,6,0,0,0,60.0,0.0,False,0
+52217,Kasganj Bareilly Passenger,Pass,KSJF,BRY,7,104,18,6,0,6,6,0,0,40.0,0.0,False,0
+52219,Pilibhit Tanakpur Passenger,Pass,PBE,TPU,7,61,7,6,0,6,2,0,0,60.0,0.0,False,0
+52220,Tanakpur Pilibhit Passenger,Pass,TPU,PBE,7,61,7,6,0,6,2,0,0,60.0,0.0,False,0
+55324,RAMNAGAR - MORADABAD PASSENGER,Pass,RMR,MB,7,77,6,6,0,6,2,0,0,60.0,0.0,False,0
+52297,Pilibhit Shahjahanpur Passenger,Pass,PBE,SZP,7,84,9,6,0,6,6,0,0,0.0,0.0,False,0
+52298,Shahjahanpur Pilibhit Passenger,Pass,SZP,PBE,7,84,9,6,0,6,6,0,0,0.0,0.0,False,0
+54301,Hapur Ghaziabad Shuttle,Pass,HPU,GZB,7,37,7,6,0,6,0,0,0,20.0,0.0,False,0
+54302,Ghaziabad Hapur Passenger,Pass,GZB,HPU,7,37,7,6,0,6,0,0,0,20.0,0.0,False,0
+55101,Bhatani Barhaj Passenger,Pass,BTT,BHJ,7,0,6,6,0,6,4,0,0,0.0,0.0,False,0
+55315,Lalkua Kashipur Passenger,Pass,LKU,KPV,7,59,6,6,0,6,0,0,0,0.0,0.0,False,0
+55316,Kashipur Lalkuan Passenger,Pass,KPV,LKU,7,59,6,6,0,6,0,0,0,0.0,0.0,False,0
+55317,Lalkua Kashipur Passenger,Pass,LKU,KPV,7,59,6,6,0,6,0,0,0,0.0,0.0,False,0
+55320,Kashipur Lalkuan Passenger,Pass,KPV,LKU,7,59,6,6,0,6,0,0,0,0.0,0.0,False,0
+64450,New Delhi Ghaziabad Ladies Special,MEMU,NDLS,GZB,7,25,8,6,0,6,0,0,0,100.0,0.0,False,0
+55318,Kashipur Lalkuan Passenger,Pass,KPV,LKU,7,59,6,6,0,6,0,0,0,0.0,0.0,False,0
+12626,Kerala Express,SF,NDLS,TVC,7,3036,399,40,42,5,0,0,1,92.3,100.0,True,1260
+12926,Paschim Express,SF,ASR,BDTS,7,1821,262,41,40,5,0,0,1,97.5,100.0,True,1200
+12628,Karnataka Express,SF,NDLS,SBC,7,2406,276,33,33,5,0,0,2,81.2,100.0,True,990
+12416,Nizamuddin-Indore Express,SF,NZM,INDB,7,817,97,19,21,5,0,0,1,88.9,100.0,True,588
+12533,Pushpak Express,SF,LJN,CSTM,7,1426,188,16,17,5,0,0,3,66.7,100.0,True,510
+12195,Agra Fort - Ajmer Express,SF,AF,AII,7,376,55,13,16,5,0,0,0,91.7,100.0,True,480
+12534,Pushpak Express,SF,CSTM,LJN,7,1426,188,15,16,5,0,0,3,64.3,100.0,True,480
+12196,Ajmer-Agra Fort Express,SF,AII,AF,7,376,55,13,16,5,0,0,0,91.7,100.0,True,464
+13017,Ganadevta Express,Exp,HWH,AZ,7,278,60,15,15,5,0,0,0,100.0,100.0,True,450
+12378,Padatik Express,SF,NJP,SDAH,7,567,106,7,13,5,0,0,1,100.0,100.0,True,390
+13018,Ganadevta Express,Exp,AZ,HWH,7,278,59,15,15,5,0,0,0,100.0,100.0,True,390
+12377,Padatik Express,SF,SDAH,NJP,7,567,106,7,13,5,0,0,1,100.0,100.0,True,377
+12156,Shaan E Bhopal SF Express,SF,NZM,HBJ,7,700,84,10,10,5,0,0,2,66.7,100.0,True,300
+12155,Shaan-e-Bhopal Express,SF,HBJ,NZM,7,700,84,10,10,5,0,0,2,66.7,100.0,True,290
+12059,Kota-Hazrat Nizamuddin Jan Shatabdi,JShtb,KOTA,NZM,7,458,56,10,11,5,0,0,1,77.8,100.0,True,209
+12060,Hazarat Nizamuddin-Kota Jan Shatabdi,JShtb,NZM,KOTA,7,458,56,10,11,5,0,0,1,77.8,100.0,True,209
+12418,Prayagraj Express,SF,NDLS,ALD,7,634,90,7,6,5,0,0,1,83.3,100.0,True,168
+12417,Prayagraj Express,SF,ALD,NDLS,7,634,90,6,6,5,0,0,1,80.0,100.0,True,132
+12752,Secunderabad-Manuguru SF Express,SF,SC,MUGR,7,331,36,8,25,5,0,0,2,71.4,100.0,True,125
+12033,Kanpur Shatabdi,Shtb,CNB,NDLS,7,437,61,3,5,5,0,0,0,100.0,100.0,True,120
+12751,Manuguru-Secunderabad Tri Weekly SF Express,SF,MUGR,SC,7,331,36,8,25,5,0,0,2,71.4,100.0,True,100
+12305,Howrah-New Delhi Rajdhani Express,Raj,HWH,NDLS,7,1530,236,8,9,5,0,0,2,42.9,100.0,True,45
+12306,New Delhi-Howrah Rajdhani Express,Raj,NDLS,HWH,7,1542,236,8,9,5,0,0,2,42.9,100.0,True,36
+04011,Sainagar Shirdi - H. Nizamuddin (Weekly) Special,Exp,SNSI,NZM,7,1361,158,13,0,5,0,0,0,75.0,0.0,False,0
+11451,JABALPUR - REWA Intercity Exp,Exp,JBP,REWA,7,238,27,9,0,5,0,0,0,87.5,0.0,False,0
+11452,REWA - JABALPUR Intercity Exp,Exp,REWA,JBP,7,238,27,9,0,5,0,0,0,87.5,0.0,False,0
+12233,Lucknow New Delhi AC Express,SF,LKO,NDLS,7,493,79,5,0,5,0,0,0,100.0,0.0,False,0
+12234,NewDelhi-Lucknow AC Express,SF,NDLS,LKO,7,493,79,5,0,5,0,0,0,100.0,0.0,False,0
+12780-Slip,H.Nizamuddin Hubli Goa Express Slip,SF,NZM,VSG,7,2202,252,28,0,5,0,0,0,88.9,0.0,False,0
+13305,Dhanbad-Gaya InterCity,Exp,DHN,GAYA,7,199,26,8,0,5,0,0,0,100.0,0.0,False,0
+13306,Gaya-Dhanbad InterCity,Exp,GAYA,DHN,7,199,26,8,0,5,0,0,0,100.0,0.0,False,0
+14711,Haridwar Shri Ganganagar InterCity Express,Exp,HW,SGNR,7,485,69,21,0,5,0,0,0,90.0,0.0,False,0
+14712,Shriganganagar Haridwar Express,Exp,SGNR,HW,7,485,69,21,0,5,0,0,0,90.0,0.0,False,0
+15035-Slip,Uttarakhand Sampark Kranti Express Slip,SKr,DLI,RMR,7,239,39,5,0,5,0,0,0,75.0,0.0,False,0
+17305,Hubli-H.Nizamuddin Goa Express,Exp,UBL,NZM,7,2147,252,19,0,5,0,0,0,83.3,0.0,False,0
+24887,Haridwar-Barmer Link Express,Exp,HW,BME,7,1169,132,37,0,5,0,0,0,83.3,0.0,False,0
+24888,Barmer-Haridwar Link Express,Exp,BME,HW,7,1169,132,37,0,5,0,0,0,83.3,0.0,False,0
+51754,Chirmiri Rewa Fast Passenger,Pass,CHRM,REWA,7,401,40,26,0,5,0,0,0,52.0,0.0,False,0
+51971,Mathura Alwar Passenger,Pass,MTJ,AWR,7,122,11,9,0,5,1,0,0,87.5,0.0,False,0
+51972,Alwar Mathura Passenger,Pass,AWR,MTJ,7,122,11,11,0,5,1,0,0,90.0,0.0,False,0
+51973,Mathura Alwar Bandikui Passenger,Pass,MTJ,BKI,7,183,19,15,0,5,1,0,0,92.9,0.0,False,0
+52182,Tantpur Mohari Bari Passenger,Pass,TPO,BARI,7,26,5,5,0,5,2,0,0,0.0,0.0,False,0
+52218,Bareilly Kasganj Passenger,Pass,BRY,KSJF,7,104,18,5,0,5,5,0,0,75.0,0.0,False,0
+52507,Raxaul-Narkatiaganj Passenger,Pass,RXL,NKE,7,40,5,5,0,5,0,5,0,25.0,0.0,False,0
+52508,Narkatiganj Raxaul Passenger,Pass,NKE,RXL,7,40,5,5,0,5,0,5,0,25.0,0.0,False,0
+52509,Raxaul Narkatiaganj Passenger,Pass,RXL,NKE,7,40,5,5,0,5,0,5,0,25.0,0.0,False,0
+52510,Narkatiaganj Raxaul Passenger,Pass,NKE,RXL,7,40,5,5,0,5,0,5,0,25.0,0.0,False,0
+52511,Raxaul Narkatiaganj Passenger,Pass,RXL,NKE,7,40,5,5,0,5,0,5,0,25.0,0.0,False,0
+52512,Narkatiaganj Raxaul Passenger,Pass,NKE,RXL,7,40,5,5,0,5,0,5,0,25.0,0.0,False,0
+52515,Jhanjharpur Laukaha Bazar Passenger,Pass,JJP,LKQ,7,43,8,8,0,5,0,8,3,0.0,0.0,False,0
+52516,Laukaha Bazar Jhanjharpur Passenger,Pass,LKQ,JJP,7,43,8,8,0,5,0,8,3,0.0,0.0,False,0
+52552,Murliganj-Purnia Passenger,Pass,MRIJ,PRNA,7,56,9,6,0,5,0,5,1,80.0,0.0,False,0
+52553,Purnia Murliganj Passenger,Pass,PRNA,MRIJ,7,56,9,6,0,5,0,5,1,80.0,0.0,False,0
+52554,Muraliganj Purnia Passenger,Pass,MRIJ,PRNA,7,56,9,6,0,5,0,5,1,80.0,0.0,False,0
+54001,Tilak Bridge Rohtak Shuttle,Pass,TKJ,ROK,7,73,20,20,0,5,0,0,0,100.0,0.0,False,0
+54002,Rohtak Tilak Bridge Passenger,Pass,ROK,TKJ,7,73,20,20,0,5,0,0,0,100.0,0.0,False,0
+54011,Rewari Passenger,Pass,TKJ,RE,7,86,24,21,0,5,0,0,0,90.0,0.0,False,0
+54012,Rewari Tilak Bridge Passenger,Pass,RE,TKJ,7,86,24,23,0,5,0,0,1,90.9,0.0,False,0
+54239,Mankapur Faizabad Passenger,Pass,MUR,AY,7,37,5,5,0,5,0,0,0,25.0,0.0,False,0
+54243,Mankapur Ayodhya Passenger,Pass,MUR,AY,7,37,5,5,0,5,0,0,0,25.0,0.0,False,0
+54228,Raibareli Unchahar Passenger,Pass,RBL,UCR,7,38,5,5,0,5,4,0,0,100.0,0.0,False,0
+54240,Ayodhya Mankapur Passenger,Pass,AY,MUR,7,37,5,5,0,5,0,0,0,25.0,0.0,False,0
+54244,Ayodhya Mankapur Passenger,Pass,AY,MUR,7,37,5,5,0,5,0,0,0,25.0,0.0,False,0
+54481,Haridwar Rishikesh Passenger,Pass,HW,RKSH,7,23,5,5,0,5,0,0,0,75.0,0.0,False,0
+54482,Rishikesh Haridwar Passenger,Pass,RKSH,HW,7,23,5,5,0,5,0,0,0,75.0,0.0,False,0
+54483,Haridwar Rishikesh Passenger,Pass,HW,RKSH,7,23,5,5,0,5,0,0,0,75.0,0.0,False,0
+54484,Rishikesh Haridwar Passenger,Pass,RKSH,HW,7,23,5,5,0,5,0,0,0,75.0,0.0,False,0
+54485,Haridwar Rishikesh Passenger,Pass,HW,RKSH,7,23,5,5,0,5,0,0,0,75.0,0.0,False,0
+54486,Rishikesh Haridwar Passenger,Pass,RKSH,HW,7,23,5,5,0,5,0,0,0,75.0,0.0,False,0
+54791,Mathura Alwar Bhiwani Passenger,Pass,MTJ,BNW,7,280,31,24,0,5,1,0,0,95.7,0.0,False,0
+54792,Bhiwani Mathura Passenger,Pass,BNW,MTJ,7,280,31,27,0,5,1,0,0,96.2,0.0,False,0
+55107,Siwan Thawe Passenger,Pass,SV,THE,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55108,Thawe Siwan Passenger,Pass,THE,SV,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55109,Siwan Thawe Passenger,Pass,SV,THE,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55110,Thawe Siwan Passenger,Pass,THE,SV,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55111,Siwan Thawe Passenger,Pass,SV,THE,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55112,Thawe Siwan Passenger,Pass,THE,SV,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55113,Siwan Thawe Passenger,Pass,SV,THE,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55114,Thawe Siwan Passenger,Pass,THE,SV,7,32,5,5,0,5,0,4,0,100.0,0.0,False,0
+55319,Lalkua Kashipur Passenger,Pass,LKU,KPV,7,59,6,5,0,5,0,0,0,25.0,0.0,False,0
+55722,Balurghat Malda Town Passenger,Pass,BLGT,MLDT,7,104,14,14,0,5,0,0,0,15.4,0.0,False,0
+55721,Malda Town Balurghat Passenger,Pass,MLDT,BLGT,7,104,14,14,0,5,0,0,0,15.4,0.0,False,0
+51886,DAMOH BINA PASS,Pass,DMO,BINA,7,152,18,18,0,5,0,0,0,58.8,0.0,False,0
+58220-Slip,Chirmiri Bilaspur Passenger Slip,Pass,CHRM,BPL,7,653,73,58,0,5,0,0,0,49.1,0.0,False,0
+52551,Purnia Murliganj Passenger,Pass,PRNA,MRIJ,7,56,9,6,0,5,0,5,1,80.0,0.0,False,0
+04012,H. Nizamuddin - Sainagar Shirdi (Weekly) Special,Exp,NZM,SNSI,7,1360,158,13,0,5,0,0,0,75.0,0.0,False,0
+52332,Saharsa-Raghopur Passenger,Pass,SHC,RGV,7,63,13,13,0,5,0,12,8,8.3,0.0,False,0
+15763,Balurghat-New Jalpaiguri Intercity Express,Exp,BLGT,NJP,7,303,45,8,0,5,0,0,0,71.4,0.0,False,0
+18235-Slip,Bilaspur Express Passenger Slip,Pass,BPL,CHRM,7,653,73,58,0,5,0,0,0,49.1,0.0,False,0
+52331,Raghopur-Saharsa Passenger,Pass,RGV,SHC,7,63,13,13,0,5,0,12,8,8.3,0.0,False,0
+52533,Banmankhi Bihariganj Passenger,Pass,BNKI,BHGJ,7,27,5,5,0,5,0,5,0,25.0,0.0,False,0
+52277,Palia Kalan Mailani Passenger,Pass,PLK,MLN,7,30,4,4,0,4,4,0,0,0.0,0.0,False,0
+52278,Mailani Palia Kalan Passenger,Pass,MLN,PLK,7,30,4,4,0,4,4,0,0,0.0,0.0,False,0
+52501,BhikhnaThori Narkatiaganj Passenger,Pass,BKF,NKE,7,0,5,5,0,4,0,5,1,75.0,0.0,False,0
+52502,Narkatiaganj Bhikhna Thori Passenger,Pass,NKE,BKF,7,0,5,5,0,4,0,5,1,75.0,0.0,False,0
+52503,BhikhnaThori Narkatiaganj Passenger,Pass,BKF,NKE,7,0,4,4,0,4,0,4,0,33.3,0.0,False,0
+52504,Narkatiaganj Bhikhna Thori Passenger,Pass,NKE,BKF,7,0,4,4,0,4,0,4,0,33.3,0.0,False,0
+52505,BhikhnaThori Narkatiaganj Passenger,Pass,BKF,NKE,7,0,4,4,0,4,0,4,0,33.3,0.0,False,0
+52506,Narkatiaganj Bhikhna Thori Passenger,Pass,NKE,BKF,7,0,4,4,0,4,0,4,0,33.3,0.0,False,0
+52556,Budhma Banmankhi Passenger,Pass,BDMA,BNKI,7,34,6,4,0,4,0,4,0,66.7,0.0,False,0
+52557,Banmankhi Budhma Passenger,Pass,BNKI,BDMA,7,34,6,4,0,4,0,4,0,66.7,0.0,False,0
+52558,Budhma Banmankhi Passenger,Pass,BDMA,BNKI,7,34,6,4,0,4,0,4,0,66.7,0.0,False,0
+55159,Aunrihar- Jaunpur Passenger,Pass,ARJ,JNU,7,58,4,4,0,4,4,0,0,66.7,0.0,False,0
+55160,Jaunpur- Aunrihar Passenger,Pass,JNU,ARJ,7,58,4,4,0,4,4,0,0,66.7,0.0,False,0
+55162,Jaunpur- Aunrihar Passenger,Pass,JNU,ARJ,7,58,4,4,0,4,4,0,0,66.7,0.0,False,0
+55577,Sakri Biraul Passenger,Pass,SKI,BIRL,7,35,5,5,0,2,0,4,3,0.0,0.0,False,0
+55578,Biraul Sakri Passenger,Pass,BIRL,SKI,7,35,5,5,0,2,0,4,3,0.0,0.0,False,0
+51909,Delhi Shamli Saharanpur Passenger,Pass,DLI,SRE,6,164,36,33,0,33,30,0,0,3.1,0.0,False,0
+13236,Danapur-Sahibganj InterCity,Exp,DNR,SBG,6,306,52,29,30,30,0,0,0,100.0,100.0,True,690
+13235,Sahibganj-Danapur InterCity,Exp,SBG,DNR,6,306,51,27,30,30,0,0,0,100.0,100.0,True,660
+51910,Saharanpur Delhi Passenger,Pass,SRE,DLI,6,164,33,30,0,30,27,0,0,3.4,0.0,False,0
+15106,Gorakhpur Chhapra InterCity Express,Exp,GKP,CPR,6,180,26,13,22,22,3,0,0,100.0,100.0,True,550
+13241,Banka Patna Express,Exp,BAKA,RJPB,6,272,45,18,19,19,0,7,0,82.4,100.0,True,494
+15105,Chhapra Gorakhpur InterCity Express,Exp,CPR,GKP,6,180,26,8,16,16,3,0,0,100.0,100.0,True,400
+13242,Patna Banka Express,Exp,RJPB,BAKA,6,272,45,18,16,16,0,7,0,82.4,100.0,True,192
+53444,Bhagalpur Mandar Hill Passenger,Pass,BGP,MDLE,6,50,12,12,0,12,0,11,0,18.2,0.0,False,0
+51907,Shamli Saharanpur Passenger,Pass,SMQL,SRE,6,70,14,12,0,12,11,0,0,0.0,0.0,False,0
+51908,Saharanpur Shamli Passenger,Pass,SRE,SMQL,6,70,14,12,0,12,11,0,0,0.0,0.0,False,0
+53442,Bhagalpur Mandar Hill Passenger,Pass,BGP,MDLE,6,0,12,12,0,12,0,11,0,18.2,0.0,False,0
+53441,Mandar Parvat Bhagalpur Passenger,Pass,MDLE,BGP,6,0,12,12,0,12,0,11,0,18.2,0.0,False,0
+53443,Mandar Hill Bhagalpur Passenger,Pass,MDLE,BGP,6,50,12,12,0,12,0,11,0,18.2,0.0,False,0
+64091,Nizamuddin Nizamuddin Parikrama EMU,Del,NZM,PGMD,6,37,23,22,0,10,0,0,0,33.3,0.0,False,0
+15107,Chhapra Mathura Express,Exp,CPR,MTJ,6,874,131,19,12,9,0,0,3,94.4,100.0,True,264
+15108,Mathura Chhapra Express,Exp,MTJ,CPR,6,874,130,19,12,9,0,0,3,94.4,100.0,True,264
+64090,Nizamuddin Parikrama EMU,Del,NZM,LPNR,6,32,21,20,0,9,0,0,0,31.6,0.0,False,0
+64092,Nizamuddin Parikrama EMU,Del,NZM,LPNR,6,32,21,20,0,9,0,0,0,31.6,0.0,False,0
+63548,Gaya Koderma Passenger MEMU,MEMU,GAYA,KQR,6,76,10,9,0,9,0,0,0,37.5,0.0,False,0
+53551,Jasidih-Dumka Passenger,Pass,JSME,DUMK,6,72,9,9,0,8,0,0,1,37.5,0.0,False,0
+53552,Dumka-Jasidih Passenger,Pass,DUMK,JSME,6,72,9,9,0,8,0,0,1,37.5,0.0,False,0
+53554,Dumka-Jasidih Passenger,Pass,DUMK,JSME,6,72,9,9,0,8,0,0,1,37.5,0.0,False,0
+13162,BALURGHAT - KOLKATA CHITPUR Tebhaga Exp,Exp,BLGT,KOAA,6,437,90,10,14,7,0,0,0,88.9,100.0,True,336
+13161,KOLKATA CHITPUR - BALURGHAT Tebhaga Exp,Exp,KOAA,BLGT,6,438,90,10,14,7,0,0,0,77.8,100.0,True,280
+25202,Narkatiaganj Sugauli InterCity Link Express,Exp,NKE,SGL,6,59,7,5,0,5,0,5,0,50.0,0.0,False,0
+25201,Sugauli Narkatiaganj InterCity Link Express,Exp,SGL,NKE,6,59,7,5,0,5,0,5,0,50.0,0.0,False,0
+13133,Sealdah-Varanasi Express,Exp,SDAH,BSB,5,871,153,78,0,69,0,0,0,83.1,0.0,False,0
+13134,Varanasi- Sealdah Express,Exp,BSB,SDAH,5,871,151,78,0,69,0,0,0,81.8,0.0,False,0
+13164,Hatey Bazare Express,Exp,SHC,SDAH,5,589,120,30,29,22,0,3,0,96.6,100.0,True,638
+13163,Hatey Bazare Express,Exp,SDAH,SHC,5,589,120,30,31,22,0,3,0,96.6,100.0,True,372
+12369,Kumbh Express,SF,HWH,HW,5,1536,238,16,24,20,0,0,1,86.7,100.0,True,504
+12370,Kumbh Express,SF,HW,HWH,5,1536,238,16,24,20,0,0,1,86.7,100.0,True,504
+18612,Varanasi-Ranchi Express,Exp,BSB,RNC,5,575,73,28,26,14,0,0,2,81.5,100.0,True,520
+18611,Ranchi-Varanasi Express,Exp,RNC,BSB,5,572,73,25,26,14,0,0,2,79.2,100.0,True,338
+24227,Varuna Express,Exp,BSB,CNB,5,355,49,12,0,12,0,0,0,81.8,0.0,False,0
+24228,Varuna Express,Exp,CNB,BSB,5,355,49,12,0,12,0,0,0,81.8,0.0,False,0
+15960,DIBRUGARH - HOWRAH Kamrup Exp,Exp,DBRG,HWH,5,1528,277,53,55,9,0,0,0,96.2,100.0,True,1155
+15959,HOWRAH - DIBRUGARH Kamrup Exp,Exp,HWH,DBRG,5,1528,277,52,55,9,0,0,0,96.1,100.0,True,1155
+12807,Samata Express,SF,VSKP,NZM,5,1911,218,40,38,9,0,0,1,94.9,100.0,True,798
+15723,NewJalpaiguri-Darbhanga Weekly Express,Exp,NJP,DBG,5,469,64,10,0,9,0,1,0,100.0,0.0,False,0
+15724,Darbhanga-NewJalpaiguri Weekly Express,Exp,DBG,NJP,5,469,64,10,0,9,0,1,0,100.0,0.0,False,0
+12808,Samata Express,SF,NZM,VSKP,5,1911,218,39,37,8,0,0,1,94.7,100.0,True,777
+64095,Shakurbasti New Delhi Parikrama,Del,NDLS,SSB,5,28,19,18,0,8,0,0,0,11.8,0.0,False,0
+64449,Ghaziabad New Delhi Ladies Special,MEMU,GZB,NDLS,5,25,8,7,0,7,0,0,0,100.0,0.0,False,0
+12410,Gondwana Express,SF,NZM,RIG,5,1626,195,32,34,6,0,0,2,87.1,100.0,True,714
+12409,Gondwana Express,SF,RIG,NZM,5,1626,195,32,34,6,0,0,2,87.1,100.0,True,714
+12581,Pune Bhubaneshwar Express,SF,PUNE,BBS,5,1689,235,13,7,5,1,0,2,83.3,100.0,True,119
+12582,Bhubaneshwar-Pune Express,SF,BBS,PUNE,5,1689,235,13,7,5,1,0,2,83.3,100.0,True,119
+14673,Shaheed Express,Exp,JYG,ASR,4,1654,248,56,50,37,0,0,0,90.9,100.0,True,850
+14674,Shaheed Express,Exp,ASR,JYG,4,1654,248,56,50,37,0,0,0,90.9,100.0,True,850
+13248,RAJENDRA NAGAR - GUWAHATI Capital Exp,Exp,RJPB,GHY,4,980,169,41,44,33,0,2,1,90.0,100.0,True,396
+13247,GUWAHATI - RAJENDRA NAGAR Capital Exp,Exp,GHY,RJPB,4,980,164,39,41,30,0,2,1,94.7,100.0,True,656
+19168,Sabarmati Express,Exp,BSB,ADI,4,1598,194,55,53,29,2,0,2,83.3,100.0,True,901
+19167,Sabarmati Express,Exp,ADI,BSB,4,1598,194,55,53,29,2,0,2,83.3,100.0,True,742
+18182,Chhapra-Tata Express,Exp,CPR,TATA,4,636,96,37,33,25,0,1,0,91.7,100.0,True,561
+18181,Tata-Chapra Express,Exp,TATA,CPR,4,636,96,37,34,25,0,1,0,91.7,100.0,True,544
+18310,Nagavali Express,Exp,NED,SBP,4,1479,200,21,71,24,4,0,2,100.0,100.0,True,1207
+18309,Nagavali Express,Exp,SBP,NED,4,1479,200,21,70,24,4,0,2,100.0,100.0,True,1190
+12303,Poorva Express,SF,HWH,NDLS,4,1530,236,24,25,17,0,0,2,87.0,100.0,True,425
+12304,Poorva Express,SF,NDLS,HWH,4,1530,236,24,25,17,0,0,2,87.0,100.0,True,425
+13239,Patna Mathura Express,Exp,PNBE,MTJ,4,895,126,12,23,17,0,0,1,72.7,100.0,True,391
+13240,Mathura Patna Express,Exp,MTJ,PNBE,4,895,126,12,23,17,0,0,1,72.7,100.0,True,391
+12308,Jodhpur-Howrah SF Express,SF,JU,HWH,4,1814,264,25,29,15,0,0,2,79.2,100.0,True,435
+11055,MUMBAI LTT - GORAKHPUR Exp,Exp,LTT,GKP,4,1733,236,23,23,15,4,0,1,86.4,100.0,True,414
+12307,Howrah-Jodhpur SF Express,SF,HWH,JU,4,1814,264,26,29,15,0,0,2,80.0,100.0,True,406
+11056,GORAKHPUR - MUMBAI LTT Exp,Exp,GKP,LTT,4,1733,236,22,23,15,4,0,1,85.7,100.0,True,391
+15048,Purvanchal Express,Exp,GKP,KOAA,4,859,126,18,19,11,0,0,0,100.0,100.0,True,342
+15047,Purvanchal Express,Exp,KOAA,GKP,4,859,142,19,19,11,0,0,0,100.0,100.0,True,304
+14321,BAREILLY - BHUJ Ala Hazrat Exp,Exp,BE,BHUJ,4,1410,213,42,48,10,0,0,0,95.1,100.0,True,864
+14322,BHUJ - BAREILLY Ala Hazrat Exp,Exp,BHUJ,BE,4,1410,213,41,47,10,0,0,0,97.5,100.0,True,799
+12815,Puri New Delhi Superfast Express,SF,PURI,NDLS,4,1804,261,28,29,10,0,0,2,77.8,100.0,True,493
+12816,New Delhi-Puri Superfast Express,SF,NDLS,PURI,4,1794,263,28,28,10,0,0,2,77.8,100.0,True,476
+12404,Mathura Allahabad SF Express,SF,MTJ,ALD,4,507,73,6,29,8,1,0,3,80.0,100.0,True,493
+12403,Allahabad Mathura SF Express,SF,ALD,MTJ,4,507,73,7,29,8,1,0,3,83.3,100.0,True,377
+11125,Indore Gwalior Express,Exp,INDB,GWL,4,562,39,10,18,7,0,0,0,100.0,100.0,True,306
+11126,Gwalior Indore Express,Exp,GWL,INDB,4,562,39,10,18,7,0,0,0,100.0,100.0,True,270
+12584,DELHI ANAND VIHAR T - LUCKNOW DOUBLE DECKER,SF,ANVT,LJN,4,2071,82,2,5,5,0,0,0,0.0,100.0,True,85
+12583,LUCKNOW - DELHI ANAND VIHAR T DOUBLE DECKER,SF,LJN,ANVT,4,2071,82,2,5,5,0,0,0,0.0,100.0,True,80
+13345,Varanasi-Singrauli Intercity,Exp,BSB,SGRL,4,209,21,5,0,5,2,0,0,50.0,0.0,False,0
+13346,Singrauli-Varanasi Intercity,Exp,SGRL,BSB,4,209,21,5,0,5,2,0,0,50.0,0.0,False,0
+19040,Awadh Express,Exp,MFP,BDTS,3,2153,306,80,0,47,6,9,0,94.9,0.0,False,0
+19039,Awadh Express,Exp,BDTS,MFP,3,2153,306,79,0,46,6,9,0,97.4,0.0,False,0
+19166,Sabarmati Express,Exp,DBG,ADI,3,1944,245,71,64,40,0,0,2,85.7,100.0,True,832
+19165,Sabarmati Express,Exp,ADI,DBG,3,1944,240,69,64,40,0,0,2,86.8,100.0,True,768
+14649,Saryu Yamuna Express,Exp,JYG,ASR,3,1670,242,62,53,38,0,0,1,86.9,100.0,True,689
+14650,Saryu Yamuna Express,Exp,ASR,JYG,3,1670,242,58,51,36,0,0,1,87.7,100.0,True,663
+13246,Capital Express,Exp,DNR,NJP,3,501,78,34,37,33,0,2,1,84.8,100.0,True,222
+13245,Capital Express,Exp,NJP,DNR,3,501,78,35,34,30,0,2,1,88.2,100.0,True,442
+21108,Bundelkhand Link Express,Exp,BSB,KURJ,3,453,46,27,0,27,13,0,0,84.6,0.0,False,0
+18102,Jammu-Rourkela Express,Exp,JAT,ROU,3,2158,263,77,59,23,4,0,2,85.5,100.0,True,767
+18101,Tatanagar Jammu Tawi Express,Exp,TATA,JAT,3,2026,265,65,58,23,4,0,2,81.2,100.0,True,754
+12875,PURI - NEW DELHI Neelanchal SF Exp,SF,PURI,NDLS,3,1910,322,40,44,23,0,0,2,82.1,100.0,True,572
+12876,NEW DELHI - PURI Neelanchal SF Exp,SF,NDLS,PURI,3,1910,322,39,43,22,0,0,2,84.2,100.0,True,559
+28182,Katihar-Tatanagar Link Express,Exp,KIR,TATA,3,600,82,33,29,22,0,3,1,90.6,100.0,True,377
+28181,Barauni-Katihar Slip Express,Exp,BJU,KIR,3,180,20,13,30,22,0,3,1,91.7,100.0,True,330
+14854,Marudhar Express,Exp,JU,BSB,3,1201,164,35,40,21,2,0,1,94.1,100.0,True,520
+14853,Marudhar Express,Exp,BSB,JU,3,1201,164,35,39,21,2,0,1,94.1,100.0,True,507
+12332,Himgiri Express,SF,JAT,HWH,3,2021,306,32,32,21,0,0,1,80.6,100.0,True,384
+12331,Himgiri Express,SF,HWH,JAT,3,2021,306,31,32,21,0,0,1,80.0,100.0,True,256
+21107,Khajuraho-Varanasi Bundelkhand Link Express,Exp,KURJ,BSB,3,453,46,21,0,21,13,0,0,80.0,0.0,False,0
+13237,Patna Mathura Express,Exp,PNBE,MTJ,3,938,135,17,28,20,1,0,2,68.8,100.0,True,364
+13238,Mathura Patna Express,Exp,MTJ,PNBE,3,936,135,18,28,20,1,0,2,70.6,100.0,True,364
+15715,Garib Nawaz Express,Exp,KNE,AII,3,1835,280,25,30,19,0,1,1,87.5,100.0,True,390
+15716,Garib Nawaz Express Slip,Exp,AII,KNE,3,1816,280,25,30,19,0,1,1,79.2,100.0,True,390
+13415,Malda Patna Express,Exp,MLDT,PNBE,3,399,62,17,19,19,0,0,0,100.0,100.0,True,190
+13416,Patna-Malda Express,Exp,PNBE,MLDT,3,399,62,16,19,19,0,0,0,93.3,100.0,True,152
+14864,Marudhar Express,Exp,JU,BSB,3,1161,155,31,36,18,1,0,0,100.0,100.0,True,468
+14863,Marudhar Express,Exp,BSB,JU,3,1161,155,31,35,18,1,0,0,100.0,100.0,True,455
+11060,CHHAPRA - MUMBAI LTT Godan Exp,Exp,CPR,LTT,3,1772,248,24,26,18,5,0,1,87.0,100.0,True,338
+11059,MUMBAI LTT - CHHAPRA Godan Exp,Exp,LTT,CPR,3,1772,248,24,26,18,5,0,1,87.0,100.0,True,312
+14009,Patalkot Express,Exp,CWA,DEE,3,1050,132,19,17,17,3,6,0,61.1,100.0,True,170
+14010,Patalkot Express,Exp,DEE,CWA,3,1050,132,19,17,17,3,6,0,61.1,100.0,True,170
+15109,Budhpurnima Express,Exp,RGD,BSB,3,410,68,17,0,17,0,6,0,68.8,0.0,False,0
+15110,Budhpurnima Express,Exp,BSB,RGD,3,410,68,17,0,17,0,6,0,68.8,0.0,False,0
+18604,Bhagalpur Ranchi Express,Exp,BGP,RNC,3,507,73,19,25,16,0,2,2,88.9,100.0,True,325
+18603,Ranchi-Bhagalpur Tri-Weekly Express,Exp,RNC,BGP,3,514,73,14,24,15,0,2,2,84.6,100.0,True,264
+22308,Bikaner-Howrah SF Express,SF,BKN,HWH,3,1882,267,28,31,14,0,0,2,81.5,100.0,True,372
+12381,Poorva Express,SF,HWH,NDLS,3,1446,222,20,22,14,0,0,2,73.7,100.0,True,286
+12382,Poorva Express,SF,NDLS,HWH,3,1446,222,19,22,14,0,0,2,66.7,100.0,True,242
+12512,Rapti Sagar Expres,SF,TVC,GKP,3,3251,469,59,59,13,0,0,1,96.6,100.0,True,590
+12511,Rapti Sagar Express,SF,GKP,TVC,3,3251,469,60,60,13,0,0,1,96.6,100.0,True,540
+13160,JOGBANI - KOLKATA CHITPUR Exp,Exp,JBN,KOAA,3,542,114,13,16,12,0,0,0,91.7,100.0,True,192
+13159,KOLKATA CHITPUR - JOGBANI Exp,Exp,KOAA,JBN,3,542,114,13,16,12,0,0,0,91.7,100.0,True,144
+21125,Indore Bhind Express,Exp,INDB,BIX,3,644,52,15,23,11,0,0,0,100.0,100.0,True,276
+21126,Bhind Indore Express,Exp,BIX,INDB,3,644,52,15,23,11,0,0,0,100.0,100.0,True,276
+16031,Andaman Express,Exp,MAS,JAT,3,2800,367,78,71,10,0,0,3,81.8,100.0,True,781
+14311,BAREILLY - BHUJ Ala Hazrat Exp,Exp,BE,BHUJ,3,1543,248,42,48,10,0,0,1,95.1,100.0,True,576
+14312,BHUJ - BAREILLY Ala Hazrat Exp,Exp,BHUJ,BE,3,1543,242,42,48,10,0,0,1,97.6,100.0,True,576
+12817,Jharkhand Swarna Jayanti SF Express,SF,HTE,ANVT,3,1300,176,19,19,10,0,0,2,83.3,100.0,True,247
+12818,Jharkhand Swarna Jayanti Express,SF,ANVT,HTE,3,1303,176,18,19,10,0,0,2,82.4,100.0,True,228
+12873,Jharkhand Swarna Jayanti Express,SF,HTE,ANVT,3,1334,161,20,20,9,2,0,2,78.9,100.0,True,260
+18105,Rourkela-Bhubaneswar InterCity,Exp,ROU,BBS,3,419,53,11,16,9,0,0,0,100.0,100.0,True,192
+12874,Jharkhand Swarna Jayanti Express,SF,ANVT,HTE,3,1334,161,20,20,9,2,0,2,78.9,100.0,True,160
+18106,Bhubaneswar-Rourkela InterCity,Exp,BBS,ROU,3,419,53,11,16,9,0,0,0,100.0,100.0,True,160
+16032,Andaman Express,Exp,JAT,MAS,3,2800,367,79,71,8,0,0,3,85.9,100.0,True,781
+18632,Garib Nawaz Express,Exp,AII,RNC,3,1671,217,35,14,8,3,0,0,82.4,100.0,True,182
+12183,Bhopal Partapgarh Express,SF,BPL,PBH,3,758,96,11,12,8,0,0,2,60.0,100.0,True,156
+12184,Pratapgarh-Bhopal Express,SF,PBH,BPL,3,756,96,11,12,8,0,0,2,60.0,100.0,True,156
+18631,Ranchi Garib Nawaz Express,Exp,RNC,AII,3,1671,217,34,14,8,3,0,0,78.8,100.0,True,154
+12165,MUMBAI LTT - VARANASI Ratnagiri Exp,SF,LTT,BSB,3,1483,200,14,18,7,0,0,1,76.9,100.0,True,234
+12166,VARANASI - MUMBAI LTT Ratnagiri SF Exp,SF,BSB,LTT,3,1483,197,14,18,7,0,0,1,76.9,100.0,True,216
+12107,Mumbai LTT Lucknow Superfast Express,SF,LTT,LJN,3,1410,177,10,14,7,3,0,1,77.8,100.0,True,182
+12108,Lucknow Mumbai LTT Superfast Express,SF,LJN,LTT,3,1409,177,10,14,7,3,0,1,77.8,100.0,True,126
+18613,Ranchi Chopan Express,Exp,RNC,CPU,3,480,51,17,0,7,2,0,0,81.2,0.0,False,0
+52538,Bihariganj Purnia Passenger,Pass,BHGJ,PRNA,3,63,9,8,0,7,0,7,1,42.9,0.0,False,0
+09051,Valsad-Varanasi Weekly Special,Exp,BL,BSB,3,1467,179,18,0,6,1,0,0,88.2,0.0,False,0
+18614,Chopan Ranchi Express,Exp,CPU,RNC,3,473,51,16,0,6,2,0,0,80.0,0.0,False,0
+12510,GUWAHATI - BENGALURU (Kaziranga) SF Express,SF,GHY,SBC,3,2992,534,42,40,5,0,0,1,92.7,100.0,True,560
+12509,BENGALURU - GUWAHATI (Kaziranga) SF Express,SF,BNC,GHY,3,2992,546,42,41,5,0,0,1,97.6,100.0,True,451
+12364,HALDIBARI - KOLKATA CHITPUR SF Intercity Exp,SF,HDB,KOAA,3,620,127,9,11,5,0,0,0,87.5,100.0,True,143
+12363,KOLKATA CHITPUR - HALDIBARI SF Intercity Exp,SF,KOAA,HDB,3,620,132,9,11,5,0,0,0,87.5,100.0,True,132
+14016,Sadbhavana Express,Exp,DLI,RXL,2,1236,177,35,38,38,8,6,0,94.1,100.0,True,342
+14015,Sadbhavna Express,Exp,RXL,DLI,2,1236,177,35,37,37,7,6,0,94.1,100.0,True,296
+14008,Old Delhi-Muzaffarpur Sadbhavana Express,Exp,DLI,MFP,2,1106,161,29,35,35,9,2,0,100.0,100.0,True,280
+14007,Muzaffarpur-Old Delhi Sadbhavna Express,Exp,MFP,DLI,2,1106,161,29,34,34,8,2,0,100.0,100.0,True,272
+52259,Gonda Mailani Passenger,Pass,GD,MLN,2,330,26,25,0,25,24,0,0,20.8,0.0,False,0
+52260,Mailani Gonda Passenger,Pass,MLN,GD,2,330,27,25,0,25,24,0,0,20.8,0.0,False,0
+15279,Poorbiya Express,Exp,SHC,ANDI,2,1210,183,23,24,24,0,6,0,95.5,100.0,True,216
+15280,Poorabiya Express,Exp,ANDI,SHC,2,1202,181,23,24,24,0,6,0,95.5,100.0,True,216
+12336,MUMBAI LTT - BHAGALPUR SF Exp,SF,LTT,BGP,2,1917,310,38,37,22,0,0,2,83.8,100.0,True,333
+12335,BHAGALPUR - MUMBAI LTT SF Exp,SF,BGP,LTT,2,1917,310,39,38,22,0,0,2,84.2,100.0,True,304
+12176,Chambal Express,SF,GWL,HWH,2,1303,179,31,31,21,9,0,3,76.7,100.0,True,248
+12175,Chambal Express,SF,HWH,GWL,2,1303,179,32,31,21,9,0,3,77.4,100.0,True,248
+14004,New Delhi-New Farakka Express,Exp,NDLS,NFK,2,1387,209,20,23,21,0,0,2,78.9,100.0,True,207
+14523,Harihar Express,Exp,MFP,UMB,2,1201,176,19,22,21,1,0,0,88.9,100.0,True,198
+14003,New Farakka-New Delhi Express,Exp,NFK,NDLS,2,1387,209,20,23,21,0,0,2,78.9,100.0,True,184
+14524,Harihar Express,Exp,UMB,MFP,2,1201,176,19,22,21,1,0,0,88.9,100.0,True,88
+15903,Dibrugarh-Chandigarh Weekly Express,Exp,DBRG,CDG,2,2661,414,33,36,19,0,0,0,96.9,100.0,True,324
+15904,Chandigarh-Dibrugarh Weekly Express,Exp,CDG,DBRT,2,2664,414,33,36,19,0,0,0,93.8,100.0,True,324
+15049,Poorvanchal Express,Exp,KOAA,GKP,2,883,145,27,26,19,2,3,0,92.3,100.0,True,234
+14318,DEHRADUN - INDORE Exp,Exp,DDN,INDB,2,1179,150,28,29,19,4,0,1,92.6,100.0,True,232
+15050,Poorvanchal Express,Exp,GKP,KOAA,2,883,128,26,26,19,2,3,0,92.0,100.0,True,208
+14317,INDORE - DEHRADUN Exp,Exp,INDB,DDN,2,1183,150,27,28,18,4,0,1,92.3,100.0,True,252
+14310,Ujjaini Express,Exp,DDN,UJN,2,1241,144,28,28,18,3,0,1,92.6,100.0,True,224
+14309,Ujjaini Express,Exp,UJN,DDN,2,1241,144,28,27,17,3,0,1,92.6,100.0,True,216
+12524,New Delhi New Jalpaiguri SuperFast Express,SF,NDLS,NJP,2,1497,221,18,18,17,0,0,0,100.0,100.0,True,162
+12327,Upasana Express,SF,HWH,DDN,2,1587,244,17,20,17,0,0,1,87.5,100.0,True,160
+12523,New Jalpaiguri-New Delhi Superfast Express,SF,NJP,NDLS,2,1500,221,18,18,17,0,0,0,100.0,100.0,True,144
+12328,Upasana Express,SF,DDN,HWH,2,1587,244,17,20,17,0,0,1,87.5,100.0,True,120
+19270,Muzaffarpur-Porbandar Express,Exp,MFP,PBR,2,2470,355,30,38,16,1,7,1,93.1,100.0,True,380
+19269,Porbandar Muzaffarpur Express,Exp,PBR,MFP,2,2470,357,31,38,16,1,7,1,83.3,100.0,True,304
+18103,Jallianwalabagh Express,Exp,TATA,ASR,2,1749,247,23,27,16,0,0,2,81.8,100.0,True,243
+18104,Jallianwalabagh Express,Exp,ASR,TATA,2,1745,247,23,27,16,0,0,2,81.8,100.0,True,216
+15006,Rapti Ganga Express,Exp,DDN,GKP,2,815,119,15,16,16,0,0,0,100.0,100.0,True,64
+15005,Rapti Ganga Express,Exp,GKP,DDN,2,815,119,15,16,16,0,0,0,100.0,100.0,True,48
+18202,Nautanwa-Durg Nautanwa Express,Exp,NTV,DURG,2,1224,156,24,26,15,5,0,1,87.0,100.0,True,234
+18201,Durg-Nautanwa (via Varanasi)Express,Exp,DURG,NTV,2,1224,156,24,26,15,5,0,1,87.0,100.0,True,208
+14014,Sadbhavna Express,Exp,DLI,SLN,2,645,90,15,15,15,2,0,0,100.0,100.0,True,135
+14013,Sadbhavna Express,Exp,SLN,DLI,2,645,90,15,15,15,2,0,0,100.0,100.0,True,120
+12317,KOLKATA SEALDAH - AMRITSAR Akal Takht Exp,SF,SDAH,ASR,2,1898,372,22,24,14,0,0,1,85.7,100.0,True,216
+12318,AKAL TAKHT Express,SF,ASR,SDAH,2,1898,394,22,24,14,0,0,1,85.7,100.0,True,192
+19326,Amritsar Indore Express,Exp,ASR,INDB,2,1337,141,24,26,14,3,0,0,100.0,100.0,True,156
+19325,Indore Amritsar (Weekly) Express,Exp,INDB,ASR,2,1344,141,24,26,14,3,0,0,100.0,100.0,True,104
+12356,Archana Express,SF,JAT,RJPB,2,1510,217,18,20,13,0,0,2,64.7,100.0,True,180
+12355,Archana Express,SF,RJPB,JAT,2,1510,217,18,20,13,0,0,2,64.7,100.0,True,160
+13156,SITAMARHI - KOLKATA CHITPUR Mithilanchal Exp,Exp,SMI,KOAA,2,553,136,14,19,13,0,0,0,92.3,100.0,True,152
+13155,KOLKATA CHITPUR - SITAMARHI Mithilanchal Exp,Exp,KOAA,SMI,2,552,136,14,19,13,0,0,0,92.3,100.0,True,133
+19313,Indore-Patna Express,Exp,INDB,PNBE,2,1357,174,15,18,11,0,0,3,71.4,100.0,True,162
+19314,Patna Indore Express,Exp,RJPB,INDB,2,1359,175,16,18,11,0,0,3,73.3,100.0,True,144
+05305,Farrukhabad-KanpurAnwarganj Passenger,Pass,FBD,CPA,2,138,24,11,0,11,0,0,0,100.0,0.0,False,0
+05306,KanpurAnwarganj-Farrukhabad Special,Exp,CPA,FBD,2,138,24,11,0,11,0,0,0,100.0,0.0,False,0
+18204,Betwa Express,Exp,CNB,DURG,2,885,104,19,19,10,7,0,0,94.4,100.0,True,114
+18203,Betwa Express,Exp,DURG,CNB,2,885,104,19,19,10,7,0,0,94.4,100.0,True,57
+14227,Varuna Express,Exp,BSB,LKO,2,284,36,10,0,10,0,0,0,77.8,0.0,False,0
+14228,Varuna Express,Exp,LKO,BSB,2,284,36,10,0,10,0,0,0,77.8,0.0,False,0
+54331,Lucknow Balamau Passenger,Pass,LKO,BLM,2,69,10,10,0,10,0,0,0,66.7,0.0,False,0
+54332,Balamu Lucknow Passenger,Pass,BLM,LKO,2,69,10,10,0,10,0,0,0,66.7,0.0,False,0
+12947,Azimabad Express,SF,ADI,PNBE,2,1772,238,17,20,9,0,0,2,75.0,100.0,True,140
+12469,Kanpur Jammu Express,SF,CNB,JAT,2,1026,147,14,14,9,0,0,0,84.6,100.0,True,112
+12470,Jammu Kanpur Express,SF,JAT,CNB,2,1026,147,14,14,9,0,0,0,84.6,100.0,True,112
+12948,Azimabad Express,SF,PNBE,ADI,2,1772,238,18,20,9,0,0,2,82.4,100.0,True,100
+12358,AMRITSAR - KOLKATA CHITPUR Durgiana SF Exp,SF,ASR,KOAA,2,1812,330,13,17,7,0,0,1,75.0,100.0,True,153
+12357,KOLKATA CHITPUR - AMRITSAR Durgiana SF Exp,SF,KOAA,ASR,2,1812,330,12,17,7,0,0,1,63.6,100.0,True,136
+16094,Lucknow Chennai Express,Exp,LJN,MAS,2,2088,260,45,45,6,0,0,1,93.2,100.0,True,405
+16093,Chennai Lucknow Express,Exp,MAS,LKO,2,2088,261,45,45,6,0,0,1,95.5,100.0,True,360
+12669,CHENNAI CENTRAL - CHHAPRA Ganga Kaveri Exp,SF,MAS,CPR,2,2343,327,23,23,6,1,0,1,86.4,100.0,True,161
+12670,CHHAPRA - CHENNAI CENTRAL Ganga Kaveri Exp,SF,CPR,MAS,2,2343,327,23,23,6,1,0,1,86.4,100.0,True,161
+12405,Gondwana Express,SF,BSL,NZM,2,1476,167,27,29,6,0,0,2,84.6,100.0,True,145
+12406,H.Nizamuddin-Bhusaval Gondwana Express,SF,NZM,BSL,2,1476,167,26,29,6,0,0,2,84.0,100.0,True,145
+12171,Mumbai LTT -Haridwar AC Express,SF,LTT,HW,2,1772,229,11,13,6,2,0,1,70.0,100.0,True,117
+12172,Haridwar-Mumbai LTT AC Express,SF,HW,LTT,2,1772,229,10,13,6,2,0,1,44.4,100.0,True,104
+11067,MUMBAI LTT - FAIZABAD Saket Exp,Exp,LTT,FD,2,1505,205,20,0,6,1,0,0,73.7,0.0,False,0
+11068,FAIZABAD - MUMBAI LTT Saket Exp,Exp,FD,LTT,2,1505,200,20,0,6,1,0,0,78.9,0.0,False,0
+21068,Rai Bareli-Mumbai LTT Saket Express,Exp,RBL,LTT,2,1502,201,20,0,6,1,0,0,78.9,0.0,False,0
+12485,H S NANDED - SHRI GANGANAGAR Exp,SF,NED,SGNR,2,1965,279,21,28,5,0,0,1,70.0,100.0,True,252
+12486,SHRI GANGANAGAR - H S NANDED Exp,SF,SGNR,NED,2,1965,279,21,28,5,0,0,1,70.0,100.0,True,224
+12323,Howrah-NewDelhi SF Express,SF,HWH,NDLS,2,1447,218,9,25,5,0,0,2,62.5,100.0,True,200
+12324,New Delhi-Howrah SF Express,SF,NDLS,HWH,2,1447,218,9,25,5,0,0,2,62.5,100.0,True,200
+12804,Swarna Jayanti Express,SF,NZM,VSKP,2,2096,258,19,20,5,0,0,2,77.8,100.0,True,180
+12803,Visakhapatnam-Nizamuddin SwarnaJayanthi Express,SF,VSKP,NZM,2,2097,258,19,20,5,0,0,2,77.8,100.0,True,180
+12173,Udyog Nagri Express,SF,LTT,PBH,2,1583,202,13,13,5,0,0,2,75.0,100.0,True,117
+12174,Udyog Nagri Express,SF,PBH,LTT,2,1583,202,13,13,5,0,0,2,75.0,100.0,True,104
+13421,Nabadwipdham Malda Express,Exp,NDAE,MLDT,2,226,52,11,11,5,0,0,0,100.0,100.0,True,99
+15233,KOLKATA CHITPUR - DARBHANGA Maithili Exp,Exp,KOAA,DBG,2,539,133,8,10,5,0,0,0,71.4,100.0,True,90
+15234,DARBHANGA - KOLKATA CHITPUR Maithili Exp,Exp,DBG,KOAA,2,539,133,8,10,5,0,0,0,71.4,100.0,True,60
+13422,Malda Nabadwipdham Express,Exp,MLDT,NDAE,2,226,52,11,11,5,0,0,0,100.0,100.0,True,55
+14017,Sadbhavna Express,Exp,MFP,DLI,1,1147,170,32,33,32,7,1,1,93.5,100.0,True,99
+14018,Sadbhavana Expres,Exp,DLI,MFP,1,1147,170,32,33,32,7,1,1,93.5,100.0,True,99
+15653,GUWAHATI - JAMMU TAWI Amarnath Exp,Exp,GHY,JAT,1,2431,394,41,44,30,2,9,0,80.0,100.0,True,176
+15654,JAMMU TAWI - GUWAHATI Amarnath Exp,Exp,JAT,GHY,1,2431,394,43,44,30,2,9,0,78.6,100.0,True,132
+15648,GUWAHATI - MUMBAI LTT Exp,Exp,GHY,LTT,1,2735,453,53,53,29,0,0,2,92.3,100.0,True,212
+15647,MUMBAI LTT - GUWAHATI Exp,Exp,LTT,GHY,1,2735,442,54,52,29,0,0,2,90.6,100.0,True,208
+15651,GUWAHATI - JAMMU TAWI Lohit Exp,Exp,GHY,JAT,1,2352,385,41,42,28,0,5,0,85.0,100.0,True,210
+15652,JAMMU TAWI - GUWAHATI Lohit Exp,Exp,JAT,GHY,1,2352,386,42,42,28,0,5,0,87.8,100.0,True,168
+15001,Rapti Ganga Express,Exp,MFP,DDN,1,1124,159,25,27,27,2,8,0,91.7,100.0,True,135
+15002,Rapti Ganga Express,Exp,DDN,MFP,1,1124,159,25,27,27,2,8,0,100.0,100.0,True,81
+14603,SAHARSA - AMRITSAR Jan Sadharan Exp,Exp,SHC,ASR,1,1580,262,33,0,27,0,3,0,84.4,0.0,False,0
+14604,AMRITSAR - SAHARSA Jan Sadharan Exp,Exp,ASR,SHC,1,1580,262,33,0,27,0,3,0,84.4,0.0,False,0
+12178,Chambal Express,SF,MTJ,HWH,1,1475,200,34,35,25,9,0,3,78.8,100.0,True,175
+15098,Jammu-Barauni Amarnath Express,Exp,JAT,BJU,1,1648,239,26,31,25,0,0,0,84.0,100.0,True,124
+12177,Chambal Express,SF,HWH,MTJ,1,1475,199,35,35,25,9,0,3,79.4,100.0,True,105
+15097,Barauni-Jammu Amarnath Express,Exp,BJU,JAT,1,1648,239,26,31,25,0,0,0,84.0,100.0,True,62
+12521,Raptisagar Express,SF,BJU,ERS,1,3441,484,62,60,22,0,0,1,96.7,100.0,True,180
+12522,Raptisagar Express,SF,ERS,BJU,1,3441,484,61,59,22,0,0,1,96.7,100.0,True,177
+19306,Shipra Express,Exp,HWH,INDB,1,1754,239,35,37,21,2,1,3,88.2,100.0,True,185
+19305,Shipra Express,Exp,INDB,HWH,1,1754,239,33,37,21,2,1,3,87.5,100.0,True,148
+11015,Kushinagar Express,Exp,LTT,GKP,1,1680,217,47,0,20,0,0,0,82.6,0.0,False,0
+11016,Kushinagar Express,Exp,GKP,LTT,1,1680,217,45,0,20,0,0,0,84.1,0.0,False,0
+13509,Asansol-Gonda Express,Exp,ASN,GD,1,862,131,20,21,19,0,0,0,100.0,100.0,True,84
+13510,Gonda-Asansol Express,Exp,GD,ASN,1,862,131,20,21,19,0,0,0,100.0,100.0,True,84
+14866,Marudhar Express,Exp,JU,BSB,1,1179,160,32,37,18,1,0,1,93.5,100.0,True,148
+14865,Marudhar Express,Exp,BSB,JU,1,1179,160,32,36,18,1,0,1,93.5,100.0,True,144
+15046,Okha-Gorakhpur Express,Exp,OKHA,GKP,1,2306,290,38,39,17,0,0,1,89.2,100.0,True,195
+15045,Gorakhpur-Okha Express,Exp,GKP,OKHA,1,2306,288,39,40,17,0,0,1,92.1,100.0,True,160
+19054,MUZAFFARPUR - SURAT Exp,Exp,MFP,ST,1,2136,310,21,27,17,0,0,2,80.0,100.0,True,135
+19053,SURAT - MUZAFFARPUR Exp,Exp,ST,MFP,1,2135,311,22,27,17,0,0,2,81.0,100.0,True,108
+15052,Gorakhpur Kolkata Express,Exp,GKP,KOAA,1,876,139,23,24,17,3,7,0,90.9,100.0,True,96
+15269,MUZAFFARPUR - AHMEDABAD Jan Sadharan Exp,Exp,MFP,ADI,1,1752,285,25,25,17,0,0,1,95.8,100.0,True,75
+15270,AHMEDABAD - MUZAFFARPUR Jan Sadharan Exp,Exp,ADI,MFP,1,1752,285,25,0,17,0,0,0,95.8,0.0,False,0
+15636,GUWAHATI - OKHA DWARKA EXP,Exp,GHY,OKHA,1,3237,514,41,43,16,0,0,3,87.5,100.0,True,215
+15635,OKHA - GUWAHATI EXP,Exp,OKHA,GHY,1,3237,513,41,43,16,0,0,3,82.5,100.0,True,172
+19602,New Jalpaiguri Ajmer Weekly Express,Exp,NJP,AII,1,1936,283,20,31,16,0,0,0,94.7,100.0,True,155
+15933,Dibrugarh-Amritsar Weekly Express,Exp,DBRG,ASR,1,2870,452,35,38,16,1,1,1,88.2,100.0,True,152
+15934,Amritsar-DibrugarhTown Weekly Express,Exp,ASR,DBRT,1,2877,452,35,38,16,1,1,1,88.2,100.0,True,152
+19601,Ajmer New Jalpaiguri Weekly Express,Exp,AII,NJP,1,1936,283,20,31,16,0,0,0,94.7,100.0,True,124
+15051,Poorvanchal Express,Exp,KOAA,GKP,1,875,139,22,23,16,2,7,0,90.5,100.0,True,69
+15267,RAXAUL - MUMBAI LTT Jan Sadharan Exp,Exp,RXL,LTT,1,1979,281,24,0,16,4,2,0,78.3,0.0,False,0
+15268,MUMBAI LTT - RAXAUL Jan Sadharan Exp,Exp,LTT,RXL,1,1979,281,23,0,15,3,3,0,77.3,0.0,False,0
+11033,PUNE - DARBHANGA Gyan Ganga Exp,Exp,PUNE,DBG,1,1948,272,30,30,14,4,0,4,79.3,100.0,True,120
+11034,DARBHANGA - PUNE Gyan Ganga Exp,Exp,DBG,PUNE,1,1948,272,30,30,14,4,0,4,79.3,100.0,True,120
+15619,GAYA - KAMAKHYA Weekly Exp,Exp,GAYA,KYQ,1,1091,190,20,21,14,0,4,0,94.7,100.0,True,63
+18312,VARANASI - SAMBALPUR Exp,Exp,BSB,SBP,1,896,134,37,43,13,0,0,2,86.1,100.0,True,387
+18311,SAMBALPUR - VARANASI Exp,Exp,SBP,BSB,1,896,134,35,43,13,0,0,2,82.4,100.0,True,387
+12592,YESVANTPUR - GORAKHPUR SF Exp,SF,YPR,GKP,1,2529,352,38,37,13,0,0,1,94.6,100.0,True,185
+15631,BARMER - GUWAHATI Exp,Exp,BME,GHY,1,2473,386,31,33,13,0,0,3,86.7,100.0,True,165
+12591,GORAKHPUR - YESVANTPUR SF Exp,SF,GKP,YPR,1,2547,354,38,37,13,0,0,1,91.9,100.0,True,148
+15632,GUWAHATI - BARMER Exp,Exp,GHY,BME,1,2473,386,31,33,13,0,0,3,86.7,100.0,True,132
+12589,Gorakhpur-Secunderabad Express,SF,GKP,SC,1,1827,219,30,29,13,0,0,1,93.1,100.0,True,116
+15022,Bhojpuri Express,Exp,GKP,SHM,1,1050,152,13,21,13,3,0,1,75.0,100.0,True,105
+15620,KAMAKHYA - GAYA Weekly Exp,Exp,KYQ,GAYA,1,1091,190,20,20,13,0,4,0,94.7,100.0,True,100
+12590,Secunderabad - Gorakhpur Express,SF,SC,GKP,1,1827,219,30,28,13,0,0,1,93.1,100.0,True,84
+15019,Gorakhpur Nautanwa Express,Exp,GKP,NTV,1,82,14,4,13,13,4,0,0,66.7,100.0,True,52
+15020,Gorakhpur Nautanwa Express,Exp,NTV,GKP,1,82,14,4,13,13,4,0,0,66.7,100.0,True,52
+13507,Asansol-Gorakhpur Express,Exp,ASN,GKP,1,644,93,15,15,13,0,0,0,100.0,100.0,True,45
+13508,Gorakhpur-Asansol Express,Exp,GKP,ASN,1,644,93,15,15,13,0,0,0,100.0,100.0,True,45
+15021,Kolkata Shalimar-Gorakhpur Bhojpuri Express,Exp,SHM,GKP,1,1050,152,13,21,13,3,0,1,75.0,100.0,True,21
+15667,GANDHIDHAM - KAMAKHYA Exp,Exp,GIMB,KYQ,1,3157,496,34,35,12,0,1,3,81.8,100.0,True,140
+15668,KAMAKHYA - GANDHIDHAM Exp,Exp,KYQ,GIMB,1,3159,497,34,35,12,0,1,3,87.9,100.0,True,140
+11449,JABALPUR - SHRI MATA VAISHNO DEVI KATRA Express,Exp,JBP,SVDK,1,1509,231,28,32,12,0,0,2,74.1,100.0,True,128
+14313,MUMBAI LTT - BAREILLY Weekly Exp,Exp,LTT,BE,1,1608,233,27,25,12,4,0,2,73.1,100.0,True,125
+14314,BAREILLY - MUMBAI LTT Weekly Exp,Exp,BE,LTT,1,1608,233,27,26,12,4,0,2,69.2,100.0,True,104
+12587,Amarnath Express,SF,GKP,JAT,1,1248,181,18,18,12,0,0,0,76.5,100.0,True,90
+18205,Durg -Nautanwa Express,Exp,DURG,NTV,1,1152,146,23,27,12,3,0,3,72.7,100.0,True,81
+18206,Nautanwa-Durg Express,Exp,NTV,DURG,1,1152,146,23,27,12,3,0,3,72.7,100.0,True,81
+12320,AGRA CANTT - KOLKATA CHITPUR SF Exp,SF,AGC,KOAA,1,1405,256,11,18,12,0,0,2,70.0,100.0,True,72
+12588,Amarnath Express,SF,JAT,GKP,1,1248,181,18,18,12,0,0,0,76.5,100.0,True,72
+12319,KOLKATA CHITPUR - AGRA CANTT SF Exp,SF,KOAA,AGC,1,1405,261,11,18,12,0,0,2,70.0,100.0,True,72
+14259,MUGHAL SARAI - LUCKNOW Ekatmata Exp,Exp,MGS,LKO,1,2796,51,2,14,12,0,0,2,0.0,100.0,True,56
+14260,LUCKNOW CHARBAGH - MUGHAL SARAI Ekatmata Exp,Exp,LKO,MGS,1,2796,51,2,14,12,0,0,2,100.0,100.0,True,14
+12519,MUMBAI LTT - KAMAKHYA AC Exp,SF,LTT,KYQ,1,1667,401,2,38,11,0,1,3,0.0,100.0,True,190
+15228,MUZAFFARPUR - YESVANTPUR Weekly Exp,Exp,MFP,YPR,1,2733,518,32,35,11,0,1,1,96.8,100.0,True,175
+17006,RAXAUL - HYDERABAD Deccan Exp,Exp,RXL,HYB,1,2015,355,25,31,11,0,2,0,95.8,100.0,True,155
+12520,KAMAKHYA - MUMBAI LTT AC Exp,SF,KYQ,LTT,1,1667,400,2,38,11,0,1,3,0.0,100.0,True,152
+12577,DARBHANGA - MYSORE BAGMATI SF Exp,SF,DBG,MYS,1,2910,494,37,37,11,0,0,2,80.6,100.0,True,148
+12578,MYSORE - DARBHANGA BAGMATI SF Exp,SF,MYS,DBG,1,2910,489,36,36,11,0,0,2,82.9,100.0,True,144
+15227,YESVANTPUR - MUZAFFARPUR Weekly Exp,Exp,YPR,MFP,1,2733,517,33,35,11,0,1,1,96.9,100.0,True,140
+18419,Puri-Darbhanga Weekly Express,Exp,PURI,DBG,1,942,147,21,24,11,0,0,0,100.0,100.0,True,96
+18420,Darbhanga-Puri Weekly Express,Exp,DBG,PURI,1,942,147,21,24,11,0,0,0,100.0,100.0,True,96
+17005,HYDERABAD DECCAN - RAXAUL Exp,Exp,HYB,RXL,1,2015,355,25,31,11,0,2,0,95.8,100.0,True,93
+19566,Uttranchal Express,Exp,DDN,OKHA,1,1680,233,32,34,10,5,0,0,100.0,100.0,True,170
+19565,Uttaranchal Express,Exp,OKHA,DDN,1,1680,233,32,35,10,5,0,0,100.0,100.0,True,140
+18609,RANCHI - MUMBAI LTT Exp,Exp,RNC,LTT,1,2012,294,28,28,10,1,0,2,81.5,100.0,True,112
+13025,Howrah-Bhopal Express,Exp,HWH,BPL,1,1459,189,25,27,10,2,0,0,91.7,100.0,True,108
+13026,Bhopal-Howrah Express,Exp,BPL,HWH,1,1459,180,25,27,10,2,0,0,91.7,100.0,True,81
+12546,MUMBAI LTT - RAXAUL Karmabhoomi Exp,SF,LTT,RXL,1,1882,327,13,20,10,0,2,2,66.7,100.0,True,80
+12941,Ahmedabad-Asansol (Weekly) SF Parasnath Express,SF,ADI,ASN,1,2021,273,23,32,9,0,0,2,77.3,100.0,True,128
+18449,Baidyanathdham Express,Exp,PURI,PNBE,1,937,153,24,25,9,0,0,0,95.7,100.0,True,125
+18610,MUMBAI LTT - RANCHI Exp,Exp,LTT,RNC,1,2012,294,29,27,9,0,0,2,82.1,100.0,True,108
+15023,GORAKHPUR - YESVANTPUR Exp,Exp,GKP,YPR,1,2473,334,23,25,9,0,0,2,72.7,100.0,True,100
+12942,Asansol Ahmedabad (Weekly) SF Express,SF,ASN,ADI,1,2021,273,23,32,9,0,0,2,77.3,100.0,True,96
+11450,SHRI MATA VAISHNO DEVI KATRA - JABALPUR Express,Exp,SVDK,JBP,1,1509,231,25,29,9,0,0,2,79.2,100.0,True,87
+18450,Baidyanathdham Express,Exp,PNBE,PURI,1,928,153,24,25,9,0,0,0,95.7,100.0,True,75
+15024,YESVANTPUR - GORAKHPUR Exp,Exp,YPR,GKP,1,2465,334,23,25,9,0,0,2,72.7,100.0,True,75
+12325,KOLKATA CHITPUR - NANGAL DAM Gurumukhi Exp,SF,KOAA,NLDM,1,1803,350,15,17,9,0,0,1,71.4,100.0,True,68
+12326,NANGAL DAM - KOLKATA CHITPUR Gurumukhi Exp,SF,NLDM,KOAA,1,1803,357,15,17,9,0,0,1,71.4,100.0,True,68
+12396,Ajmer-RajendraNagar Ziyarat Express,SF,AII,RJPB,1,1305,176,13,17,9,0,0,2,75.0,100.0,True,68
+12395,RajendraNagar-Ajmer Ibadat Express,SF,RJPB,AII,1,1305,176,13,17,9,0,0,2,75.0,100.0,True,68
+15941,JHAJHA - DIBRUGARH Exp,Exp,JAJ,DBRG,1,1710,217,31,0,9,0,0,0,90.0,0.0,False,0
+12408,AMRITSAR - NEW JALPAIGURI Karmabhoomi Exp,SF,ASR,NJP,1,1834,303,14,0,9,0,0,0,76.9,0.0,False,0
+15942,DIBRUGARH - JHAJHA Exp,Exp,DBRG,JAJ,1,1710,217,30,0,9,0,0,0,96.6,0.0,False,0
+12407,NEW JALPAIGURI - AMRITSAR Karmabhoomi Exp,SF,NJP,ASR,1,1823,303,14,0,9,0,0,1,61.5,0.0,False,0
+19052,MUZAFFARPUR - VALSAD Shramik Exp,Exp,MFP,BL,1,1732,249,12,18,8,1,0,1,54.5,100.0,True,90
+12361,ASANSOL - MUMBAI CST SF Exp,SF,ASN,CSTM,1,2043,332,18,21,8,0,0,3,70.6,100.0,True,84
+12362,MUMBAI CST - ASANSOL SF Exp,SF,CSTM,ASN,1,2043,332,18,21,8,0,0,3,76.5,100.0,True,84
+19322,Patna-Indore Express,Exp,RJPB,INDB,1,1400,184,16,16,8,1,0,4,60.0,100.0,True,80
+11037,PUNE - GORAKHPUR Exp,Exp,PUNE,GKP,1,1771,233,16,19,8,3,0,2,73.3,100.0,True,76
+11038,GORAKHPUR - PUNE Exp,Exp,GKP,PUNE,1,1771,233,16,19,8,3,0,2,73.3,100.0,True,76
+19051,VALSAD - MUZAFFARPUR Shramik Exp,Exp,BL,MFP,1,1729,249,12,18,8,1,0,1,63.6,100.0,True,72
+19321,Indore-Rajendranagar Express,Exp,INDB,RJPB,1,1400,184,16,16,8,1,0,4,60.0,100.0,True,64
+13158,MUZAFFARPUR - KOLKATA CHITPUR Tirhut Exp,Exp,MFP,KOAA,1,566,123,14,14,8,0,0,0,92.3,100.0,True,56
+13157,KOLKATA CHITPUR - MUZAFFARPUR Tirhut Exp,Exp,KOAA,MFP,1,566,123,14,14,8,0,0,0,92.3,100.0,True,42
+04115,Allahabad - Mumbai LTT (Weekly) Special,Exp,ALD,LTT,1,1533,194,18,0,8,0,0,0,70.6,0.0,False,0
+04116,Mumbai LTT-Allahabad Special,Exp,LTT,ALD,1,1533,194,18,0,8,0,0,0,70.6,0.0,False,0
+14011,Kathgodam-Anand Vihar AC Express,Exp,KGM,ANVT,1,271,38,8,0,8,0,0,0,85.7,0.0,False,0
+14012,Anand Vihar-Kathgodam AC Express,Exp,ANVT,KGM,1,271,38,8,0,8,0,0,0,85.7,0.0,False,0
+22424,New Delhi-Guwahati Rajdhani Express,Raj,NDLS,GHY,1,1879,265,13,0,8,0,0,0,75.0,0.0,False,0
+22423,Guwahati-New Delhi Rajdhani Express,Raj,GHY,NDLS,1,1880,265,13,0,8,0,0,0,75.0,0.0,False,0
+11046,DHANBAD - KOLHAPUR CSMT Deekshabhoomi Exp,Exp,DHN,KOP,1,2968,376,36,40,7,0,0,2,71.4,100.0,True,200
+11045,KOLHAPUR CSMT - DHANBAD Deekshabhoomi Exp,Exp,KOP,DHN,1,2968,376,36,41,7,0,0,2,71.4,100.0,True,164
+12316,Ananya Express,SF,UDZ,SDAH,1,2141,307,20,22,7,0,0,2,84.2,100.0,True,110
+12315,Ananya Express,SF,SDAH,UDZ,1,2141,307,20,22,7,0,0,2,73.7,100.0,True,88
+12495,BIKANER - KOLKATA CHITPUR Pratap Exp,SF,BKN,KOAA,1,1873,270,18,21,7,0,0,2,70.6,100.0,True,84
+12937,GANDHIDHAM - HOWRAH Garbha Exp,SF,GIMB,HWH,1,2509,406,16,20,7,0,0,3,73.3,100.0,True,80
+12143,LTT Sultanpur Superfast Weekly Express,SF,LTT,SLN,1,1550,193,13,14,7,0,0,1,83.3,100.0,True,70
+12911,Valsad-Haridwar Exp,SF,BL,HW,1,1433,195,14,17,7,2,0,0,92.3,100.0,True,68
+12496,KOLKATA CHITPUR - BIKANER Pratap Exp,SF,KOAA,BKN,1,1885,270,19,21,7,0,0,2,72.2,100.0,True,63
+12938,HOWRAH - GANDHIDHAM Garbha Exp,SF,HWH,GIMB,1,2509,406,16,20,7,0,0,3,73.3,100.0,True,60
+12144,Sultanpur-LTT Weekly SF Express,SF,SLN,LTT,1,1550,193,13,14,7,0,0,1,83.3,100.0,True,56
+12912,Haridwar Valsad Superfast Express,SF,HW,BL,1,1433,195,14,16,7,2,0,0,92.3,100.0,True,32
+16687,Navyug Express,Exp,MAQ,JAT,1,3609,486,61,0,7,0,0,0,76.7,0.0,False,0
+16787,TIRUNELVELI - KATRA Exp,Exp,TEN,SVDK,1,3561,528,62,59,6,0,0,3,75.4,100.0,True,295
+16318,Himsagar Express,Exp,JAT,CAPE,1,3715,504,73,70,6,0,0,3,87.5,100.0,True,280
+16788,JAMMU ERODE - TIRUNELVELI Link Exp,Exp,ED,TEN,1,458,65,10,62,6,0,0,3,77.8,100.0,True,248
+15629,CHENNAI EGMORE - GUWAHATI Exp,Exp,MS,GHY,1,2795,459,35,43,6,0,0,0,94.1,100.0,True,215
+15930,DIBRUGARH - CHENNAI EGMORE Weekly Exp,Exp,DBRG,MS,1,3352,537,47,42,6,0,0,4,95.7,100.0,True,210
+16317,Himsagar Express,Exp,CAPE,JAT,1,3715,504,68,65,6,0,0,3,82.1,100.0,True,195
+15630,GUWAHATI - CHENNAI EGMORE Exp,Exp,GHY,MS,1,2796,459,35,43,6,0,0,0,94.1,100.0,True,172
+12253,YESVANTPUR - BHAGALPUR Anga SF Exp,SF,YPR,BGP,1,2473,458,25,29,6,0,0,1,91.7,100.0,True,116
+15662,KAMAKHYA - RANCHI Exp,Exp,KYQ,RNC,1,1216,202,25,26,6,0,0,0,95.8,100.0,True,104
+12389,GAYA - CHENNAI EGMORE SF Exp,SF,GAYA,MS,1,2346,329,16,20,6,1,0,2,73.3,100.0,True,100
+15661,RANCHI - KAMAKHYA Exp,Exp,RNC,KYQ,1,1216,202,25,25,6,0,0,0,95.8,100.0,True,100
+12254,BHAGALPUR - YESVANTPUR Anga SF Exp,SF,BGP,YPR,1,2474,458,27,29,6,0,0,1,92.3,100.0,True,87
+15929,CHENNAI EGMORE - DIBRUGARH Weekly Exp,Exp,MS,DBRG,1,3352,547,47,42,6,0,0,4,95.7,100.0,True,84
+12390,CHENNAI EGMORE - GAYA SF Exp,SF,MS,GAYA,1,2346,329,14,20,6,1,0,2,76.9,100.0,True,80
+15235,Howrah-Darbhanga Express,Exp,HWH,DBG,1,536,92,11,11,6,0,0,0,100.0,100.0,True,44
+15271,Howrah-Muzaffarpur JanSadharan Express,Exp,HWH,MFP,1,549,94,12,12,6,0,0,0,100.0,100.0,True,36
+15236,Darbhanga-Howrah Express,Exp,DBG,HWH,1,536,92,11,11,6,0,0,0,100.0,100.0,True,33
+04203,Varanasi-Old Delhi Special,Exp,BSB,DLI,1,770,111,6,0,6,0,0,0,100.0,0.0,False,0
+14020,Delhi SR Chhindwara Kanhan Valley Express,Exp,DEE,CWA,1,1050,132,18,0,6,0,0,0,58.8,0.0,False,0
+15272,Muzzafarpur-Howrah JanSadharan Express,Exp,MFP,HWH,1,549,94,12,0,6,0,0,0,100.0,0.0,False,0
+19603,Ajmer-Sultanpur Weekly Express,Exp,AII,SLN,1,1068,156,11,0,6,0,0,0,80.0,0.0,False,0
+19604,Sultanpur Ajmer Express,Exp,SLN,AII,1,1068,156,12,0,6,0,0,0,100.0,0.0,False,0
+04204,Delhi Jn. -Varanasi Special,Exp,DLI,BSB,1,770,111,6,0,6,0,0,0,100.0,0.0,False,0
+14019,Chhindwara Delhi SR (Biweekly) Kanhan valley Express,Exp,CWA,DEE,1,1050,132,18,0,6,0,0,0,58.8,0.0,False,0
+12782,Nizamuddin-Mysore Swarna Jayanti Express,SF,NZM,MYS,1,2617,294,32,32,5,0,0,2,90.3,100.0,True,160
+12513,SECUNDERABAD - GUWAHATI Exp,SF,SC,GHY,1,2551,441,30,37,5,0,0,1,96.6,100.0,True,148
+12439,RANCHI - NEW DELHI Rajdhani Exp,Raj,RNC,NDLS,1,1306,206,8,28,5,0,0,1,57.1,100.0,True,140
+12781,Mysore-Nizamuddin Swarna Jayanti Express,SF,MYS,NZM,1,2618,294,31,32,5,0,0,2,90.0,100.0,True,128
+12440,NEW DELHI - RANCHI Rajdhani Exp,Raj,NDLS,RNC,1,1306,208,8,28,5,0,0,1,57.1,100.0,True,112
+12514,GUWAHATI - SECUNDERABAD Exp,SF,GHY,SC,1,2551,442,29,37,5,0,0,1,92.9,100.0,True,111
+12646,Millennium Express,SF,NZM,ERS,1,2809,353,27,27,5,0,0,1,92.3,100.0,True,108
+12648,Kongu Express,SF,NZM,CBE,1,2671,313,28,26,5,0,0,1,85.2,100.0,True,104
+15643,PURI - KAMAKHYA Weekly Express,Exp,PURI,KYQ,1,1572,308,24,26,5,0,0,0,91.3,100.0,True,104
+12647,Kongu Express,SF,CBE,NZM,1,2671,313,28,25,5,0,0,1,85.2,100.0,True,100
+12643,Swarna Jayanthi Express,SF,TVC,NZM,1,3014,396,32,32,5,0,0,1,93.5,100.0,True,96
+12644,Swarna Jayanti Express,SF,NZM,TVC,1,3014,396,31,31,5,0,0,1,93.3,100.0,True,93
+12380,Amritsar - Sealdah Superfast Express,SF,ASR,SDAH,1,1894,286,12,17,5,0,0,1,72.7,100.0,True,85
+12148,Nizamuddin-Kolhapur Express,SF,NZM,KOP,1,1915,225,22,21,5,0,0,2,90.5,100.0,True,84
+12147,Kolhapur-Nizamuddin Express,SF,KOP,NZM,1,1915,225,22,21,5,0,0,2,90.5,100.0,True,84
+12645,Millennium Expres,SF,ERS,NZM,1,2809,353,29,28,5,0,0,1,92.9,100.0,True,84
+12161,Lashkar Superfast Express,SF,LTT,AGC,1,1334,165,21,19,5,0,0,2,80.0,100.0,True,76
+12539,YESVANTPUR - LUCKNOW SF Exp,SF,YPR,LKO,1,2554,347,17,19,5,1,0,2,68.8,100.0,True,76
+15639,PURI - GUWAHATI Exp,Exp,PURI,GHY,1,1528,258,24,25,5,0,0,0,91.3,100.0,True,75
+12540,LUCKNOW - YESVANTPUR SF Exp,SF,LKO,YPR,1,2532,353,17,18,5,1,0,2,68.8,100.0,True,72
+12379,Sealdah - Amritsar Superfast Express,SF,SDAH,ASR,1,1894,287,11,17,5,0,0,1,80.0,100.0,True,68
+14037,Delhi-Pathankot Express,Exp,DLI,PTK,1,554,84,13,15,5,0,0,3,91.7,100.0,True,60
+14038,Pathankot Delhi Express,Exp,PTK,DLI,1,554,83,15,15,5,0,0,3,92.9,100.0,True,60
+12103,Pune Lucknow Jn SuperFast Express,SF,PUNE,LJN,1,1478,173,13,14,5,0,0,2,75.0,100.0,True,56
+12104,Lucknow Jn - Pune Express,SF,LJN,PUNE,1,1477,173,13,14,5,0,0,2,75.0,100.0,True,56
+15644,KAMAKHYA - PURI Weekly Spl,Exp,KYQ,PURI,1,1572,296,23,26,5,0,0,0,90.9,100.0,True,52
+15016,YESVANTPUR - GORAKHPUR Exp,Exp,YPR,GKP,1,2515,349,19,10,5,1,0,0,72.2,100.0,True,40
+15015,GORAKHPUR - YESVANTPUR Exp,Exp,GKP,YPR,1,2532,349,20,10,5,1,0,0,57.9,100.0,True,40
+12162,Lashkar Express,SF,AGC,LTT,1,1334,165,21,19,5,0,0,2,80.0,100.0,True,38
+15640,GUWAHATI - PURI Exp,Exp,GHY,PURI,1,1528,258,24,26,5,0,0,0,91.3,100.0,True,26
+12545,RAXAUL - MUMBAI LTT Karmabhoomi Exp,SF,RXL,LTT,1,1963,327,13,0,5,0,1,0,75.0,0.0,False,0

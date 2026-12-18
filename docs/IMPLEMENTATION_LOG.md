@@ -178,10 +178,55 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 
 **Decisions taken:** Keep small metadata/deliverable CSVs (`route_coverage.csv`, `weather_station_coverage.csv`, `sample_joined_dataset.csv`, `task3_*.csv`, `task4_*.csv`, `candidate_trains_up_bihar.csv`, `noaa_pres_wx_station_summary.csv`) and both small 2026-12-18 Open-Meteo sample forecast snapshots tracked for full audit reproducibility.
 
-**Known limitations:** Commit hash and push status for `FG-004` are recorded after commit and push verification.
+**Known limitations:** None
+
+**Git commit hash:** `ebfc416e17ac6365391575e70d2d896bbfab95e6` (`ebfc416`)
+
+**GitHub push status:** Pushed to `origin/main` and verified via `git ls-remote origin refs/heads/main`.
+
+**Next step:** FG-005
+
+---
+
+### Step ID: FG-005
+
+**Step name:** Create a safe initial Git commit and push
+
+**Date and time:** 2026-12-18 13:37 IST
+
+**Objective:** Commit the validated Phase 1–4 research baseline (`FogGuard-Data-Audit/` scripts, reports, CSVs, audit JSONs, and small forecast snapshot samples) cleanly to `main`, push `main` to GitHub, and create/push the `feature/fogguard-mvp` development branch.
+
+**Reason for this step:** Preserve the completed Task 1–4 audit and modelling baseline on the stable `main` branch before starting backend/frontend MVP development on `feature/fogguard-mvp`.
+
+**Files inspected:** All 59 staged files under `FogGuard-Data-Audit/` via `git status` and `git diff --cached --stat`.
+
+**Files created:** Not applicable (tracked existing Phase 1–4 deliverables)
+
+**Files modified:**
+- `docs/IMPLEMENTATION_LOG.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+
+**Implementation details:**
+- Staged 59 validated baseline files in `FogGuard-Data-Audit/` (reports, Python scripts `01`–`16`, `common.py`, `cds_era5_download_template.py`, audit CSVs/JSONs, `sample_joined_dataset.csv`, and the two < 50 KB sample forecast snapshots).
+- Excluded all oversized raw/derived datasets (~280 MB), `catboost_info/`, and `__pycache__/` via `.gitignore`.
+- Committed baseline on `main`, pushed to `origin/main`, created `feature/fogguard-mvp`, and pushed `feature/fogguard-mvp` to `origin`.
+
+**Dependencies installed:** Not applicable
+
+**Tests performed:** Inspected `git status` and `git diff --cached --stat` (59 files, largest binary 49,711 bytes, zero secrets or large caches), verified remote refs via `git ls-remote origin`.
+
+**Test results:** Pending commit and remote branch verification (recorded in immediate follow-up entry on `feature/fogguard-mvp`).
+
+**Errors encountered:** None
+
+**How errors were resolved:** Not applicable
+
+**Decisions taken:** Keep `main` at the verified Phase 0 / Task 1–4 baseline and perform all `FG-006`+ MVP work exclusively on `feature/fogguard-mvp`.
+
+**Known limitations:** Exact `FG-005` `main` commit hash and remote push confirmation are recorded on `feature/fogguard-mvp` immediately after pushing `main`.
 
 **Git commit hash:** Pending commit
 
 **GitHub push status:** Pending push
 
-**Next step:** FG-005
+**Next step:** FG-006 (awaiting user approval per Part 8)

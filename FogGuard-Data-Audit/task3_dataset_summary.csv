@@ -1,0 +1,5 @@
+train_number,unique_journeys,unique_journey_dates,unique_target_stations,observed_segments,enroute_ready_segments,predep_hist_ready_segments,enroute_hist_ready_segments,enroute_noaa_matched_pct,enroute_era5_matched_pct,retro_sched_era5_matched_pct,mean_arrival_delay_min,median_arrival_delay_min,mean_prev_dep_delay_min
+13010,65,65,73,4602,4527,4354,4310,59.5,99.6,99.7,142.1,132.0,140.45
+13020,63,63,65,3991,3964,3771,3771,51.0,99.7,99.8,39.33,23.0,40.82
+15274,64,64,46,2895,2864,2753,2732,40.1,99.8,100.0,77.86,46.0,79.88
+ALL_3_ROUTES,192,66,158,11488,11355,10878,10813,51.7,99.7,99.8,90.21,57.0,90.39

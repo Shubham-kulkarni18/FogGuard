@@ -1,0 +1,32 @@
+{
+  "operational_audit": {
+    "completed_stop_rows": 12397,
+    "unique_completed_journeys": 199,
+    "origin_stops": 199,
+    "origin_dep_reported_pct": 100.0,
+    "intermediate_stops": 11999,
+    "intermediate_arr_reported_pct": 98.73,
+    "intermediate_dep_reported_pct": 98.52,
+    "intermediate_actual_dep_non_null_pct": 98.52,
+    "overlap_segments_total": 11637,
+    "overlap_segments_observed_arrival": 11488,
+    "overlap_segments_enroute_ready": 11355,
+    "enroute_pred_before_sched_arr_count": 3302,
+    "enroute_pred_before_sched_arr_pct": 28.38,
+    "predep_pred_before_sched_arr_pct": 100.0
+  },
+  "leakage_audit": {
+    "phase2_naive_shift1_leaked_vs_predep_count": 3675,
+    "phase2_naive_shift1_leaked_vs_predep_pct": 31.58,
+    "phase2_naive_shift1_leaked_vs_enroute_count": 0,
+    "phase2_naive_shift1_leaked_vs_enroute_pct": 0.0,
+    "strict_causal_check_passed": true,
+    "rule": "Every historical mean/std/p10 uses ONLY rows with prior.actual_arrival_utc < t_pred_utc"
+  },
+  "weather_negative_age_checks": {
+    "predep_noaa_neg_age": 0,
+    "predep_era5_neg_age": 0,
+    "enroute_noaa_neg_age": 0,
+    "enroute_era5_neg_age": 0
+  }
+}

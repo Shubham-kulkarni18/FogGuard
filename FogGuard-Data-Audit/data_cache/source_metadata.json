@@ -1,0 +1,169 @@
+{
+  "indian_railway_data": {
+    "repo": "prasenjit-27/Indian-Railway-Data",
+    "html_url": "https://github.com/prasenjit-27/Indian-Railway-Data",
+    "default_branch": "main",
+    "license_spdx": "MIT",
+    "license_name": "MIT License",
+    "description": "A structured, comprehensive, and developer-friendly open dataset of the \"Indian Railways network\". This repository contains clean JSON datasets covering \"8,990+ railway stations\" (with geocoded coordinates, state, zone, and address) and \"5,208+ trains\" (with full route schedules, halt timings, journey days, and running days).",
+    "pushed_at": "2026-08-30T03:31:17Z",
+    "files": {
+      "stations.json": 1910928,
+      "trains.json": 96667263
+    }
+  },
+  "rstgcn": {
+    "repo": "KoyenaChowdhury/RSTGCN",
+    "html_url": "https://github.com/KoyenaChowdhury/RSTGCN",
+    "default_branch": "main",
+    "license_spdx": null,
+    "license_name": null,
+    "description": "Indian Railway Network datasets for railway topology, station zones, train routes, schedules, and train delays, including September 2024 operational data.",
+    "pushed_at": "2026-09-16T17:06:59Z",
+    "files": {
+      "train_routes_Sep2024.csv": 5353376,
+      "IRN_edges.csv": 135055,
+      "train_routes_delays_Sep2024.csv": 84928205,
+      "stations_zones_mapping.json": 66202
+    }
+  },
+  "india_geodata_railways": {
+    "repo": "yashveeeeeeer/india-geodata",
+    "html_url": "https://github.com/yashveeeeeeer/india-geodata",
+    "default_branch": "main",
+    "license_spdx": "NOASSERTION",
+    "license_name": "Other",
+    "description": "Download India's open GIS data -- district boundaries, electoral maps, census geometries, shapefiles, GeoJSON and Parquet. Includes India Map Maker: spreadsheet in, state or district map out, no watermark.",
+    "pushed_at": "2026-12-17T18:06:30Z",
+    "railways_metadata": {
+      "name": "infra-railways",
+      "title": "Indian Railways",
+      "description": "Comprehensive Indian railway data -- track lines, stations, level crossings, sidings, metros, dedicated freight corridors, goods sheds, railway lands, and bridges from IR GeoPortal, Survey of India, GatiShakti, and Bhuvan. The cleaned metro file retains 17 of 19 features. The two excluded records each repeat a single coordinate.",
+      "category": "infrastructure",
+      "level": "railways",
+      "coverage": {
+        "spatial": "India (national)",
+        "temporal": "2024",
+        "admin_level": null
+      },
+      "sources": [
+        {
+          "name": "Indian Railways GeoPortal",
+          "url": "https://irgeoportal.gov.in/",
+          "authority": "Indian Railways"
+        },
+        {
+          "name": "Survey of India (indiamaps.gov.in)",
+          "url": "https://indiamaps.gov.in/",
+          "authority": "Survey of India"
+        },
+        {
+          "name": "PM GatiShakti",
+          "url": "https://bharatmaps.gov.in/",
+          "authority": "DPIIT"
+        },
+        {
+          "name": "ISRO Bhuvan",
+          "url": "https://bhuvan.nrsc.gov.in/",
+          "authority": "ISRO"
+        },
+        {
+          "name": "INDIAN-SHAPEFILES",
+          "url": "https://github.com/datta07/INDIAN-SHAPEFILES",
+          "authority": "datta07"
+        },
+        {
+          "name": "ramSeraph/indian_transport",
+          "url": "https://github.com/ramSeraph/indian_transport",
+          "authority": "ramSeraph (aggregated from government sources)"
+        }
+      ],
+      "license": {
+        "id": "CC0-1.0",
+        "name": "Creative Commons Zero",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "formats": [
+        "parquet",
+        "pmtiles",
+        "geojsonl.7z",
+        "geojson"
+      ],
+      "coordinate_system": "EPSG:4326",
+      "storage": {
+        "repo_files": false,
+        "release_tag": "infra/railways"
+      },
+      "last_updated": "2026-03-15"
+    },
+    "files": {
+      "IR_Stations.parquet": 1254949,
+      "IR_Tracks.parquet": 15308662
+    }
+  },
+  "hf_delays": {
+    "license": "cc-by-4.0",
+    "ntes_file_count": 66,
+    "ntes_date_range": [
+      "2026-10-10",
+      "2026-12-16"
+    ],
+    "ntes_total_mb": 105.21,
+    "kaggle_file_count": 368,
+    "kaggle_date_range": [
+      "2025-02-08",
+      "2026-02-10"
+    ],
+    "kaggle_total_mb": 168.82
+  },
+  "noaa_ghcnh": {
+    "bucket": "s3://noaa-ghcnh-pds/",
+    "region": "us-east-1",
+    "station_list_bytes": 2203945,
+    "countries_bytes": 3659
+  },
+  "open_meteo_test": {
+    "NDLS": {
+      "name": "New Delhi",
+      "hourly_units": {
+        "time": "iso8601",
+        "temperature_2m": "°C",
+        "relative_humidity_2m": "%",
+        "dew_point_2m": "°C",
+        "visibility": "m",
+        "wind_speed_10m": "km/h"
+      },
+      "hours_returned": 48,
+      "first_timestamp": "2026-12-17T00:00",
+      "min_visibility_m": 2460.0
+    },
+    "LKO": {
+      "name": "Lucknow",
+      "hourly_units": {
+        "time": "iso8601",
+        "temperature_2m": "°C",
+        "relative_humidity_2m": "%",
+        "dew_point_2m": "°C",
+        "visibility": "m",
+        "wind_speed_10m": "km/h"
+      },
+      "hours_returned": 48,
+      "first_timestamp": "2026-12-17T00:00",
+      "min_visibility_m": 2040.0
+    },
+    "PNBE": {
+      "name": "Patna",
+      "hourly_units": {
+        "time": "iso8601",
+        "temperature_2m": "°C",
+        "relative_humidity_2m": "%",
+        "dew_point_2m": "°C",
+        "visibility": "m",
+        "wind_speed_10m": "km/h"
+      },
+      "hours_returned": 48,
+      "first_timestamp": "2026-12-17T00:00",
+      "min_visibility_m": 4380.0
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "gis_audit": {
+    "ir_tracks_rows": 35545,
+    "ir_stations_rows": 12780,
+    "ir_stations_unique_codes": 7334,
+    "crs": "EPSG:4326 (GeoParquet 1.1.0)",
+    "geometry_types_wkb": {
+      "2": 35378,
+      "5": 167
+    },
+    "track_attribute_completeness": {
+      "stationfro": {
+        "non_empty": 0,
+        "pct": 0.0
+      },
+      "stationto": {
+        "non_empty": 0,
+        "pct": 0.0
+      },
+      "tmssection": {
+        "non_empty": 35195,
+        "pct": 99.02
+      },
+      "ersection": {
+        "non_empty": 0,
+        "pct": 0.0
+      },
+      "linedetail": {
+        "non_empty": 3896,
+        "pct": 10.96
+      },
+      "division": {
+        "non_empty": 35544,
+        "pct": 100.0
+      },
+      "railway": {
+        "non_empty": 35542,
+        "pct": 99.99
+      },
+      "gauge": {
+        "non_empty": 0,
+        "pct": 0.0
+      },
+      "electrified": {
+        "non_empty": 0,
+        "pct": 0.0
+      },
+      "state": {
+        "non_empty": 35444,
+        "pct": 99.72
+      }
+    },
+    "median_track_fragment_span_km": 1.207,
+    "p90_track_fragment_span_km": 2.855,
+    "top3_route_stops_count": 161,
+    "top3_route_stops_in_ir_stations_code": 136,
+    "exact_physical_route_matching_possible": false,
+    "reason": "IR_Tracks.parquet stores 35,545 short (~0.9 km median) LineString fragments with 0% populated stationfro/stationto/ersection attributes and no train or route identifiers. Meanwhile RSTGCN IRN_edges.csv contains logical station-to-station edges without track polylines. Exact track matching would require snapping stations onto a cleaned topological line network and solving shortest-path routing with ambiguity at parallel/loop junctions."
+  },
+  "weather_audit": {
+    "total_ghcnh_stations_global": 38870,
+    "total_ghcnh_india_stations": 586,
+    "india_stations_with_2025_parquet": 374,
+    "india_stations_with_2026_parquet": 382,
+    "near_top3_routes_60km_total": 74,
+    "near_top3_routes_60km_active_2026": 44,
+    "stations_with_oct_dec_visibility_gt_0": 32,
+    "stations_with_hourly_or_better_cadence_le_60min": 11,
+    "route_weather_proximity_summary": {
+      "15274": {
+        "stops_with_coords": 47,
+        "stops_within_30km_of_vis_station": 13,
+        "stops_within_60km_of_vis_station": 31,
+        "median_dist_to_vis_station_km": 48.0,
+        "max_dist_to_vis_station_km": 117.8
+      },
+      "13010": {
+        "stops_with_coords": 71,
+        "stops_within_30km_of_vis_station": 36,
+        "stops_within_60km_of_vis_station": 55,
+        "median_dist_to_vis_station_km": 29.6,
+        "max_dist_to_vis_station_km": 116.2
+      },
+      "13020": {
+        "stops_with_coords": 66,
+        "stops_within_30km_of_vis_station": 29,
+        "stops_within_60km_of_vis_station": 45,
+        "median_dist_to_vis_station_km": 35.0,
+        "max_dist_to_vis_station_km": 154.0
+      }
+    }
+  }
+}

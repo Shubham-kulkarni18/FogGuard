@@ -1,0 +1,2 @@
+forecast_issue_time_utc,snapshot_file,requested_grid_cells,succeeded_grid_cells,failed_grid_cells,total_rows_written,future_lead_gt_0_rows,duplicate_rows_detected,visibility_non_null_pct,temp_non_null_pct,weather_source,units_json,failed_cell_details
+2026-12-18T04:44:47Z,forecast_snapshot_20261218T044447Z.parquet,124,124,0,5952,5332,0,100.0,100.0,open-meteo-forecast-api,"{""time"": ""iso8601"", ""temperature_2m"": ""\u00b0C"", ""dew_point_2m"": ""\u00b0C"", ""relative_humidity_2m"": ""%"", ""wind_speed_10m"": ""km/h"", ""visibility"": ""m"", ""weather_code"": ""wmo code""}",

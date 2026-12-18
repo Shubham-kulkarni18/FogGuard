@@ -1,0 +1,53 @@
+{
+  "total_supervised_rows_all_horizons": 42022,
+  "rows_by_horizon": {
+    "H1": 11355,
+    "H3": 10972,
+    "H6": 10412,
+    "H12": 9283
+  },
+  "origin_segments_retained_by_horizon": {
+    "H1": 190,
+    "H12": 188,
+    "H3": 189,
+    "H6": 192
+  },
+  "exclusion_stats": {
+    "H1": {
+      "total_pairs": 12198,
+      "excluded_missing_curr_dep": 169,
+      "excluded_unreported_target_arr": 113,
+      "excluded_outside_overlap": 561,
+      "kept_supervised": 11355
+    },
+    "H3": {
+      "total_pairs": 11800,
+      "excluded_missing_curr_dep": 161,
+      "excluded_unreported_target_arr": 120,
+      "excluded_outside_overlap": 547,
+      "kept_supervised": 10972
+    },
+    "H6": {
+      "total_pairs": 11203,
+      "excluded_missing_curr_dep": 145,
+      "excluded_unreported_target_arr": 120,
+      "excluded_outside_overlap": 526,
+      "kept_supervised": 10412
+    },
+    "H12": {
+      "total_pairs": 10009,
+      "excluded_missing_curr_dep": 128,
+      "excluded_unreported_target_arr": 116,
+      "excluded_outside_overlap": 482,
+      "kept_supervised": 9283
+    }
+  },
+  "weather_audit": {
+    "forecast_snapshot_files_found": 1,
+    "forecast_archive_earliest_issue_utc": "2026-12-18 04:34:02+00:00",
+    "forecast_archive_latest_valid_utc": "2026-12-19 23:00:00+00:00",
+    "ntes_latest_pred_utc": "2026-12-13 01:52:00+00:00",
+    "genuine_archived_forecast_matched_rows": 0,
+    "noaa_negative_age_count": 0
+  }
+}

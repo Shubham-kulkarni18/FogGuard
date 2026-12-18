@@ -1,0 +1,341 @@
+{
+  "stations": {
+    "ird_station_records": 8990,
+    "ird_unique_codes": 8990,
+    "ird_duplicate_codes_count": 0,
+    "ird_empty_state_count": 4593,
+    "ird_uttar_pradesh_labeled": 529,
+    "ird_bihar_labeled": 210,
+    "ird_delhi_nct_labeled": 28,
+    "ird_up_bihar_bbox_stations": 2314,
+    "ird_missing_coords_count": 0,
+    "ird_zero_zero_coords_count": 293,
+    "ird_out_of_india_bounds_count": 293,
+    "ird_out_of_india_bounds_sample": [
+      {
+        "code": "XX-BECE",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "XX-BSPY",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "YY-BPLC",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "BJUP",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "CIKA",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "XX-CPHO",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "LLHW",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "YY-BINP",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "XX-JSGB",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      },
+      {
+        "code": "SREE",
+        "lat": 0.0,
+        "lon": 0.0,
+        "state": ""
+      }
+    ],
+    "rstgcn_stations_count": 4735,
+    "rstgcn_in_ird_count": 4474,
+    "rstgcn_missing_from_ird_count": 261,
+    "rstgcn_missing_from_ird_sample": [
+      "ABRV",
+      "ACPR",
+      "ACRN",
+      "ADPT",
+      "AGAS",
+      "ALAT",
+      "AMNE",
+      "APMR",
+      "ARKV",
+      "ARPR",
+      "ASD",
+      "ATPA",
+      "AYC",
+      "AYV",
+      "AYVN",
+      "BABH",
+      "BAHL",
+      "BDGM",
+      "BDGU",
+      "BDLN"
+    ],
+    "zone_exact_matches": 1959,
+    "zone_ird_empty_count": 2222,
+    "zone_case_only_diff_count": 69,
+    "zone_true_mismatches_count": 224,
+    "zone_true_mismatches_sample": [
+      {
+        "code": "JYP",
+        "ird_zone": "?",
+        "rstgcn_zone": "ECOR"
+      },
+      {
+        "code": "TELY",
+        "ird_zone": "?",
+        "rstgcn_zone": "ER"
+      },
+      {
+        "code": "SNDD",
+        "ird_zone": "KR",
+        "rstgcn_zone": "KRCL"
+      },
+      {
+        "code": "BIJR",
+        "ird_zone": "KR",
+        "rstgcn_zone": "KRCL"
+      },
+      {
+        "code": "VID",
+        "ird_zone": "KR",
+        "rstgcn_zone": "KRCL"
+      },
+      {
+        "code": "THE",
+        "ird_zone": "NER",
+        "rstgcn_zone": "NE"
+      },
+      {
+        "code": "KMDR",
+        "ird_zone": "NER",
+        "rstgcn_zone": "NE"
+      },
+      {
+        "code": "BRY",
+        "ird_zone": "NER",
+        "rstgcn_zone": "NE"
+      },
+      {
+        "code": "VEER",
+        "ird_zone": "KR",
+        "rstgcn_zone": "KRCL"
+      },
+      {
+        "code": "DGHA",
+        "ird_zone": "?",
+        "rstgcn_zone": "SER"
+      },
+      {
+        "code": "KT",
+        "ird_zone": "KR",
+        "rstgcn_zone": "KRCL"
+      },
+      {
+        "code": "RMR",
+        "ird_zone": "NER",
+        "rstgcn_zone": "NE"
+      },
+      {
+        "code": "VBW",
+        "ird_zone": "KR",
+        "rstgcn_zone": "KRCL"
+      },
+      {
+        "code": "RN",
+        "ird_zone": "KR",
+        "rstgcn_zone": "KRCL"
+      },
+      {
+        "code": "GAW",
+        "ird_zone": "NER",
+        "rstgcn_zone": "NE"
+      }
+    ]
+  },
+  "edges": {
+    "irn_edges_rows": 9336,
+    "irn_unique_directed_edges": 9336,
+    "irn_reverse_edges_present_count": 0,
+    "irn_is_undirected_storage": true,
+    "edges_zero_or_neg_distance": 5,
+    "edges_missing_station_in_ird": 602,
+    "edges_with_zero_zero_coords": 64,
+    "edges_valid_coords_haversine_gt_track_by_5km": 38,
+    "edges_valid_coords_haversine_gt_track_top10": [
+      {
+        "from": "BAF",
+        "to": "SIRD",
+        "track_km": 18.0,
+        "haversine_km": 39.77,
+        "diff_km": 21.77
+      },
+      {
+        "from": "BNG",
+        "to": "RTM",
+        "track_km": 47.0,
+        "haversine_km": 66.84,
+        "diff_km": 19.84
+      },
+      {
+        "from": "ACH",
+        "to": "BAHP",
+        "track_km": 4.0,
+        "haversine_km": 23.58,
+        "diff_km": 19.58
+      },
+      {
+        "from": "HMH",
+        "to": "JRKN",
+        "track_km": 8.0,
+        "haversine_km": 25.27,
+        "diff_km": 17.27
+      },
+      {
+        "from": "COB",
+        "to": "NCB",
+        "track_km": 5.0,
+        "haversine_km": 20.27,
+        "diff_km": 15.27
+      },
+      {
+        "from": "DHH",
+        "to": "DWT",
+        "track_km": 13.0,
+        "haversine_km": 26.98,
+        "diff_km": 13.98
+      },
+      {
+        "from": "RNJ",
+        "to": "RTM",
+        "track_km": 32.0,
+        "haversine_km": 45.57,
+        "diff_km": 13.57
+      },
+      {
+        "from": "BAHP",
+        "to": "TKRP",
+        "track_km": 3.0,
+        "haversine_km": 15.18,
+        "diff_km": 12.18
+      },
+      {
+        "from": "SRF",
+        "to": "TLGP",
+        "track_km": 15.0,
+        "haversine_km": 27.12,
+        "diff_km": 12.12
+      },
+      {
+        "from": "BQQ",
+        "to": "REI",
+        "track_km": 7.0,
+        "haversine_km": 18.49,
+        "diff_km": 11.49
+      }
+    ],
+    "edges_track_gt_3x_haversine_count": 14,
+    "edges_track_gt_3x_haversine_sample": [
+      {
+        "from": "AGR",
+        "to": "PCN",
+        "track_km": 9.0,
+        "haversine_km": 2.16
+      },
+      {
+        "from": "BMI",
+        "to": "PCN",
+        "track_km": 13.0,
+        "haversine_km": 4.23
+      },
+      {
+        "from": "BNG",
+        "to": "FTD",
+        "track_km": 32.0,
+        "haversine_km": 6.79
+      },
+      {
+        "from": "BXT",
+        "to": "DHH",
+        "track_km": 22.0,
+        "haversine_km": 4.15
+      },
+      {
+        "from": "CYI",
+        "to": "PIO",
+        "track_km": 7.0,
+        "haversine_km": 1.15
+      },
+      {
+        "from": "DJA",
+        "to": "PDJ",
+        "track_km": 9.0,
+        "haversine_km": 1.39
+      },
+      {
+        "from": "DWD",
+        "to": "KBH",
+        "track_km": 14.0,
+        "haversine_km": 4.14
+      },
+      {
+        "from": "FLD",
+        "to": "KBK",
+        "track_km": 22.0,
+        "haversine_km": 5.2
+      },
+      {
+        "from": "GNNA",
+        "to": "KPRD",
+        "track_km": 6.0,
+        "haversine_km": 1.67
+      },
+      {
+        "from": "ITE",
+        "to": "SUBR",
+        "track_km": 15.0,
+        "haversine_km": 1.64
+      }
+    ]
+  },
+  "trains_and_candidates": {
+    "ird_total_trains": 5208,
+    "ird_raw_consecutive_pairs": 411429,
+    "ird_raw_undirected_edge_match_pct": 39.39,
+    "ird_commercial_halt_pairs": 98753,
+    "ird_commercial_halt_undirected_match_pct": 64.32,
+    "rstgcn_routes_trains_count": 3892,
+    "rstgcn_routes_consecutive_pairs": 81163,
+    "rstgcn_routes_directed_match_pct": 49.95,
+    "rstgcn_routes_undirected_match_pct": 100.0,
+    "candidate_up_bihar_trains_count": 1799,
+    "candidate_daily_count": 1373
+  }
+}

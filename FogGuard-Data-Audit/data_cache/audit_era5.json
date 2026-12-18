@@ -1,0 +1,73 @@
+{
+  "cds_probe": {
+    "cds_collection_id": "reanalysis-era5-single-levels",
+    "cds_license": "CC-BY-4.0",
+    "cds_temporal_interval": [
+      [
+        "1940-01-01T00:00:00+00:00",
+        "2026-12-12T00:00:00+00:00"
+      ]
+    ],
+    "cds_variables_verified_in_form": {
+      "2m_temperature": true,
+      "2m_dewpoint_temperature": true,
+      "boundary_layer_height": true,
+      "total_cloud_cover": true,
+      "10m_u_component_of_wind": true,
+      "10m_v_component_of_wind": true
+    },
+    "cds_direct_visibility_variable_present": false,
+    "local_cdsapirc_exists": false,
+    "local_cdsapi_key_env": false,
+    "local_cdsapi_installed": false,
+    "direct_cds_download_status": "blocked_missing_credentials_and_cdsapi",
+    "fallback_era5_backend": "Open-Meteo Historical Weather Archive API (https://archive-api.open-meteo.com/v1/archive?models=era5), serving real 0.25-deg Copernicus ERA5 single-level hourly reanalysis without credentials (CC-BY-4.0)."
+  },
+  "variables_spec": {
+    "2m_temperature": {
+      "cds_unit": "K",
+      "pipeline_unit": "degC",
+      "notes": "2m air temperature; convert K -> C via T - 273.15"
+    },
+    "2m_dewpoint_temperature": {
+      "cds_unit": "K",
+      "pipeline_unit": "degC",
+      "notes": "2m dewpoint temperature; convert K -> C via Td - 273.15"
+    },
+    "boundary_layer_height": {
+      "cds_unit": "m",
+      "pipeline_unit": "m",
+      "notes": "Planetary boundary layer depth; low BLH (<200m) traps winter fog"
+    },
+    "total_cloud_cover": {
+      "cds_unit": "0-1 fraction",
+      "pipeline_unit": "0-1 fraction",
+      "notes": "Clear night skies (low TCC) promote radiative cooling fog"
+    },
+    "10m_u_component_of_wind": {
+      "cds_unit": "m s**-1",
+      "pipeline_unit": "m/s",
+      "notes": "Eastward 10m wind component"
+    },
+    "10m_v_component_of_wind": {
+      "cds_unit": "m s**-1",
+      "pipeline_unit": "m/s",
+      "notes": "Northward 10m wind component"
+    }
+  },
+  "unique_grid_cells_requested": 124,
+  "total_hourly_rows": 208320,
+  "valid_non_null_rows": 196416,
+  "valid_utc_range": [
+    "2026-10-08 00:00:00+00:00",
+    "2026-12-12 23:00:00+00:00"
+  ],
+  "missing_counts": {
+    "era5_temp_c": 0,
+    "era5_dewpoint_c": 0,
+    "era5_blh_m": 0,
+    "era5_total_cloud_cover": 0,
+    "era5_u10_ms": 0,
+    "era5_v10_ms": 0
+  }
+}

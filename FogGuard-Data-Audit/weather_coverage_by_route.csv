@@ -1,0 +1,5 @@
+train_number,total_segments_overlap,observed_arrival_segments,noaa_10km_pct,noaa_25km_pct,noaa_40km_pct,noaa_60km_pct,noaa_temp_pct,noaa_humidity_pct,noaa_dew_point_pct,noaa_wind_speed_pct,noaa_direct_visibility_pct,noaa_pres_wx_reported_pct,noaa_fog_events,noaa_mist_events,noaa_median_dist_km,noaa_median_age_min,era5_temp_pct,era5_blh_pct,era5_cloud_cover_pct,era5_wind_pct,both_noaa_and_era5_pct
+13010,4685,4602,6.0,25.9,43.9,65.0,65.0,64.8,64.8,35.3,3.3,43.0,99,713,29.5,39.0,99.7,99.7,99.7,99.7,65.0
+13020,4032,3991,2.3,21.8,33.2,49.7,49.7,49.4,49.5,29.2,2.2,30.5,119,347,27.4,24.0,99.8,99.8,99.8,99.8,49.7
+15274,2920,2895,0.0,10.4,23.8,38.3,38.3,38.2,38.3,21.4,2.4,26.8,83,223,35.0,23.0,100.0,100.0,100.0,100.0,38.3
+ALL_3_ROUTES,11637,11488,3.2,20.6,35.2,53.0,53.0,52.8,52.8,29.7,2.7,34.6,301,1283,29.6,28.0,99.8,99.8,99.8,99.8,53.0

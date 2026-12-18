@@ -1,0 +1,33 @@
+{
+  "train_number": "15274",
+  "total_ntes_runs": 67,
+  "ntes_run_status_counts": {
+    "completed": 67,
+    "cancelled": 0,
+    "incomplete": 0,
+    "not_started": 0,
+    "partially_cancelled": 0,
+    "diverted": 0
+  },
+  "duplicate_stop_rows": 0,
+  "total_completed_segments": 3082,
+  "date_range_all_segments": [
+    "2026-10-08",
+    "2026-12-15"
+  ],
+  "overlap_segments_up_to_2026_12_12": 2944,
+  "overlap_reported_observed_arrivals": 2919,
+  "overlap_estimated_arrivals": 25,
+  "overlap_weather_matched_any_field": 1159,
+  "overlap_weather_matched_temp_pct": 39.4,
+  "overlap_weather_matched_humidity_pct": 39.4,
+  "overlap_weather_matched_dew_point_pct": 39.4,
+  "overlap_weather_matched_wind_speed_pct": 24.7,
+  "overlap_weather_matched_visibility_pct": 2.2,
+  "median_weather_station_distance_km": 35.6,
+  "max_weather_station_distance_km": 85.9,
+  "median_weather_lag_min": 29.0,
+  "observed_delay_mean_min": 78.59,
+  "observed_delay_median_min": 47.0,
+  "estimated_delay_mean_min": NaN
+}
