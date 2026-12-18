@@ -359,3 +359,70 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 **GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
 
 **Next step:** FG-007 (awaiting user approval before starting)
+
+---
+
+#### Post-Step Merge Record — FG-006 (PR #2)
+
+- **Date and time:** 2026-12-19 01:17 IST
+- **Pull Request:** PR #2 (`feature/member-1-backend` -> `feature/fogguard-mvp`) **merged** on GitHub.
+- **Included Commits:** `24ba2592a227acf45c3492ec17789575462697b4` (`24ba259`) and `1c0fe93ceaa411136bac62a904426478e74fd2ae` (`1c0fe93`).
+- **Integration Merge Commit:** `ef5c53a2da12b10262d2c9955e51e2b08321c7e1` (`ef5c53a`) on `origin/feature/fogguard-mvp`.
+- **Branch Synchronization:** `feature/member-1-backend` was fast-forwarded (`git merge --ff-only origin/feature/fogguard-mvp`) to `ef5c53a` and pushed to `origin/feature/member-1-backend`.
+
+---
+
+### Step ID: FG-007
+
+**Step name:** Set up Python virtual environment and dependencies
+
+**Date and time:** 2026-12-19 01:28 IST
+
+**Objective:** Create a clean local Python virtual environment (`backend/.venv/`) for the FogGuard backend, pin compatible initial dependencies (`fastapi`, `uvicorn`, `pydantic`, `pytest`, `httpx`) in `backend/requirements.txt`, document Windows PowerShell setup/verification in `backend/README.md`, and verify imports and `.gitignore` exclusions without committing `.venv`.
+
+**Reason for this step:** Provide an isolated, reproducible Python 3.13.5 environment before implementing the FastAPI app and `/health` endpoint in `FG-008`.
+
+**Files inspected:**
+- `docs/IMPLEMENTATION_PLAN.md`, `docs/IMPLEMENTATION_LOG.md`, `docs/DATA_SETUP.md`, `docs/TEAM_API_CONTRACTS.md`, `backend/README.md`, `.gitignore`
+
+**Files created:**
+- `backend/requirements.txt` (`fastapi~=0.168.3`, `uvicorn~=0.58.0`, `pydantic~=2.14.4`, `pytest~=9.2.0`, `httpx~=0.29.0`)
+- `backend/.venv/` (local-only Python `3.13.5` virtual environment, excluded via `.gitignore`)
+
+**Files modified:**
+- `backend/README.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/IMPLEMENTATION_LOG.md`
+- `docs/team-logs/member-1-log.md`
+
+**Implementation details:**
+- Created `backend/.venv` using Python `3.13.5` (`python -m venv backend\.venv`).
+- Installed core backend packages into `backend/.venv` (`fastapi 0.168.3`, `uvicorn 0.58.0`, `pydantic 2.14.4`, `pytest 9.2.0`, `httpx 0.29.0` and transitive requirements) and pinned compatible release bounds (`~=`) in `backend/requirements.txt`.
+- Documented Python version, venv creation, PowerShell activation, `pip install -r requirements.txt`, and import/syntax checks in `backend/README.md`.
+- Kept `backend/app/main.py`, `api/`, `schemas/`, `services/`, and `repositories/` unchanged (zero endpoints, datasets, prediction logic, or contract approvals added).
+
+**Dependencies installed:** `fastapi==0.168.3`, `uvicorn==0.58.0`, `pydantic==2.14.4`, `pytest==9.2.0`, `httpx==0.29.0` (plus transitive packages `starlette==1.11.0`, `pydantic-core==2.50.5`, `httpcore==1.0.9`, `anyio==4.16.0`, etc. inside `backend/.venv/`).
+
+**Tests performed:**
+- Verified Python interpreter (`python --version` -> `Python 3.13.5`), `pip check`, `pip install --no-index --dry-run -r backend/requirements.txt`, package imports (`fastapi`, `uvicorn`, `pydantic`, `pytest`, `httpx`), `pytest --version`, `py_compile` across all `8` `.py` files in `backend/app` and `backend/tests`, and `git status --ignored -s backend`.
+
+**Test results:** Passed — `pip check` reported `No broken requirements found.`; import check returned `0.168.3 0.58.0 2.14.4 9.2.0 0.29.0`; `pytest --version` returned `pytest 9.2.0`; `8/8` `.py` files compiled cleanly; `backend/.venv/` and `__pycache__/` confirmed ignored by `.gitignore`.
+
+**Errors encountered:**
+- Sandboxed `pip install` initially failed DNS lookup (`[Errno 11001] getaddrinfo failed`) due to sandbox network isolation.
+- First PowerShell inline `-c '...'` import print failed with `SyntaxError` because PowerShell stripped inner double quotes before passing to `python.exe`.
+
+**How errors were resolved:**
+- Ran `pip install` outside sandbox (`BypassSandbox: true`).
+- Re-ran the import check without nested quotes (`python -c "import ...; print(...)"`) and updated the documented command in `backend/README.md` to avoid the same PowerShell quoting trap.
+
+**Decisions taken:**
+- Use PEP 440 compatible-release pins (`~=`) in `backend/requirements.txt` so patch updates remain seamless while minor API compatibility is locked across team machines.
+
+**Known limitations:** FastAPI application and `/health` endpoint are still pending `FG-008`; data libraries (`pandas`, `pyarrow`, etc.) are not yet added to `backend/requirements.txt` until needed in `FG-009`+.
+
+**Git commit hash:** Pending commit (recorded immediately after push verification)
+
+**GitHub push status:** Pending push to `origin/feature/member-1-backend`
+
+**Next step:** FG-008 (awaiting user approval before starting)
