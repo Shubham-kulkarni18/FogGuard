@@ -284,8 +284,8 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 
 **Known limitations:** Unfinalized FastAPI/Next.js exact dependency pins remain marked pending `FG-007` and `FG-027`; teammates cloning fresh must run `FogGuard-Data-Audit/scripts/01`–`14` per `docs/DATA_SETUP.md` to regenerate excluded ~280 MB raw/derived datasets.
 
-**Git commit hash:** Pending commit (recorded immediately after push to `origin/feature/member-1-backend`)
+**Git commit hash:** `0b71cb875d37e9fb9131fdd559ae371ec01ca513` (`0b71cb8`) on `feature/member-1-backend` (followed by log verification commit)
 
-**GitHub push status:** Pending push to `origin/feature/member-1-backend`
+**GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
 
 **Next step:** FG-006 (awaiting user approval before starting implementation)
