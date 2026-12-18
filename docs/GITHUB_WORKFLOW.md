@@ -2,36 +2,60 @@
 
 ## 1. Branching Strategy
 
-- **`main` (Stable Branch):** Holds only verified baseline documentation, completed audit deliverables, and tested release milestones. Never push incomplete experimental work directly to `main`.
-- **`feature/fogguard-mvp` (Active Development Branch):** All MVP implementation steps (`FG-006` onward) are developed, tested, committed, and pushed here before any merge into `main`.
+- **`main` (Stable Branch):** Holds only verified baseline documentation, completed audit deliverables, and tested release milestones. **No member may push directly to `main`.**
+- **`feature/fogguard-mvp` (Integration Branch):** Shared integration branch where verified member features converge via Pull Requests. **No member pushes directly to `feature/fogguard-mvp`.**
+- **Four Individual Development Branches (created from `feature/fogguard-mvp`):**
+  - `feature/member-1-backend` — Member 1 (`FG-006`–`FG-010`, plus Integration Lead setup)
+  - `feature/member-2-ml` — Member 2 (`FG-011`–`FG-017`)
+  - `feature/member-3-route-weather` — Member 3 (`FG-018`–`FG-026`)
+  - `feature/member-4-frontend` — Member 4 (`FG-027`–`FG-035`)
 
-## 2. Step-by-Step Commit & Push Rules
+## 2. Pull Request, Review & Synchronization Workflow
+
+1. **Branch Synchronization (before starting work & before opening a PR):**
+   ```powershell
+   git fetch origin
+   git merge origin/feature/fogguard-mvp
+   ```
+   Confirm tests pass after merging any upstream updates.
+2. **Pull Request Target & Template:**
+   - Every Pull Request from `feature/member-X-...` **must target `feature/fogguard-mvp`**.
+   - Fill out all sections and checklist items in `.github/PULL_REQUEST_TEMPLATE.md` with honest test output and updated personal work log (`docs/team-logs/member-X-log.md`).
+3. **Review & Merge Responsibilities:**
+   - **Integration Lead (Member 1)** reviews all PRs for scope adherence, contract alignment (`docs/TEAM_API_CONTRACTS.md`), leakage safeguards, passing tests, and `.gitignore` hygiene before merging into `feature/fogguard-mvp`.
+   - Changes affecting shared contracts require review from dependent members before merge.
+4. **Conflict Resolution:**
+   - Resolve conflicts locally by merging `origin/feature/fogguard-mvp` into your member branch (`git merge origin/feature/fogguard-mvp`), inspecting both sides carefully without overwriting another member's module without coordination, running all tests, and committing the merge resolution. Never resolve conflicts with `git push --force` or `git checkout --theirs/--ours` blindly.
+
+## 3. Step-by-Step Commit & Push Rules
 
 Every single step (`FG-XXX`) must follow this sequence:
-1. Inspect relevant existing files and explain planned changes.
-2. Implement only the current step.
-3. Run relevant tests and verify zero regressions.
-4. Update `docs/IMPLEMENTATION_LOG.md` and `docs/IMPLEMENTATION_PLAN.md`.
-5. Run safety checks before committing:
+1. Verify you are on your assigned branch (`git branch --show-current`) and synchronized with `origin/feature/fogguard-mvp`.
+2. Inspect relevant existing files and explain planned changes.
+3. Implement only the current step.
+4. Run relevant tests and verify zero regressions.
+5. Update your personal work log (`docs/team-logs/member-X-log.md`); the Integration Lead updates `docs/IMPLEMENTATION_LOG.md` and `docs/IMPLEMENTATION_PLAN.md` centrally.
+6. Run safety checks before committing:
    ```powershell
    git status
    git diff --cached
    ```
    Confirm no secrets, credentials, `.venv`, or oversized raw datasets are staged.
-6. Commit using Conventional Commit + Step ID format:
+7. Commit using Conventional Commit + Step ID format (`<type>(<scope>): <description> [FG-XXX]`):
    - `docs: add implementation roadmap [FG-003]`
    - `chore: add .gitignore and data-safety rules [FG-004]`
+   - `docs: add four-member team collaboration guides [FG-005A]`
    - `feat(backend): add FastAPI health endpoint [FG-008]`
    - `fix(ml): prevent future data leakage [FG-016]`
    - `test(ml): validate H3 predictions [FG-013]`
-7. Push to GitHub and verify the remote branch contains the commit:
+8. Push strictly to your own remote branch (`origin/feature/member-X-...`) and verify on GitHub:
    ```powershell
-   git push -u origin <branch>
-   git ls-remote origin refs/heads/<branch>
+   git push -u origin <your-member-branch>
+   git ls-remote origin refs/heads/<your-member-branch>
    ```
-8. Record the verified commit hash and push status in `docs/IMPLEMENTATION_LOG.md`.
+9. Record the verified commit hash and push status in your log.
 
-## 3. Non-Destructive Safety Rules
+## 4. Non-Destructive Git Safety Rules
 
 Never execute destructive commands that discard work or rewrite shared history:
 - `git reset --hard` (prohibited)
@@ -39,9 +63,9 @@ Never execute destructive commands that discard work or rewrite shared history:
 - `git push --force` (prohibited)
 - `git checkout .` (prohibited)
 
-If a push fails due to authentication, network, or diverged histories, record the error in `docs/IMPLEMENTATION_LOG.md`, resolve safely (`git pull --rebase` or credential refresh), and retry only after inspecting `git status`.
+If a push fails due to authentication, network, or diverged histories, record the exact error in your log, resolve safely (`git fetch origin` + `git merge origin/<branch>` or credential refresh), and retry only after inspecting `git status`.
 
-## 4. Large Dataset & Secret Exclusion Policy
+## 5. Large Dataset & Secret Exclusion Policy
 
 The following files are excluded via `.gitignore` and **must never be pushed to GitHub**:
 - Python virtual environments (`.venv/`, `venv/`), bytecode (`__pycache__/`, `*.pyc`), training logs (`catboost_info/`), Node builds (`node_modules/`, `.next/`).
