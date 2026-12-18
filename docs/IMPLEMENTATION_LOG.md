@@ -230,3 +230,62 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 **GitHub push status:** Pushed `main` to `origin/main` and `feature/fogguard-mvp` to `origin/feature/fogguard-mvp`.
 
 **Next step:** FG-006 (awaiting user approval per Part 8)
+
+---
+
+### Step ID: FG-005A
+
+**Step name:** Complete four-member team collaboration setup
+
+**Date and time:** 2026-12-19 00:35 IST
+
+**Objective:** Establish the full four-member collaboration framework, onboarding guide, draft shared API contracts, dataset setup inventory, individual team work logs, PR template, and updated roadmap/workflow rules on `feature/member-1-backend` before beginning `FG-006`.
+
+**Reason for this step:** Enable Members 1–4 to develop isolated workstreams cleanly using PRs targeting `feature/fogguard-mvp` without contract drift, data leakage, or overwriting Phase 1–4 audit work.
+
+**Files inspected:**
+- `.gitignore`, `docs/IMPLEMENTATION_PLAN.md`, `docs/IMPLEMENTATION_LOG.md`, `docs/GITHUB_WORKFLOW.md`
+- `FogGuard-Data-Audit/README.md`, `FogGuard-Data-Audit/requirements.txt`
+- `FogGuard-Data-Audit/data_audit_report.md`, `weather_pipeline_report.md`, `task3_prediction_time_audit.md`, `task3_operational_features_report.md`, `task4_report.md`
+
+**Files created:**
+- `docs/TEAM_COLLABORATION.md`
+- `docs/TEAM_MEMBER_SETUP.md`
+- `docs/TEAM_API_CONTRACTS.md`
+- `docs/DATA_SETUP.md`
+- `docs/team-logs/member-1-log.md`
+- `docs/team-logs/member-2-log.md`
+- `docs/team-logs/member-3-log.md`
+- `docs/team-logs/member-4-log.md`
+- `.github/PULL_REQUEST_TEMPLATE.md`
+
+**Files modified:**
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/GITHUB_WORKFLOW.md`
+- `docs/IMPLEMENTATION_LOG.md`
+
+**Implementation details:**
+- Defined clear task boundaries and branches: Member 1 (`FG-006`–`FG-010`, `feature/member-1-backend` + Integration Lead), Member 2 (`FG-011`–`FG-017`, `feature/member-2-ml`), Member 3 (`FG-018`–`FG-026`, `feature/member-3-route-weather`), Member 4 (`FG-027`–`FG-035`, `feature/member-4-frontend`), and Shared integration/release (`FG-036`–`FG-047`, AWS gated after local integration).
+- Marked all 5 proposed API contracts in `docs/TEAM_API_CONTRACTS.md` strictly as `DRAFT — NOT YET APPROVED`, enforcing H1/H3/H6 active scope (`H12` experimental), advisory-only weather, `DEMO / HISTORICAL REPLAY MODE`, and station/midpoint geometry disclaimers.
+- Grounded `docs/DATA_SETUP.md` strictly in existing Phase 1–4 audit reports without inventing URLs, licenses, or local data availability.
+- Initialized `docs/team-logs/member-1-log.md` through `member-4-log.md` without fabricated progress and added `.github/PULL_REQUEST_TEMPLATE.md`.
+
+**Dependencies installed:** Not applicable
+
+**Tests performed:** Verified branch identity (`feature/member-1-backend` aligned 0/0 with `origin/feature/fogguard-mvp`), inspected `git status` and `git diff` across all new/modified docs, confirmed zero application code added, zero Phase 1–4 scripts/datasets touched, and zero secrets/large files staged.
+
+**Test results:** Passed pre-commit verification checks cleanly.
+
+**Errors encountered:** None
+
+**How errors were resolved:** Not applicable
+
+**Decisions taken:** Keep all API contracts in `DRAFT — NOT YET APPROVED` pending Member 2, 3, and 4 review; commit/push strictly to `origin/feature/member-1-backend` without touching `main` or merging automatically into `feature/fogguard-mvp`.
+
+**Known limitations:** Unfinalized FastAPI/Next.js exact dependency pins remain marked pending `FG-007` and `FG-027`; teammates cloning fresh must run `FogGuard-Data-Audit/scripts/01`–`14` per `docs/DATA_SETUP.md` to regenerate excluded ~280 MB raw/derived datasets.
+
+**Git commit hash:** `0b71cb875d37e9fb9131fdd559ae371ec01ca513` (`0b71cb8`) on `feature/member-1-backend` (followed by log verification commit)
+
+**GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
+
+**Next step:** FG-006 (awaiting user approval before starting implementation)
