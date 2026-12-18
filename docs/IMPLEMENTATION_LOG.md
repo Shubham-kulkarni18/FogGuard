@@ -354,8 +354,8 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 
 **Known limitations:** FastAPI/Uvicorn packages are not installed yet (`FG-007`); no HTTP endpoints or dataset loaders exist yet (`FG-008`–`FG-010`).
 
-**Git commit hash:** Pending commit (recorded immediately after push verification)
+**Git commit hash:** `24ba2592a227acf45c3492ec17789575462697b4` (`24ba259`) on `feature/member-1-backend` (followed by log verification commit)
 
-**GitHub push status:** Pending push to `origin/feature/member-1-backend`
+**GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
 
 **Next step:** FG-007 (awaiting user approval before starting)

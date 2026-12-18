@@ -25,7 +25,7 @@
 
 ## Git Commits and Pull Request Links
 - `0b71cb875d37e9fb9131fdd559ae371ec01ca513` (`0b71cb8`) & `c5042ce204343d45771e034e2b29fcc8b54f02cd` (`c5042ce`): `[FG-005A]` merged via **PR #1** into `feature/fogguard-mvp` (`6eba6a63814c92fa6bdc0895d5a3d9cc45e37c57`).
-- `[FG-006]` commit pending push verification on `feature/member-1-backend`.
+- `24ba2592a227acf45c3492ec17789575462697b4` (`24ba259`): `chore(backend): create FastAPI project structure [FG-006]` pushed to `origin/feature/member-1-backend` (ready for PR targeting `feature/fogguard-mvp`).
 
 ## Technical Decisions
 - Preserve Task 4 modeling baseline (`2_hist_segment_adj_persistence`, active horizons `H1`/`H3`/`H6`, weather advisory-only).
