@@ -421,8 +421,8 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 
 **Known limitations:** FastAPI application and `/health` endpoint are still pending `FG-008`; data libraries (`pandas`, `pyarrow`, etc.) are not yet added to `backend/requirements.txt` until needed in `FG-009`+.
 
-**Git commit hash:** Pending commit (recorded immediately after push verification)
+**Git commit hash:** `4501525623d6d6805257f7a4af406926409cd7d3` (`4501525`) on `feature/member-1-backend` (followed by log verification commit)
 
-**GitHub push status:** Pending push to `origin/feature/member-1-backend`
+**GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
 
 **Next step:** FG-008 (awaiting user approval before starting)

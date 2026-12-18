@@ -28,7 +28,7 @@
 ## Git Commits and Pull Request Links
 - `0b71cb8` & `c5042ce`: `[FG-005A]` merged via **PR #1** into `feature/fogguard-mvp` (`6eba6a63814c92fa6bdc0895d5a3d9cc45e37c57`).
 - `24ba259` & `1c0fe93`: `[FG-006]` merged via **PR #2** into `feature/fogguard-mvp` (`ef5c53a2da12b10262d2c9955e51e2b08321c7e1`).
-- `[FG-007]` commit pending push verification on `feature/member-1-backend`.
+- `4501525623d6d6805257f7a4af406926409cd7d3` (`4501525`): `chore(backend): configure Python environment and dependencies [FG-007]` pushed to `origin/feature/member-1-backend` (PR targeting `feature/fogguard-mvp`).
 
 ## Technical Decisions
 - Preserve Task 4 modeling baseline (`2_hist_segment_adj_persistence`, active horizons `H1`/`H3`/`H6`, weather advisory-only).
