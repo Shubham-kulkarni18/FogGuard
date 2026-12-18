@@ -18,7 +18,7 @@
 
 ## Phase 1 — Backend foundation *(Owner: Member 1 — `feature/member-1-backend`)*
 
-- [ ] **FG-006:** Create the Python backend structure. *(Member 1)*
+- [x] **FG-006:** Create the Python backend structure. *(Member 1)*
 - [ ] **FG-007:** Set up Python virtual environment and dependencies. *(Member 1)*
 - [ ] **FG-008:** Implement FastAPI application and health endpoint. *(Member 1)*
 - [ ] **FG-009:** Implement dataset loading and caching. *(Member 1)*

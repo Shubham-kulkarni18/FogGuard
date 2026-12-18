@@ -289,3 +289,73 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 **GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
 
 **Next step:** FG-006 (awaiting user approval before starting implementation)
+
+---
+
+#### Post-Step Merge Record — FG-005A (PR #1)
+
+- **Date and time:** 2026-12-19 00:42 IST
+- **Pull Request:** PR #1 (`feature/member-1-backend` -> `feature/fogguard-mvp`) **merged** on GitHub.
+- **Included Commits:** `0b71cb875d37e9fb9131fdd559ae371ec01ca513` (`0b71cb8`) and `c5042ce204343d45771e034e2b29fcc8b54f02cd` (`c5042ce`).
+- **Integration Merge Commit:** `6eba6a63814c92fa6bdc0895d5a3d9cc45e37c57` (`6eba6a6`) on `origin/feature/fogguard-mvp`.
+- **Branch Synchronization:** `feature/member-1-backend` was fast-forwarded (`git merge --ff-only origin/feature/fogguard-mvp`) to `6eba6a6` and pushed to `origin/feature/member-1-backend`.
+
+---
+
+### Step ID: FG-006
+
+**Step name:** Create the Python backend structure
+
+**Date and time:** 2026-12-19 01:05 IST
+
+**Objective:** Create the modular FastAPI project directory skeleton (`backend/app/`, `api/`, `core/`, `schemas/`, `services/`, `repositories/`, `tests/`, and `backend/README.md`) cleanly separating HTTP routing, configuration, validation schemas, domain logic, data access, and automated tests.
+
+**Reason for this step:** Establish clean architectural boundaries before setting up the Python virtual environment (`FG-007`), initializing the FastAPI application and `/health` endpoint (`FG-008`), or building dataset repositories (`FG-009`) and team ML/route/weather modules.
+
+**Files inspected:**
+- `docs/IMPLEMENTATION_PLAN.md`, `docs/IMPLEMENTATION_LOG.md`, `docs/GITHUB_WORKFLOW.md`
+- `docs/TEAM_COLLABORATION.md`, `docs/TEAM_API_CONTRACTS.md`, `docs/DATA_SETUP.md`
+
+**Files created:**
+- `backend/app/__init__.py`
+- `backend/app/main.py`
+- `backend/app/api/__init__.py`
+- `backend/app/core/__init__.py`
+- `backend/app/schemas/__init__.py`
+- `backend/app/services/__init__.py`
+- `backend/app/repositories/__init__.py`
+- `backend/tests/__init__.py`
+- `backend/README.md`
+
+**Files modified:**
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/IMPLEMENTATION_LOG.md`
+- `docs/team-logs/member-1-log.md`
+
+**Implementation details:**
+- Created `backend/app/` package hierarchy (`api/`, `core/`, `schemas/`, `services/`, `repositories/`) and `backend/tests/`.
+- Kept `backend/app/main.py` as a dependency-free skeleton stub (`APP_NAME`, `STAGE`) so FastAPI app instantiation and `/health` remain cleanly scoped to `FG-008` (after `FG-007` virtual environment setup).
+- Documented each package boundary and team ownership in `backend/README.md`, preserving `DRAFT — NOT YET APPROVED` contract status and avoiding premature prediction, route, weather, replay, database, or frontend logic.
+
+**Dependencies installed:** Not applicable (deferred to `FG-007`)
+
+**Tests performed:**
+- Ran `python -m py_compile` across all 8 `.py` files under `backend/` on Python 3.13.5.
+- Ran `git status`, `git status -s FogGuard-Data-Audit`, and `git status --ignored -s backend` to verify directory existence, bytecode ignoring, and untouched Phase 1–4 audit files.
+
+**Test results:** Passed — 8/8 Python files compiled cleanly with exit code `0`; `backend/**/__pycache__/` cleanly ignored by `.gitignore`; `FogGuard-Data-Audit/` untouched.
+
+**Errors encountered:** None
+
+**How errors were resolved:** Not applicable
+
+**Decisions taken:**
+- Separate FastAPI project skeleton (`FG-006`) strictly from dependency installation (`FG-007`) and FastAPI app/endpoint creation (`FG-008`), avoiding unpinned top-level third-party imports in `backend/app/main.py` before `FG-007`.
+
+**Known limitations:** FastAPI/Uvicorn packages are not installed yet (`FG-007`); no HTTP endpoints or dataset loaders exist yet (`FG-008`–`FG-010`).
+
+**Git commit hash:** `24ba2592a227acf45c3492ec17789575462697b4` (`24ba259`) on `feature/member-1-backend` (followed by log verification commit)
+
+**GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
+
+**Next step:** FG-007 (awaiting user approval before starting)
