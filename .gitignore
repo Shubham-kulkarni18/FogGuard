@@ -1,0 +1,65 @@
+# ==============================================================================
+# FogGuard .gitignore
+# ==============================================================================
+
+# --- Python Environments & Bytecode ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / Next.js Frontend ---
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+*.tsbuildinfo
+
+# --- Secrets, Credentials & Environment Files ---
+.env
+.env.*
+!.env.example
+.cdsapirc
+*.pem
+*.key
+*secret*
+*credentials*
+
+# --- Logs, Temp Outputs & ML Training Artifacts ---
+*.log
+*.tmp
+*.bak
+*.swp
+catboost_info/
+tmp/
+temp/
+
+# --- Generated Model Binaries (too large or environment-specific for Git) ---
+*.pkl
+*.joblib
+*.cbm
+*.ubj
+*.model
+
+# --- Large Raw & Derived Datasets in FogGuard-Data-Audit ---
+# See docs/GITHUB_WORKFLOW.md for original sources and local regeneration scripts.
+FogGuard-Data-Audit/data_cache/indian_railway_data/
+FogGuard-Data-Audit/data_cache/rstgcn/
+FogGuard-Data-Audit/data_cache/hf_delays/
+FogGuard-Data-Audit/data_cache/india_geodata/
+FogGuard-Data-Audit/data_cache/era5_grid/
+FogGuard-Data-Audit/data_cache/noaa_ghcnh/by_year_2026/
+FogGuard-Data-Audit/data_cache/noaa_ghcnh/ghcnh-station-list.csv
+FogGuard-Data-Audit/data_cache/noaa_ghcnh/noaa_oct_dec_2026_cleaned.parquet
+FogGuard-Data-Audit/data_cache/task3_causal_dataset.parquet
+FogGuard-Data-Audit/data_cache/task4_multihorizon_dataset.parquet
+FogGuard-Data-Audit/improved_joined_dataset.csv

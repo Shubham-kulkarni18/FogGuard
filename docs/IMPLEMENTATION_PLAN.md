@@ -12,7 +12,7 @@
 - [x] **FG-001:** Inspect existing project and Git status.
 - [x] **FG-002:** Verify GitHub remote and authentication.
 - [x] **FG-003:** Create implementation documentation and logs (`docs/IMPLEMENTATION_LOG.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/GITHUB_WORKFLOW.md`).
-- [ ] **FG-004:** Create and verify `.gitignore`.
+- [x] **FG-004:** Create and verify `.gitignore`.
 - [ ] **FG-005:** Create a safe initial Git commit and push.
 
 ## Phase 1 — Backend foundation

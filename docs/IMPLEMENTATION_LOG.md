@@ -123,9 +123,9 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 
 **Dependencies installed:** Not applicable
 
-**Tests performed:** Reviewed file contents and verified `git status` shows only `docs/` staged for the `FG-003` commit.
+**Tests performed:** Reviewed file contents, staged only `docs/`, committed on `main`, and verified remote branch via `git push -u origin main` and `git ls-remote origin refs/heads/main`.
 
-**Test results:** Pending commit and push verification.
+**Test results:** Passed — remote `origin/main` points to `86b4d0915ac1c4f0a31ab74f1c97b3f58113f1a3`.
 
 **Errors encountered:** None
 
@@ -133,10 +133,55 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 
 **Decisions taken:** Commit `FG-003` documentation first on `main` (before `FG-004` `.gitignore` and `FG-005` baseline push) so every step has its own clean, traceable commit.
 
-**Known limitations:** Commit hash and push status for `FG-003` will be recorded immediately after the commit/push completes.
+**Known limitations:** None
+
+**Git commit hash:** `86b4d0915ac1c4f0a31ab74f1c97b3f58113f1a3` (`86b4d09`)
+
+**GitHub push status:** Pushed to `origin/main` and verified via `git ls-remote origin refs/heads/main`.
+
+**Next step:** FG-004
+
+---
+
+### Step ID: FG-004
+
+**Step name:** Create and verify `.gitignore`
+
+**Date and time:** 2026-12-18 13:35 IST
+
+**Objective:** Create a root `.gitignore` protecting Python virtual environments, secrets/credentials, cache/build/log artifacts, model binaries, and oversized raw/derived datasets while keeping essential research scripts, reports, audit JSONs, small CSVs, and initial forecast snapshot samples trackable.
+
+**Reason for this step:** Prevent accidental commits of secrets, caches (`catboost_info/`, `__pycache__/`), or ~280 MB of raw/derived datasets before committing the Phase 1–4 research baseline.
+
+**Files inspected:** `docs/GITHUB_WORKFLOW.md`, `FogGuard-Data-Audit/data_cache/` directory listing, and file size inventory
+
+**Files created:**
+- `.gitignore`
+
+**Files modified:**
+- `docs/IMPLEMENTATION_LOG.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+
+**Implementation details:**
+- Added rules in `.gitignore` for Python environments (`.venv/`, `venv/`, `__pycache__/`, `*.py[cod]`, `.pytest_cache/`), Node/Next.js artifacts (`node_modules/`, `.next/`, `out/`, `dist/`), secrets (`.env`, `.env.*` excluding `!.env.example`, `.cdsapirc`, `*.pem`, `*.key`, `*secret*`, `*credentials*`), logs/temp files (`catboost_info/`, `*.log`), model binaries (`*.pkl`, `*.joblib`, `*.cbm`, `*.ubj`, `*.model`), and the documented oversized datasets in `FogGuard-Data-Audit/`.
+- Documented exact sources and local regeneration scripts in `docs/GITHUB_WORKFLOW.md`.
+
+**Dependencies installed:** Not applicable
+
+**Tests performed:** Ran `git status -uall` and `git status --ignored -s` to verify every ignored and remaining untracked path.
+
+**Test results:** Passed — `catboost_info/`, `FogGuard-Data-Audit/scripts/__pycache__/`, `FogGuard-Data-Audit/improved_joined_dataset.csv` (5.76 MB), `task3_causal_dataset.parquet`, `task4_multihorizon_dataset.parquet`, `indian_railway_data/`, `rstgcn/`, `hf_delays/`, `india_geodata/`, `era5_grid/`, and large `noaa_ghcnh/` files are ignored; all scripts, markdown reports, audit JSONs, small CSVs, and the two sample forecast snapshots (< 50 KB each) remain cleanly trackable.
+
+**Errors encountered:** None
+
+**How errors were resolved:** Not applicable
+
+**Decisions taken:** Keep small metadata/deliverable CSVs (`route_coverage.csv`, `weather_station_coverage.csv`, `sample_joined_dataset.csv`, `task3_*.csv`, `task4_*.csv`, `candidate_trains_up_bihar.csv`, `noaa_pres_wx_station_summary.csv`) and both small 2026-12-18 Open-Meteo sample forecast snapshots tracked for full audit reproducibility.
+
+**Known limitations:** Commit hash and push status for `FG-004` are recorded after commit and push verification.
 
 **Git commit hash:** Pending commit
 
 **GitHub push status:** Pending push
 
-**Next step:** FG-004
+**Next step:** FG-005
