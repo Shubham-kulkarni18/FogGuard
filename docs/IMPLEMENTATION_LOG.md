@@ -426,3 +426,73 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 **GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
 
 **Next step:** FG-008 (awaiting user approval before starting)
+
+---
+
+#### Post-Step Merge Record — FG-007 (PR #3)
+
+- **Date and time:** 2026-12-19 10:40 IST
+- **Pull Request:** PR #3 (`feature/member-1-backend` -> `feature/fogguard-mvp`) **merged** on GitHub.
+- **Included Commits:** `4501525623d6d6805257f7a4af406926409cd7d3` (`4501525`) and `0f0d2ce92360585d705cd921052941dbcc913651` (`0f0d2ce`).
+- **Integration Merge Commit:** `316c55ba317c4687173d273935ed329a3a8615b0` (`316c55b`) on `origin/feature/fogguard-mvp`.
+- **Branch Synchronization:** `feature/member-1-backend` was fast-forwarded (`git merge --ff-only origin/feature/fogguard-mvp`) to `316c55b` and pushed to `origin/feature/member-1-backend`.
+
+---
+
+### Step ID: FG-008
+
+**Step name:** Implement FastAPI application and health endpoint
+
+**Date and time:** 2026-12-19 11:05 IST
+
+**Objective:** Initialize the FastAPI application in `backend/app/main.py`, add a clean router-based `GET /health` endpoint returning HTTP `200` with `{"status": "healthy"}`, write automated pytest + `TestClient` tests, and update documentation without performing any Git write operations.
+
+**Reason for this step:** Provide a verified, minimal FastAPI service baseline before adding dataset loaders (`FG-009`) or train/journey endpoints (`FG-010`).
+
+**Files inspected:**
+- `backend/app/main.py`, `backend/app/api/__init__.py`, `backend/requirements.txt`, `backend/README.md`
+- `docs/TEAM_API_CONTRACTS.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/IMPLEMENTATION_LOG.md`, `docs/team-logs/member-1-log.md`
+
+**Files created:**
+- `backend/app/core/config.py`
+- `backend/app/schemas/health.py`
+- `backend/app/api/health.py`
+- `backend/tests/test_health.py`
+
+**Files modified:**
+- `backend/app/main.py`
+- `backend/README.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/IMPLEMENTATION_LOG.md`
+- `docs/team-logs/member-1-log.md`
+
+**Implementation details:**
+- Added `Settings` dataclass in `backend/app/core/config.py` (`app_name`, `app_version`, `health_status="healthy"`).
+- Added Pydantic `HealthResponse` schema in `backend/app/schemas/health.py`.
+- Added `router` with `GET /health` in `backend/app/api/health.py` returning `HealthResponse(status=settings.health_status)`.
+- Updated `backend/app/main.py` with `create_app()` and `app = create_app()` including only `health_router`.
+- Added `backend/tests/test_health.py` testing app creation, `GET /health` (`200`, `{"status": "healthy"}`), and verifying no unintended custom endpoints are exposed (`/api/v1/*` returns `404`).
+
+**Dependencies installed:** Not applicable (reused `backend/.venv` from `FG-007`)
+
+**Tests performed:**
+- Ran `backend\.venv\Scripts\python.exe -m pytest -v` (from `backend/`).
+- Ran `backend\.venv\Scripts\python.exe -m py_compile` across all `12` `.py` files under `backend/app` and `backend/tests`.
+
+**Test results:** Passed — `3 passed, 1 warning in 0.61s` (`test_app_imports_and_factory`, `test_health_endpoint_returns_exact_payload`, `test_no_unintended_endpoints_exposed`; warning: `StarletteDeprecationWarning` on `httpx` with `starlette.testclient`); `12/12` Python files passed `py_compile` (exit code `0`).
+
+**Errors encountered:** Initial `test_no_unintended_endpoints_exposed` failed with `AttributeError: '_IncludedRouter' object has no attribute 'path'` when iterating raw `app.routes`.
+
+**How errors were resolved:** Switched the route-scope assertion in `backend/tests/test_health.py` to inspect `set(app.openapi().get("paths", {}).keys()) == {"/health"}` alongside `404` checks, then re-ran `pytest -v` (`3/3` passed).
+
+**Decisions taken:**
+- Keep `GET /health` strictly separate from `/api/v1/*` draft contracts (`docs/TEAM_API_CONTRACTS.md` remains `DRAFT — NOT YET APPROVED`).
+- Defer all Git commit/push/PR operations per explicit `FG-008` implementation-only instructions.
+
+**Known limitations:** Local working tree changes for `FG-008` are uncommitted/unpushed pending user instruction.
+
+**Git commit hash:** Not committed (strict Git restriction mode)
+
+**GitHub push status:** Not pushed (strict Git restriction mode)
+
+**Next step:** FG-009 (awaiting user approval; Git commit/PR pending user instruction)
