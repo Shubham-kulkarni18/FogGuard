@@ -2,7 +2,7 @@
 
 ## Confirmed
 
-Member 1 confirmed the [FG-005A collaboration framework](../TEAM_COLLABORATION.md), merged [FG-006 skeleton and FG-007 setup](../../backend/README.md) and publication scope of five DRAFT documents plus the personal work log. Work on feature/member-3-route-weather and target feature/fogguard-mvp by PR. Member 1 reviews and coordinates integration. NTES is preferred. Member 1 owns repositories and Member 3 must reuse them.
+Member 1 confirmed the [FG-005A collaboration framework](../TEAM_COLLABORATION.md), merged [FG-006 skeleton and FG-007 setup](../../backend/README.md) and publication scope of five DRAFT documents plus the personal work log. Work on feature/member-3-route-weather and target feature/fogguard-mvp by PR. Member 1 reviews and coordinates integration. NTES is preferred. Member 1 owns repositories and Member 3 must reuse them. PR #4 merged FG-008 and FG-009 at a911c02. See the [verified reader inventory](DATA_AND_CONTRACT_REQUIREMENTS.md).
 
 ## Approved in principle
 
@@ -18,8 +18,8 @@ For each open item request the owner, decision, versioned schema, types, nullabl
 
 ### Member 1 — backend and datasets
 
-- [ ] **FG-018** Supply pending FG-008–010 API conventions, repository method signatures, listing operations, cache versions, errors and canonical railway fixtures.
-- [ ] **FG-018** How is a run selected? Supply train normalization, origin date, unique run and variant keys, timetable version, operating days, alias mapping, stop occurrence and segment rules, overnight offsets and outcomes for unknown, ambiguous, cancelled, diverted or incomplete runs. Confirm whether validated distances are available.
+- [ ] **FG-018** Confirm FG-010 listing operations, cache versions, mapping of FG-009 errors and canonical railway fixtures.
+- [ ] **FG-018** How should the internal (train_number, start_date) lookup handle multiple variants? Confirm public keys, timetable version, operating days, alias mapping, stop occurrence and segment rules, overnight offsets and outcomes for unknown, ambiguous, cancelled, diverted or incomplete runs. Confirm whether validated distances are available.
 - [ ] **FG-019–021** What can replay disclose? Return cursor bounds, seek semantics, event availability evidence, visible arrival and departure fields, progress, errors and demo label. Provide an overnight fixture with repeated stops, missing reports and a late publication.
 - [ ] **FG-022–025** How are captures read and advisories returned? Supply snapshot reader versions, cell and hub mappings, unit provenance, completion timestamps, and advisory and partial-failure schemas.
 
@@ -50,7 +50,7 @@ Paths relative to FogGuard-Data-Audit/data_cache/. Member 1 should confirm types
 |---|---|
 | indian_railway_data/trains.json | trainNumber, trainName, runningDays, completeOrderedRoute entries with stationCode, arrivalTime, departureTime |
 | indian_railway_data/stations.json | code, name, coordinates.latitude, coordinates.longitude |
-| hf_delays/ntes_up_bihar_candidates.parquet | train_number_clean, start_date, seq, station_code, status, run_quality, scheduled_arrival, scheduled_departure, actual_arrival, actual_departure, arrival_reported, departure_reported, arrival_delay_min, departure_delay_min |
+| hf_delays/ntes_up_bihar_candidates.parquet | train_number, source_file, start_date, seq, station_code, status, run_quality, scheduled_arrival, scheduled_departure, actual_arrival, actual_departure, arrival_reported, departure_reported, arrival_delay_min, departure_delay_min |
 | forecast_snapshots/forecast_snapshot_20261218T043402Z.parquet and forecast_snapshot_20261218T044447Z.parquet in the same directory | forecast_issue_time_utc, forecast_valid_time_utc, forecast_valid_time_ist, lead_hours, grid_lat, grid_lon, weather_source, weather_model, temperature_c, dew_point_c, relative_humidity_pct, wind_speed_ms, visibility_m, weather_code_wmo. Check v1 point_id and v2 is_future_forecast |
 | ../task4_forecast_collection_health.csv | forecast_issue_time_utc, snapshot_file, units_json, failed_grid_cells, duplicate_rows_detected. Verify coverage per capture |
 | Optional rstgcn/IRN_edges.csv | from, to, distance. Require compatible route edition and reuse permission |
@@ -59,11 +59,11 @@ The three railway inputs are absent locally. The tracked December 18 samples can
 
 ## NOT VERIFIED
 
-Historical report publication timestamps and per-batch forecast availability remain unverified. Capture start does not prove receipt. Ask Member 1 for evidence or a decision on legacy data. Any railway event-time simulation requires explicit approval and labelling.
+The audited NTES extract has no publication column. Actual report availability and per-batch forecast receipt remain unverified. Capture start does not prove receipt. Ask Member 1 for evidence or a decision on legacy data. Any railway event-time simulation requires explicit approval and labelling.
 
 ## Blocking implementation
 
-- [ ] **FG-018 is not authorized.** Obtain implementation approval, backend contracts, historical journey key, canonical station schema, repeated-stop and incomplete-route rules, and approved data or fixtures.
+- [ ] **FG-018 is not authorized.** Obtain implementation approval, backend contracts, public journey key, canonical station schema, repeated-stop and incomplete-route rules, and approved data or fixtures.
 - [ ] **Before dependent work** Confirm replay clock before FG-019, prediction boundary before FG-020, snapshot provenance before FG-022 and passage, display and weather policies before FG-023–025. Verify isolation at FG-026.
 
 ## Specific decisions for review

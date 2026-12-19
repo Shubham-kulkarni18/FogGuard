@@ -21,13 +21,13 @@ Verbatim from the [implementation plan](../IMPLEMENTATION_PLAN.md), phases 3 and
 
 ## DRAFT sequence and review checks
 
-At 316c55b the [upstream log](../IMPLEMENTATION_LOG.md) records FG-005A collaboration setup, the FG-006 [backend skeleton](../../backend/README.md) and FG-007 Python environment and base requirements. The virtual environment stays local. Member 1 still owns pending FG-008 application and health endpoint, FG-009 repositories and cache, and FG-010 train and journey listings.
+At a911c02 the [upstream log](../IMPLEMENTATION_LOG.md) records FG-005A collaboration setup, the FG-006 [backend skeleton](../../backend/README.md) and FG-007 Python environment and base requirements. The virtual environment stays local. [PR #4](https://github.com/utkarshgupta-05/FogGuard/pull/4) merged FG-008 application and health endpoint and FG-009 cached railway repositories. Member 1 still owns pending FG-010 train and journey listings.
 
 Member 1 approved the FG-018/019 separation in principle. FG-018 selects the dated journey and retrieves ordered stations. FG-019 generates segments and advances replay. Detailed acceptance criteria and [shared contracts](../TEAM_API_CONTRACTS.md) remain pending. Module names under backend/app/services/ are provisional. Plan tests under backend/tests/.
 
 | Step | Depends on | Proposed module | Evidence for review |
 |---|---|---|---|
-| FG-018 | Member 1 FG-008–010, authorized data and contracts | routes/resolution, replay/selection | Select a dated run or explain ambiguity and retrieve ordered stations |
+| FG-018 | FG-009 readers available, FG-010 pending, authorized data and contracts | routes/resolution, replay/selection | Select a dated run or explain ambiguity and retrieve ordered stations |
 | FG-019 | FG-018, approved event clock | routes/segments, replay/timeline | Generate adjacent segments and verify duration, step, rewind, report visibility and demo label |
 | FG-020 | FG-019, Member 2 FG-011–017 | replay/evaluation | Compare frozen predictions with subsequently reported outcomes by horizon and count exclusions |
 | FG-021 | FG-018–020, Member 2 feature allowlist | replay/projection | Changing future records leaves earlier requests and outputs invariant |

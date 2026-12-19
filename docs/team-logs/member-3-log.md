@@ -82,3 +82,12 @@
 ### Final publication review
 - Fetched integration and verified HEAD already matched 316c55b (zero commits ahead or behind). No additional merge was needed.
 - Clarified departure versus report availability, retrospective journey selection and provisional weather matching, timeout and retry policies. Specified synthetic report times for replay and scoring while preserving 50 planned cases. No application tests executed.
+
+## 2026-12-19 — Integration synchronization and DRAFT review
+
+- Following the earlier SSH migration and identity verification, verified SSH destinations and fetched origin and fork. The Integration Lead authorized synchronization and fork publication for documentation only.
+- Preserved e086d06cdd8983385c9dbf2f89b8e1f94fd4af46 on backup/member-3-pre-sync-e086d06 and retained both recovery stashes. Integration advanced from 316c55b to a911c027fe40231a42436c6bc72ab8f32cc48d5d through PR #4 (FG-008 and FG-009). Conflict-free merge d4e2b8e30a455f8eca1713de8df315a5a2486e9d has parents e086d06 and a911c02. Verified both ancestors.
+- Reviewed the three readers, five railway models, configuration and upstream fixtures. Corrected dated lookup, stop ordering, required columns, estimates and lookup errors. FG-010 remains open. Shared contracts remain DRAFT.
+- Static checks verified five DRAFT headings, nine pending tasks against the shared plan, all 50 original case identities, 55 local link targets, two JSON examples, reader names and model field annotations. Git whitespace check passed.
+- From backend, python3 -B -m pytest -p no:cacheprovider -q tests/test_repositories.py exited 1 before collection because pytest is absent. PyArrow is also absent. Zero application tests ran. No packages or data were installed.
+- Await approved railway fixtures, report and forecast availability evidence, variant and segment rules, Member 2 prediction and passage-time agreement, and Member 4 display contracts. FG-018 through FG-026 remain pending. Separate implementation authorization is required.

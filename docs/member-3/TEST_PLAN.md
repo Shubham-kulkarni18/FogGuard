@@ -7,7 +7,7 @@ All cases are planned and unexecuted. Expected behavior follows the [draft desig
 - R extends the synthetic overnight example to eight ordered stops, with a repeated code, distinct occurrence keys and a second dated variant. Prepare missing, cancelled and conflicting versions.
 - P uses synthetic event and report availability times on 2026-12-01 UTC. Origin departure occurs and is available at 18:30Z. Target arrival scheduled at 19:00Z occurs at 19:12Z and is available at 19:14Z. Target departure occurs at 19:15Z and is available at 19:17Z. Both event and availability must be at or before the applicable cutoff. Stub H1 predicts +10 minutes. Include another run still in progress.
 - W uses the example grid, capture 16:00Z available 16:01Z, hourly valid times 18–21Z, passage 19:10Z and six-hour freshness solely as a synthetic fixture (operational policy pending). Include v1/v2 samples for schema checks and mocked HTTP responses for future collection.
-- For integration obtain Member 1 repository fixtures, Member 2 reference requests/results and Member 4 payload expectations. Keep outcome records in a separate evaluation fixture.
+- FG-009 supplies [temporary fixture builders](../../backend/tests/test_repositories.py). Because it retains estimates separately and distinguishes missing files from lookup misses, the existing report and compatibility cases below now check those boundaries. For integration obtain approved dated fixtures, Member 2 reference requests/results and Member 4 payload expectations. Keep outcome records in a separate evaluation fixture.
 
 ## Route and replay units
 
@@ -23,7 +23,7 @@ All cases are planned and unexecuted. Expected behavior follows the [draft desig
 | FG-019 | Detect incomplete route | Gap, duplicate seq, negative edge distance | Flag ambiguity, no bridge or invalid distance |
 | FG-019 | Validate replay clock | Naive, malformed or outside session | Reject with replay label |
 | FG-019 | Progress and rewind | P at 19:12Z, 19:15Z, 19:17Z then 18:29Z | At target reveal neither event, arrival only, then both. Rewind hides all confirmed events |
-| FG-019 | Missing report | False report with numeric delay | Observation and delay remain unknown |
+| FG-019 | Missing report | False report with numeric delay | Only estimated_unreported fields hold the estimate. Actual arrival and delay remain null |
 | FG-019 | Identify demo | Success and missing run | mode_label = DEMO / HISTORICAL REPLAY MODE and is_live_tracking = false, including proposed error extension |
 | FG-020 | Evaluate prediction | P at 19:12Z and 19:14Z | Pending until 19:14Z, then −2 signed error and 2 absolute minutes |
 | FG-020 | Exclude missing targets | Only unreported outcomes | Zero scored, exclusions counted, null MAE |
@@ -59,7 +59,7 @@ All cases are planned and unexecuted. Expected behavior follows the [draft desig
 
 | Task | Purpose | Input | Expected result |
 |---|---|---|---|
-| FG-018 | Member 1 compatibility | Repository fixture and missing cache | Correct typed route or distinct data-unavailable result |
+| FG-018 | Member 1 compatibility | get_journey with dated fixture, absent date and absent Parquet | Ordered HistoricalJourneyRecord, None and DatasetNotFoundError respectively |
 | FG-020 | Member 2 compatibility | Proposed repeated-stop run, UTC issue and fallback case | Verify journey, normalized code and one-based sequence for both stops, causal fields, minutes and fallback markers for active horizons |
 | FG-021 | Protect delayed cursor reads | Seek later then revisit H3 issue | Same allowlisted request, no intervening outcomes |
 | FG-024 | Member 4 compatibility | Replay with partial advisory | Contract preserves banner, nullable fields, timing basis and both timestamps |
@@ -74,7 +74,7 @@ The original tables contain 42 cases (18 route/replay, 18 weather and 6 integrat
 |---|---|---|---|
 | FG-018 | Map commercial occurrences | Verified source seq 4 and 6 separated by a confirmed passing point, same code at both halts | Two distinct commercial positions 1 and 2 with original keys preserved |
 | FG-018 | Check Contract 2 shape | R with placeholder coordinates | sequence, station_code, station_name, nullable latitude/longitude, schedule and distance provenance plus geometry disclaimer |
-| FG-018 | Check missing delay dataset | Train master available, NTES absent | Draft Contract 1 reports usable_replay_runs 0 and replay_date_range null, no invented journey |
+| FG-018 | Check missing delay dataset | Train master available, NTES absent | FG-009 raises DatasetNotFoundError on load. Draft Contract 1 reports usable_replay_runs 0 and replay_date_range null, no invented journey |
 | FG-019 | Cross-check cursors | replay_sequence before a stop visible by replay_at | Flag mismatch for review, no disclosure beyond either bound |
 | FG-019 | Missing departure report | Reported arrival and unreported departure with estimated delay | No invented departure or issue anchor, progression policy pending |
 | FG-021 | Separate post-hoc evaluation | Repeat identical issue with evaluation disabled and enabled | Default hides future outcomes. Any evaluation-only values stay outside observations and predictor inputs. Predictions identical |
