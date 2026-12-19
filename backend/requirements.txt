@@ -1,0 +1,9 @@
+# FogGuard Backend Core Dependencies (FG-007)
+# Tested on Python 3.13.5 (compatible with Python 3.11+)
+# Compatible release (~=) pins lock major/minor compatibility while allowing patch fixes.
+
+fastapi~=0.168.3
+uvicorn~=0.58.0
+pydantic~=2.14.4
+pytest~=9.2.0
+httpx~=0.29.0
