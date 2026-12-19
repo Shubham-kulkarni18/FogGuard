@@ -1,8 +1,8 @@
 # FogGuard Backend
 
-Modular FastAPI backend structure (`FG-006`) and Python environment (`FG-007`) for FogGuard.
+Modular FastAPI backend structure (`FG-006`), Python environment (`FG-007`), FastAPI application + `/health` endpoint (`FG-008`), and read-only railway dataset repositories (`FG-009`) for FogGuard.
 
-> **Current Status:** Directory skeleton (`FG-006`) and Python virtual environment / base dependencies (`FG-007`) are configured. FastAPI app initialization & `/health` endpoint (`FG-008`), dataset loading (`FG-009`), train/journey listing APIs (`FG-010`), prediction engine (`FG-011`–`FG-017`), historical replay (`FG-018`–`FG-021`), and weather advisory (`FG-022`–`FG-026`) have not been implemented yet.  
+> **Current Status:** Backend structure (`FG-006`), Python `3.13.5` `.venv` + dependencies (`FG-007`, including `pyarrow~=23.0.1`), `GET /health` (`FG-008`), and read-only train/station/historical-journey repositories (`FG-009`) are implemented. Train and journey listing APIs (`FG-010`), prediction engine (`FG-011`–`FG-017`), historical replay (`FG-018`–`FG-021`), and weather advisory (`FG-022`–`FG-026`) have not been implemented yet.  
 > All shared schemas in [`docs/TEAM_API_CONTRACTS.md`](../docs/TEAM_API_CONTRACTS.md) remain **`DRAFT — NOT YET APPROVED`**.
 
 ---
@@ -39,8 +39,13 @@ Run inside the activated `backend\.venv`:
 # Verify installed dependency imports and versions
 python -c "import fastapi, uvicorn, pydantic, pytest, httpx; print(fastapi.__version__, uvicorn.__version__, pydantic.__version__, pytest.__version__, httpx.__version__)"
 
-# Verify pytest CLI
+# Verify pytest CLI and run backend tests
 pytest --version
+python -m pytest -v
+
+# Start the local FastAPI server (from backend/ with .venv active)
+uvicorn app.main:app --reload
+# Health check endpoint: GET http://127.0.0.1:8000/health -> {"status": "healthy"}
 
 # Verify syntax compilation of backend Python modules
 Get-ChildItem -Recurse -Filter "*.py" app, tests | ForEach-Object { python -m py_compile $_.FullName }
@@ -56,15 +61,40 @@ backend/
 ├── requirements.txt         # Pinned compatible backend dependencies (FG-007)
 ├── app/
 │   ├── __init__.py          # Backend application package marker
-│   ├── main.py              # Application entrypoint skeleton (FastAPI app deferred to FG-008)
-│   ├── api/                 # HTTP endpoints and FastAPI routers
-│   ├── core/                # Application configuration and shared settings
-│   ├── schemas/             # Pydantic request and response validation models
+│   ├── main.py              # FastAPI app factory & router registration (FG-008)
+│   ├── api/
+│   │   ├── __init__.py
+│   │   └── health.py        # GET /health endpoint returning {"status": "healthy"}
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── config.py        # Application Settings dataclass (FG-008)
+│   │   └── data_config.py   # Env-configurable dataset paths (FG-009)
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── health.py        # Pydantic HealthResponse model (FG-008)
+│   │   └── railway.py       # Proposed internal canonical repository schemas (FG-009)
 │   ├── services/            # Business logic (ML predictions, replay, weather advisory)
-│   └── repositories/        # Read-only dataset access and local cache loading
-├── tests/                   # Automated unit, contract, and leakage-prevention tests
+│   └── repositories/        # Read-only cached dataset access (FG-009)
+│       ├── __init__.py
+│       ├── exceptions.py    # DatasetNotFoundError, DatasetMalformedError
+│       ├── stations.py      # StationRepository (stations.json)
+│       ├── trains.py        # TrainRepository (trains.json)
+│       └── journeys.py      # HistoricalJourneyRepository (NTES Parquet)
+├── tests/
+│   ├── __init__.py
+│   ├── test_health.py       # App import, /health 200 payload, and route-scope tests
+│   └── test_repositories.py # Fixture-based tests for all FG-009 repositories
 └── README.md                # Backend setup and architecture overview
 ```
+
+### Configurable Dataset Path Environment Variables (`FG-009`)
+
+Defaults resolve relative to the repository root (`FogGuard-Data-Audit/data_cache/`); override via environment variables without hardcoding machine paths:
+
+- `FOGGUARD_DATA_CACHE_DIR`
+- `FOGGUARD_STATIONS_PATH`
+- `FOGGUARD_TRAINS_PATH`
+- `FOGGUARD_NTES_DELAYS_PATH`
 
 ### Package Boundaries
 

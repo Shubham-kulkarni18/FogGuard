@@ -1,9 +1,19 @@
-"""FogGuard Backend Application Entrypoint Skeleton (FG-006).
+"""FogGuard FastAPI application entrypoint (FG-008)."""
 
-FastAPI application instantiation, router registration, and the /health
-endpoint are deferred to FG-008 (after FG-007 sets up the Python virtual
-environment and backend dependencies).
-"""
+from fastapi import FastAPI
 
-APP_NAME = "FogGuard Backend API"
-STAGE = "FG-006_STRUCTURE_ONLY"
+from app.api.health import router as health_router
+from app.core.config import settings
+
+
+def create_app() -> FastAPI:
+    """Create and configure the FogGuard FastAPI application."""
+    application = FastAPI(
+        title=settings.app_name,
+        version=settings.app_version,
+    )
+    application.include_router(health_router)
+    return application
+
+
+app = create_app()

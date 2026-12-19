@@ -19,7 +19,7 @@ Source of truth for all datasets audited and produced during Phases 1–4 (`FogG
   - `FogGuard-Data-Audit/data_cache/indian_railway_data/stations.json` (~1.8 MB)
   - `FogGuard-Data-Audit/data_cache/indian_railway_data/trains.json` (~92.2 MB)
 - **Regeneration Instructions:** Run `python FogGuard-Data-Audit\scripts\01_fetch_sources.py` (from `FogGuard-Data-Audit/`).
-- **Validation Requirements:** Filter out 293 stations with `(0.0, 0.0)` placeholder coordinates (`6°N–38°N, 68°E–98°E` India check); do not rely on `state` field alone (51.1% blank); filter `completeOrderedRoute` to commercial halts; apply verified aliases where station codes changed (`AYC`->`FD`, `DDU`->`MGS`).
+- **Validation Requirements:** Filter out 293 stations with `(0.0, 0.0)` placeholder coordinates (`6°N–38°N, 68°E–98°E` India check); do not rely on `state` field alone (51.1% blank); filter `completeOrderedRoute` to commercial halts; apply verified aliases where station codes changed (`AYC`->`FD`, `DDU`->`MGS`). Backend repository inspection (`FG-009`) also confirmed `stations.json` index `3235` (`code='P'`) has a blank `name`, `trains.json` index `4918` (`trainNumber='06345'`) has a blank `trainName`, and `344` of `5,208` trains contain repeated station codes in `completeOrderedRoute`.
 - **Responsible Team Member:** Member 1 (storage/loading) & Member 3 (route resolution)
 - **Known Limitations:** Contains discontinued trains, non-commercial passing points, and minor geocoding inaccuracies noted in Phase 1 topology checks.
 
@@ -71,7 +71,7 @@ Source of truth for all datasets audited and produced during Phases 1–4 (`FogG
 - **Regeneration Instructions:** `python FogGuard-Data-Audit\scripts\03_audit_delay_datasets.py`
 - **Validation Requirements:** Prefer `2026-10-10_` NTES (`2026-10-08` to `2026-12-16`); keep `arrival_reported == True` and `departure_reported == True` separate from unreported rows; convert IST (`+05:30`) timestamps cleanly to UTC; never use `2025-02-08_2026-02-07` Kaggle-converted runs as clean ground truth (on-time runs filtered out, reconstructed actuals, no intermediate departures).
 - **Responsible Team Member:** Member 1 (ingestion) & Member 2/3 (causal replay/evaluation)
-- **Known Limitations:** `2026-10-10_` currently spans only Oct–Dec 16, 2026 (overlapping ERA5/NOAA up to `2026-12-12`); peak late-Dec/Jan fog season is not yet covered.
+- **Known Limitations:** `2026-10-10_` currently spans only Oct–Dec 16, 2026 (overlapping ERA5/NOAA up to `2026-12-12`); peak late-Dec/Jan fog season is not yet covered. **Verified in `FG-009`:** `ntes_up_bihar_candidates.parquet` (`1,276,058` rows) contains **NO report publication, polling, or ingestion timestamp column** — only `source_file` (e.g. `data/2026/10/2026-10-10.parquet`) and scheduled/actual IST (`+05:30`) event timestamps. It also contains `61` rows where `arrival_reported=False` with non-null estimated `actual_arrival`/`arrival_delay_min`, and `6,459` rows where `arrival_reported` is `null`.
 
 ### 3B. Derived Causal ML & Multi-Horizon Datasets
 - **Dataset Name:** `task3_causal_dataset.parquet` and `task4_multihorizon_dataset.parquet`
