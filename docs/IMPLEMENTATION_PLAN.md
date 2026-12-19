@@ -20,8 +20,8 @@
 
 - [x] **FG-006:** Create the Python backend structure. *(Member 1)*
 - [x] **FG-007:** Set up Python virtual environment and dependencies. *(Member 1)*
-- [ ] **FG-008:** Implement FastAPI application and health endpoint. *(Member 1)*
-- [ ] **FG-009:** Implement dataset loading and caching. *(Member 1)*
+- [x] **FG-008:** Implement FastAPI application and health endpoint. *(Member 1)*
+- [x] **FG-009:** Implement dataset loading and caching. *(Member 1)*
 - [ ] **FG-010:** Implement train and journey listing APIs. *(Member 1)*
 
 ## Phase 2 — Prediction engine *(Owner: Member 2 — `feature/member-2-ml`)*

@@ -426,3 +426,143 @@ Official chronological record of all FogGuard engineering steps (`FG-001` onward
 **GitHub push status:** Pushed to `origin/feature/member-1-backend` and verified via `git ls-remote origin`.
 
 **Next step:** FG-008 (awaiting user approval before starting)
+
+---
+
+#### Post-Step Merge Record — FG-007 (PR #3)
+
+- **Date and time:** 2026-12-19 10:40 IST
+- **Pull Request:** PR #3 (`feature/member-1-backend` -> `feature/fogguard-mvp`) **merged** on GitHub.
+- **Included Commits:** `4501525623d6d6805257f7a4af406926409cd7d3` (`4501525`) and `0f0d2ce92360585d705cd921052941dbcc913651` (`0f0d2ce`).
+- **Integration Merge Commit:** `316c55ba317c4687173d273935ed329a3a8615b0` (`316c55b`) on `origin/feature/fogguard-mvp`.
+- **Branch Synchronization:** `feature/member-1-backend` was fast-forwarded (`git merge --ff-only origin/feature/fogguard-mvp`) to `316c55b` and pushed to `origin/feature/member-1-backend`.
+
+---
+
+### Step ID: FG-008
+
+**Step name:** Implement FastAPI application and health endpoint
+
+**Date and time:** 2026-12-19 11:05 IST
+
+**Objective:** Initialize the FastAPI application in `backend/app/main.py`, add a clean router-based `GET /health` endpoint returning HTTP `200` with `{"status": "healthy"}`, write automated pytest + `TestClient` tests, and update documentation without performing any Git write operations.
+
+**Reason for this step:** Provide a verified, minimal FastAPI service baseline before adding dataset loaders (`FG-009`) or train/journey endpoints (`FG-010`).
+
+**Files inspected:**
+- `backend/app/main.py`, `backend/app/api/__init__.py`, `backend/requirements.txt`, `backend/README.md`
+- `docs/TEAM_API_CONTRACTS.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/IMPLEMENTATION_LOG.md`, `docs/team-logs/member-1-log.md`
+
+**Files created:**
+- `backend/app/core/config.py`
+- `backend/app/schemas/health.py`
+- `backend/app/api/health.py`
+- `backend/tests/test_health.py`
+
+**Files modified:**
+- `backend/app/main.py`
+- `backend/README.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/IMPLEMENTATION_LOG.md`
+- `docs/team-logs/member-1-log.md`
+
+**Implementation details:**
+- Added `Settings` dataclass in `backend/app/core/config.py` (`app_name`, `app_version`, `health_status="healthy"`).
+- Added Pydantic `HealthResponse` schema in `backend/app/schemas/health.py`.
+- Added `router` with `GET /health` in `backend/app/api/health.py` returning `HealthResponse(status=settings.health_status)`.
+- Updated `backend/app/main.py` with `create_app()` and `app = create_app()` including only `health_router`.
+- Added `backend/tests/test_health.py` testing app creation, `GET /health` (`200`, `{"status": "healthy"}`), and verifying no unintended custom endpoints are exposed (`/api/v1/*` returns `404`).
+
+**Dependencies installed:** Not applicable (reused `backend/.venv` from `FG-007`)
+
+**Tests performed:**
+- Ran `backend\.venv\Scripts\python.exe -m pytest -v` (from `backend/`).
+- Ran `backend\.venv\Scripts\python.exe -m py_compile` across all `12` `.py` files under `backend/app` and `backend/tests`.
+
+**Test results:** Passed — `3 passed, 1 warning in 0.61s` (`test_app_imports_and_factory`, `test_health_endpoint_returns_exact_payload`, `test_no_unintended_endpoints_exposed`; warning: `StarletteDeprecationWarning` on `httpx` with `starlette.testclient`); `12/12` Python files passed `py_compile` (exit code `0`).
+
+**Errors encountered:** Initial `test_no_unintended_endpoints_exposed` failed with `AttributeError: '_IncludedRouter' object has no attribute 'path'` when iterating raw `app.routes`.
+
+**How errors were resolved:** Switched the route-scope assertion in `backend/tests/test_health.py` to inspect `set(app.openapi().get("paths", {}).keys()) == {"/health"}` alongside `404` checks, then re-ran `pytest -v` (`3/3` passed).
+
+**Decisions taken:**
+- Keep `GET /health` strictly separate from `/api/v1/*` draft contracts (`docs/TEAM_API_CONTRACTS.md` remains `DRAFT — NOT YET APPROVED`).
+- Defer all Git commit/push/PR operations per explicit `FG-008` implementation-only instructions.
+
+**Known limitations:** Local working tree changes for `FG-008` are uncommitted/unpushed pending user instruction.
+
+**Git commit hash:** Not committed (strict Git restriction mode)
+
+**GitHub push status:** Not pushed (strict Git restriction mode)
+
+**Next step:** FG-009 (awaiting user approval; Git commit/PR pending user instruction)
+
+---
+
+### Step ID: FG-009
+
+**Step name:** Implement dataset loading and caching
+
+**Date and time:** 2026-12-19 12:35 IST
+
+**Objective:** Implement read-only, cached `StationRepository`, `TrainRepository`, and `HistoricalJourneyRepository` with env-configurable dataset paths, canonical Pydantic internal schemas grounded in actual source files, strict actual-vs-estimated arrival separation, repeated-station/incomplete-route handling, explicit publication-timestamp verification, and fixture-based pytest coverage — keeping `FG-008` committed separately (`4ec100f`).
+
+**Reason for this step:** Provide safe, reusable read-only data access for Member 1 (`FG-010`), Member 2 (`FG-011`–`FG-017`), and Member 3 (`FG-018`–`FG-026`) without coupling repositories to hardcoded machine paths or fabricating missing metadata.
+
+**Files inspected:**
+- `FogGuard-Data-Audit/data_cache/indian_railway_data/stations.json` (`8,990` records)
+- `FogGuard-Data-Audit/data_cache/indian_railway_data/trains.json` (`5,208` records)
+- `FogGuard-Data-Audit/data_cache/hf_delays/ntes_up_bihar_candidates.parquet` (`1,276,058` rows)
+- `docs/DATA_SETUP.md`, `docs/TEAM_API_CONTRACTS.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/IMPLEMENTATION_LOG.md`
+
+**Files created:**
+- `backend/app/core/data_config.py` (`DataSettings.from_env()`)
+- `backend/app/schemas/railway.py` (`StationRecord`, `RouteStopRecord`, `TrainRecord`, `JourneyStopObservation`, `HistoricalJourneyRecord`)
+- `backend/app/repositories/exceptions.py` (`RepositoryError`, `DatasetNotFoundError`, `DatasetMalformedError`)
+- `backend/app/repositories/stations.py` (`StationRepository`)
+- `backend/app/repositories/trains.py` (`TrainRepository`)
+- `backend/app/repositories/journeys.py` (`HistoricalJourneyRepository`)
+- `backend/tests/test_repositories.py` (fixture-based tests using `tmp_path`)
+
+**Files modified:**
+- `backend/requirements.txt` (added `pyarrow~=23.0.1`)
+- `backend/app/repositories/__init__.py`
+- `backend/README.md`
+- `docs/DATA_SETUP.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/IMPLEMENTATION_LOG.md`
+- `docs/team-logs/member-1-log.md`
+
+**Implementation details:**
+- `FG-008` committed separately first as `4ec100f6eaf223eec69f79b9db8961c4b0ec00ac` (`4ec100f`).
+- Configurable paths resolve relative to repo root (`FogGuard-Data-Audit/data_cache/`) with overrides `FOGGUARD_DATA_CACHE_DIR`, `FOGGUARD_STATIONS_PATH`, `FOGGUARD_TRAINS_PATH`, `FOGGUARD_NTES_DELAYS_PATH`.
+- `StationRepository` caches parsed stations, sanitizes `(0.0, 0.0)` and out-of-India coordinates to `None`, preserves blank names as `None` (real entry index `3235`, `code='P'`), and raises `DatasetNotFoundError` / `DatasetMalformedError`.
+- `TrainRepository` caches parsed trains, flags `is_repeated_station` / `has_repeated_stations`, flags `is_incomplete_route` + `route_warnings`, distinguishes commercial halts from passing points, and preserves blank `trainName` as `None` (real entry index `4918`, `trainNumber='06345'`).
+- `HistoricalJourneyRepository` reads Parquet via PyArrow predicate pushdown + caching, strictly separates `reported_actual` (`actual_arrival`/`arrival_delay_min`), `estimated_unreported` (`estimated_arrival`/`estimated_arrival_delay_min` when `arrival_reported=False` and raw values exist), and `missing`, and exposes `has_publication_timestamp_column()` / `report_published_at=None` because NTES Parquet lacks a report publication timestamp.
+
+**Dependencies installed:** `pyarrow==23.0.1` in `backend/.venv/` (pinned `pyarrow~=23.0.1` in `backend/requirements.txt`).
+
+**Tests performed:**
+- `backend\.venv\Scripts\python.exe -m pytest -v` (both `test_health.py` and `test_repositories.py`)
+- `python -m py_compile` across all `.py` files under `backend/app` and `backend/tests`
+- Read-only smoke probe on real local `stations.json`, `trains.json`, and `ntes_up_bihar_candidates.parquet`
+
+**Test results:** Passed — `7 passed, 1 warning in 3.36s` (`3` FG-008 health tests + `4` FG-009 repository tests); all `.py` files compiled cleanly; real-dataset probe confirmed `STATIONS: 8990`, `VALID_COORDS: 8697`, `BLANK_NAMES: 1`; `TRAINS: 5208`, `REPEATED: 344`, `INCOMPLETE: 0`, `BLANK_NAMES: 1`; `HAS_PUB_TS: False`; `TRAIN_15274_DATES: 67 (2026-10-08 .. 2026-12-15)`; sample journey `47` stops (`reported: 46, est: 0, miss: 1`).
+
+**Errors encountered:**
+- First real-dataset smoke probe raised `DatasetMalformedError` on `stations.json` index `3235` (`code='P', name=''`), and inspection also revealed `trains.json` index `4918` (`trainNumber='06345', trainName=''`).
+
+**How errors were resolved:**
+- Allowed `name: str | None = None` / `train_name: str | None = None` while keeping primary keys (`code`, `trainNumber`) strictly required, preserving source truth without inventing fake names; re-ran full tests + real-dataset probe cleanly.
+
+**Decisions taken:**
+- Keep internal repository schemas explicitly marked as proposals (shared HTTP contracts in `docs/TEAM_API_CONTRACTS.md` stay `DRAFT — NOT YET APPROVED`).
+- Never treat `source_file` daily partition names as report publication timestamps.
+
+**Known limitations:** Large datasets remain local-only per `.gitignore`; `ntes_up_bihar_candidates.parquet` has no report publication/polling timestamp column; no HTTP listing endpoints exist yet (`FG-010`).
+
+**Git commit hash:** Pending commit (recorded in PR #4 summary)
+
+**GitHub push status:** Pending push to `origin/feature/member-1-backend`
+
+**Next step:** FG-010 (awaiting user approval before starting)
